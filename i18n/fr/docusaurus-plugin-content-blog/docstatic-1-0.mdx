@@ -1,0 +1,48 @@
+---
+lastmod: '2026-12-19T11:09:47.464Z'
+title: docStatic 1.0
+authors:
+  - name: "Andrew Owen"
+    title: "docStatic maintainer"
+    url: "https://github.com/aowendev"
+    image_url: "https://avatars.githubusercontent.com/u/84041006"
+date: "2026-12-19"
+tags:
+  - "content"
+  - "content_blog-articles"
+  - "software"
+  - "software_static-site-generators_docusaurus"
+  - "software_content-management-systems_tinacms"
+modifiedBy: aowendev <aowen@translationcommons.org>
+---
+
+docStatic sort de la phase bêta. Il est stable depuis longtemps, et la version 1.0 l’officialise. Ces notes de version présentent les changements apportés depuis la version 0.3.102.
+
+<Truncate />
+
+## Avant la mise à niveau
+
+docStatic nécessite désormais Node.js 24 (LTS) ou une version ultérieure. Mettez d’abord Node.js à jour, puis exécutez cette commande depuis le dossier racine de votre site :
+
+```shell
+npx create-docstatic@latest --update
+```
+
+La commande ne modifie pas votre contenu. Consultez [Mise à niveau](/docs/migration) pour connaître les options, notamment la manière de prévisualiser les changements.
+
+## Nouvelles fonctionnalités
+
+* **Citations et bibliographie** : conservez vos sources au même endroit, citez-les dans n’importe quel sujet et générez une page de références. Vous avez le choix entre les styles APA, Chicago (author-date ou notes), Harvard, IEEE, MHRA et Oxford. Consultez [Citations](/docs/guides/markdown-features/citations).
+* **Tableaux structurés** : créez des tableaux CALS avec des cellules fusionnées dans un éditeur graphique. Consultez [Tableaux](/docs/guides/markdown-features/tables).
+* **Chatbot** : ajoutez un assistant facultatif qui répond aux questions sur votre documentation dans le navigateur du visiteur, ou connectez-le à votre propre fournisseur. Consultez [Chatbot](/docs/chatbot).
+* **URL gérées** : gérez les liens externes au même endroit, avec une adresse différente pour chaque langue si nécessaire. Consultez [URL](/docs/guides/markdown-features/urls).
+* **Tableau de bord de l’état des liens** : il remplace le tableau de bord des liens rompus. Consultez [Tableaux de bord](/docs/guides/dashboards).
+* **Export de la terminologie** : exportez votre glossaire au format TBX depuis le tableau de bord de traduction.
+
+## Améliorations et corrections
+
+* L’import XLIFF conserve les ancres des titres, les onglets et les notes de bas de page.
+* Les notes de bas de page sont numérotées lors de la génération du site, dans une séquence commune avec les citations affichées en note.
+* Les sources, termes de glossaire et variables manquants sont signalés dans la page.
+* La documentation en allemand, espagnol, français et japonais a été mise à jour et ses liens rompus ont été corrigés.
+* Les dépendances ont été mises à jour, avec des correctifs de sécurité pour le serveur MCP.

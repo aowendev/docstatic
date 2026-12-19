@@ -1,0 +1,48 @@
+---
+lastmod: '2026-12-19T11:09:47.185Z'
+title: docStatic 1.0
+authors:
+  - name: "Andrew Owen"
+    title: "docStatic maintainer"
+    url: "https://github.com/aowendev"
+    image_url: "https://avatars.githubusercontent.com/u/84041006"
+date: "2026-12-19"
+tags:
+  - "content"
+  - "content_blog-articles"
+  - "software"
+  - "software_static-site-generators_docusaurus"
+  - "software_content-management-systems_tinacms"
+modifiedBy: aowendev <aowen@translationcommons.org>
+---
+
+docStatic hat die Beta-Phase verlassen. Es läuft schon seit Langem stabil, und mit Version 1.0 ist das nun offiziell. Diese Versionshinweise beschreiben, was sich seit Version 0.3.102 geändert hat.
+
+<Truncate />
+
+## Vor dem Upgrade
+
+docStatic erfordert jetzt Node.js 24 (LTS) oder höher. Aktualisieren Sie zuerst Node.js und führen Sie dann diesen Befehl im Stammordner Ihrer Website aus:
+
+```shell
+npx create-docstatic@latest --update
+```
+
+Der Befehl lässt Ihre Inhalte unverändert. Unter [Upgrade](/docs/migration) finden Sie die verfügbaren Optionen und erfahren, wie Sie die Änderungen vorab prüfen können.
+
+## Neue Funktionen
+
+* **Zitate und Bibliografie**: Verwalten Sie Ihre Quellen an einem Ort, zitieren Sie sie in jedem Thema und erzeugen Sie eine Seite mit Quellenangaben. Zur Auswahl stehen die Stile APA, Chicago (author-date oder notes), Harvard, IEEE, MHRA und Oxford. Siehe [Zitate](/docs/guides/markdown-features/citations).
+* **Strukturierte Tabellen**: Erstellen Sie CALS-Tabellen mit verbundenen Zellen in einem grafischen Editor. Siehe [Tabellen](/docs/guides/markdown-features/tables).
+* **Chatbot**: Fügen Sie einen optionalen Assistenten hinzu, der Fragen zu Ihrer Dokumentation im Browser des Besuchers beantwortet, oder verbinden Sie ihn mit Ihrem eigenen Anbieter. Siehe [Chatbot](/docs/chatbot).
+* **Verwaltete URLs**: Pflegen Sie externe Links an einem Ort, bei Bedarf mit einer eigenen Adresse für jede Sprache. Siehe [URLs](/docs/guides/markdown-features/urls).
+* **Dashboard für den Linkzustand**: Es ersetzt das Dashboard für defekte Links. Siehe [Dashboards](/docs/guides/dashboards).
+* **Terminologieexport**: Exportieren Sie Ihr Glossar im Übersetzungs-Dashboard als TBX.
+
+## Verbesserungen und Fehlerbehebungen
+
+* Beim XLIFF-Import bleiben Überschriftenanker, Tabs und Fußnoten erhalten.
+* Fußnoten werden beim Erstellen der Website nummeriert, in einer gemeinsamen Folge mit Zitaten, die als Fußnoten erscheinen.
+* Fehlende Quellen, Glossarbegriffe und Variablen werden auf der Seite gekennzeichnet.
+* Die deutsche, spanische, französische und japanische Dokumentation wurde aktualisiert, und defekte Links wurden behoben.
+* Abhängigkeiten wurden aktualisiert, einschließlich Sicherheitskorrekturen für den MCP-Server.

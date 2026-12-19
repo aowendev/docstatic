@@ -140,3 +140,7 @@ dist
 .pnp.*
 # Separately published scaffolding package
 create-docstatic/
+
+# Personal to whoever runs the publish
+.claude/settings.local.json
+static/git-identity.json

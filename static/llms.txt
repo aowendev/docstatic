@@ -14,7 +14,7 @@ docStatic is a curated, opinionated integration of Docusaurus (static site gener
 - Content reuse features (snippets, conditional text, variable sets)
 - Taxonomies and glossary management
 
-Version: 0.3.92
+Version: 1.0.0
 License: MIT
 Author: aowendev
 Repository: https://github.com/aowendev/docstatic

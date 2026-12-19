@@ -1,0 +1,48 @@
+---
+lastmod: '2026-12-19T11:09:47.330Z'
+title: docStatic 1.0
+authors:
+  - name: "Andrew Owen"
+    title: "docStatic maintainer"
+    url: "https://github.com/aowendev"
+    image_url: "https://avatars.githubusercontent.com/u/84041006"
+date: "2026-12-19"
+tags:
+  - "content"
+  - "content_blog-articles"
+  - "software"
+  - "software_static-site-generators_docusaurus"
+  - "software_content-management-systems_tinacms"
+modifiedBy: aowendev <aowen@translationcommons.org>
+---
+
+docStatic ha dejado atrás la fase beta. Hace mucho tiempo que es estable, y la versión 1.0 lo hace oficial. Estas notas de la versión recogen los cambios desde la versión 0.3.102.
+
+<Truncate />
+
+## Antes de actualizar
+
+docStatic requiere ahora Node.js 24 (LTS) o posterior. Actualiza primero Node.js y, después, ejecuta este comando desde la carpeta raíz de tu sitio:
+
+```shell
+npx create-docstatic@latest --update
+```
+
+El comando no modifica tu contenido. Consulta [Actualización](/docs/migration) para ver las opciones, incluida la forma de previsualizar los cambios.
+
+## Nuevas funciones
+
+* **Citas y bibliografía**: Guarda tus fuentes en un solo lugar, cítalas desde cualquier tema y genera una página de referencias. Puedes elegir entre los estilos APA, Chicago (author-date o notes), Harvard, IEEE, MHRA y Oxford. Consulta [Citas](/docs/guides/markdown-features/citations).
+* **Tablas estructuradas**: Crea tablas CALS con celdas combinadas en un editor gráfico. Consulta [Tablas](/docs/guides/markdown-features/tables).
+* **Chatbot**: Añade un asistente opcional que responde preguntas sobre tu documentación en el navegador del visitante, o conéctalo a tu propio proveedor. Consulta [Chatbot](/docs/chatbot).
+* **URL gestionadas**: Mantén los enlaces externos en un solo lugar, con una dirección distinta para cada idioma cuando la necesites. Consulta [URL](/docs/guides/markdown-features/urls).
+* **Panel de estado de los enlaces**: Sustituye al panel de enlaces rotos. Consulta [Paneles de control](/docs/guides/dashboards).
+* **Exportación de terminología**: Exporta tu glosario en formato TBX desde el panel de traducción.
+
+## Mejoras y correcciones
+
+* La importación de XLIFF conserva las anclas de los encabezados, las pestañas y las notas al pie.
+* Las notas al pie se numeran al compilar el sitio, en una única secuencia con las citas que aparecen como notas.
+* Las fuentes, los términos del glosario y las variables que faltan se señalan en la página.
+* Se ha actualizado la documentación en alemán, español, francés y japonés, y se han corregido sus enlaces rotos.
+* Se han actualizado las dependencias, con correcciones de seguridad para el servidor MCP.

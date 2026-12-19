@@ -1,0 +1,48 @@
+---
+lastmod: '2026-12-19T11:09:47.049Z'
+title: docStatic 1.0
+authors:
+  - name: "Andrew Owen"
+    title: "docStatic maintainer"
+    url: "https://github.com/aowendev"
+    image_url: "https://avatars.githubusercontent.com/u/84041006"
+date: "2026-12-19"
+tags:
+  - "content"
+  - "content_blog-articles"
+  - "software"
+  - "software_static-site-generators_docusaurus"
+  - "software_content-management-systems_tinacms"
+modifiedBy: aowendev <aowen@translationcommons.org>
+---
+
+docStatic is out of beta. It has been stable for a long time, and version 1.0 makes that official. These release notes cover what has changed since version 0.3.102.
+
+<Truncate />
+
+## Before you upgrade
+
+docStatic now requires Node.js 24 (LTS) or later. Update Node.js first, then run this command from the root folder of your site:
+
+```shell
+npx create-docstatic@latest --update
+```
+
+The command leaves your content untouched. See [Upgrading](/docs/migration) for the options, including how to preview the changes.
+
+## New features
+
+* **Citations and bibliography**: Keep your sources in one place, cite them from any topic and generate a references page. You can choose from APA, Chicago (author-date or notes), Harvard, IEEE, MHRA and Oxford styles. See [Citations](/docs/guides/markdown-features/citations).
+* **Structured tables**: Build CALS tables with merged cells in a graphical editor. See [Tables](/docs/guides/markdown-features/tables).
+* **Chatbot**: Add an optional assistant that answers questions about your documentation in the visitor's browser, or connect it to your own provider. See [Chatbot](/docs/chatbot).
+* **Managed URLs**: Maintain external links in one place, with a different address for each language where you need one. See [URLs](/docs/guides/markdown-features/urls).
+* **Link health dashboard**: This replaces the Broken Links dashboard. See [Dashboards](/docs/guides/dashboards).
+* **Terminology export**: Export your glossary as TBX from the translation dashboard.
+
+## Improvements and fixes
+
+* XLIFF import keeps heading anchors, tabs and footnotes intact.
+* Footnotes are numbered when the site is built, in one sequence with any citations that appear as notes.
+* A missing source, glossary term or variable is marked in the page.
+* The German, Spanish, French and Japanese documentation has been updated and its broken links fixed.
+* Dependencies have been updated, including security fixes for the MCP server.

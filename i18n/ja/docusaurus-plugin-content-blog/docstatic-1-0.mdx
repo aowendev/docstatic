@@ -1,0 +1,48 @@
+---
+lastmod: '2026-12-19T11:09:47.598Z'
+title: docStatic 1.0
+authors:
+  - name: "Andrew Owen"
+    title: "docStatic maintainer"
+    url: "https://github.com/aowendev"
+    image_url: "https://avatars.githubusercontent.com/u/84041006"
+date: "2026-12-19"
+tags:
+  - "content"
+  - "content_blog-articles"
+  - "software"
+  - "software_static-site-generators_docusaurus"
+  - "software_content-management-systems_tinacms"
+modifiedBy: aowendev <aowen@translationcommons.org>
+---
+
+docStaticはベータ版を卒業しました。以前から長く安定して動作しており、バージョン1.0で正式リリースとなります。このリリースノートでは、バージョン0.3.102以降の変更点を紹介します。
+
+<Truncate />
+
+## アップグレードの前に
+
+docStaticにはNode.js 24（LTS）以降が必要になりました。先にNode.jsを更新してから、サイトのルートフォルダーで次のコマンドを実行してください。
+
+```shell
+npx create-docstatic@latest --update
+```
+
+このコマンドがコンテンツを変更することはありません。変更内容を事前に確認する方法などのオプションについては、[アップグレード](/docs/migration)を参照してください。
+
+## 新機能
+
+* **引用と参考文献**：資料を1か所で管理し、どのトピックからでも引用して、参考文献ページを生成できます。APA、Chicago（author-dateまたはnotes）、Harvard、IEEE、MHRA、Oxfordの各スタイルから選択できます。[引用](/docs/guides/markdown-features/citations)を参照してください。
+* **構造化された表**：セルを結合したCALS表をグラフィカルエディターで作成できます。[表](/docs/guides/markdown-features/tables)を参照してください。
+* **チャットボット**：ドキュメントに関する質問に訪問者のブラウザー内で回答するアシスタントを、必要に応じて追加できます。独自のプロバイダーに接続することもできます。[チャットボット](/docs/chatbot)を参照してください。
+* **URLの一元管理**：外部リンクを1か所で管理し、必要に応じて言語ごとに異なるアドレスを設定できます。[URL](/docs/guides/markdown-features/urls)を参照してください。
+* **リンク状態ダッシュボード**：従来のリンク切れダッシュボードに代わるものです。[ダッシュボード](/docs/guides/dashboards)を参照してください。
+* **用語のエクスポート**：翻訳ダッシュボードから用語集をTBX形式でエクスポートできます。
+
+## 改善と修正
+
+* XLIFFのインポート時に、見出しのアンカー、タブ、脚注が保持されます。
+* 脚注の番号はサイトのビルド時に付けられ、注釈として表示される引用と共通の連番になります。
+* 見つからない資料、用語集の用語、変数は、ページ上に表示されます。
+* ドイツ語、スペイン語、フランス語、日本語のドキュメントを更新し、リンク切れを修正しました。
+* MCPサーバーのセキュリティ修正を含め、依存関係を更新しました。
