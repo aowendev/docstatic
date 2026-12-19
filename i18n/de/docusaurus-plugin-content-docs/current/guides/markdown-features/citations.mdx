@@ -1,5 +1,5 @@
 ---
-lastmod: '2026-08-24T20:47:13.676Z'
+lastmod: '2026-12-19T10:54:16.419Z'
 title: Zitate
 description: Zitieren Sie Quellen aus einer zentralen CSL-Bibliografie.
 tags:
@@ -67,6 +67,8 @@ Geben Sie den Locator als reinen Wert ein – `14` oder `14-16`. Schreiben Sie k
 
 Ein Zitat kann mehrere Quellen zitieren. Fügen Sie mehrere Einträge hinzu, statt zwei Zitate nebeneinanderzusetzen, damit der Zitierstil sie zusammenfassen kann.
 
+Setzen Sie das Zitat direkt hinter das Wort, auf das es sich bezieht, ohne ein Leerzeichen einzugeben. Fußnotenstile benötigen keines, und bei Stilen, die das Zitat in den Fließtext setzen, fügt docStatic es selbst ein.
+
 #### Beispiel
 
 Das folgende Zitat verweist auf eine einzelne Quelle:
@@ -124,15 +126,17 @@ Wählen Sie **Settings** aus der Sammlungsliste, öffnen Sie **Citations** und w
 
 | Stil | Wo das Zitat steht | Beispielreferenz |
 |---|---|---|
+| APA (7th edition) | Im Fließtext | Smith, J. (2020). *The Art of Documentation*. Oxford University Press. |
 | Chicago (author-date) | Im Fließtext | Smith, Jane. 2020. *The Art of Documentation*. Oxford University Press. |
 | Chicago (notes and bibliography) | In einer Fußnote | Smith, Jane. *The Art of Documentation*. Oxford University Press, 2020. |
 | Harvard (Cite Them Right) | Im Fließtext | Smith, J. (2020) *The Art of Documentation*. Oxford: Oxford University Press. |
 | IEEE | Im Fließtext, nummeriert | [1] J. Smith, *The Art of Documentation*. Oxford: Oxford University Press, 2020. |
+| MHRA (notes) | In einer Fußnote | Smith, Jane, *The Art of Documentation* (Oxford University Press, 2020) |
 | Oxford (Guide to Style, notes) | In einer Fußnote | Smith, J., *The Art of Documentation* (Oxford, 2020). |
 
 ### Sprachvariante
 
-Nur der Oxford-Stil legt fest, für welches Englisch er geschrieben ist. Die anderen überlassen das der Website und weichen auf amerikanisches Englisch aus, sodass ein Stil, der ein tagvorangestelltes Datum erwartet – etwa Cite Them Right –, eine Quelle mit `August 18, 2026` datiert, sofern nichts anderes eingestellt ist.
+Nur die Stile MHRA und Oxford legen fest, für welches Englisch sie geschrieben sind. Die anderen überlassen das der Website und weichen auf amerikanisches Englisch aus, sodass ein Stil, der ein tagvorangestelltes Datum erwartet – etwa Cite Them Right –, eine Quelle mit `August 18, 2026` datiert, sofern nichts anderes eingestellt ist.
 
 Stellen Sie **English variant** auf **Global English**, um das zu korrigieren. Das betrifft Datumsreihenfolge, Anführungszeichen und Rechtschreibung nur auf englischsprachigen Seiten; die übrigen Sprachen richten sich nach ihrer eigenen Locale.
 
@@ -153,9 +157,9 @@ Legen Sie außerdem unter **References page title** einen Titel für die neue Sp
 
 ## Zitate in einem Fußnotenstil
 
-Bei **Chicago (notes and bibliography)** oder **Oxford** ist ein Zitat eine Fußnote. Dasselbe bereits verfasste `<Cite>` wird zu einer nummerierten Fußnote; am Thema selbst ändert sich nichts.
+Bei **Chicago (notes and bibliography)**, **MHRA** oder **Oxford** ist ein Zitat eine Fußnote. Dasselbe bereits verfasste `<Cite>` wird zu einer nummerierten Fußnote; am Thema selbst ändert sich nichts.
 
-Zitate und Ihre eigenen Fußnoten teilen sich **eine gemeinsame Nummerierung**, in der Reihenfolge, in der sie auf der Seite erscheinen. Sowohl Oxford als auch Chicago nummerieren Fußnoten „fortlaufend durch den gesamten Text“, und Lesende können die beiden Arten nicht auseinanderhalten.
+Zitate und Ihre eigenen Fußnoten teilen sich **eine gemeinsame Nummerierung**, in der Reihenfolge, in der sie auf der Seite erscheinen. Chicago, MHRA und Oxford nummerieren Fußnoten alle „fortlaufend durch den gesamten Text“, und Lesende können die beiden Arten nicht auseinanderhalten.
 
 Weil die Nummerierung beim Bauen der Website berechnet wird, kann der Stil ein wiederholtes Zitat korrekt verkürzen, statt es vollständig zu wiederholen.
 
@@ -187,8 +191,8 @@ Der folgende Absatz ist live. Seine Zitate werden in dem Stil dargestellt, auf d
 
 Worauf zu achten ist, hängt vom in **Settings** eingestellten Stil ab:
 
-* Bei einem **Fußnotenstil** – Oxford oder Chicago (notes and bibliography) – sind die obigen Markierungen Fußnoten, und die Notizen selbst stehen am Fuß dieser Seite. Die eigenen Notizen des Autors und die Zitate laufen in **einer** gemeinsamen Folge. Das zweite Zitat von *The Art of Documentation* wird verkürzt, weil zwischen ihm und dem ersten eine weitere Notiz liegt.
-* Bei einem **Fließtext-Stil** – Harvard, IEEE oder Chicago (author-date) – erscheinen die Zitate direkt im Satz, und nur die beiden Fußnoten dieses Absatzes werden nummeriert.
+* Bei einem **Fußnotenstil** – Oxford, MHRA oder Chicago (notes and bibliography) – sind die obigen Markierungen Fußnoten, und die Notizen selbst stehen am Fuß dieser Seite. Die eigenen Notizen des Autors und die Zitate laufen in **einer** gemeinsamen Folge. Das zweite Zitat von *The Art of Documentation* wird verkürzt, weil zwischen ihm und dem ersten eine weitere Notiz liegt.
+* Bei einem **Fließtext-Stil** – APA, Harvard, IEEE oder Chicago (author-date) – erscheinen die Zitate direkt im Satz, und nur die beiden Fußnoten dieses Absatzes werden nummeriert.
 
 Der Quelltext dieses Absatzes bleibt in beiden Fällen unverändert:
 

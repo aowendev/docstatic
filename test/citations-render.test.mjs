@@ -552,3 +552,68 @@ test("a broken citation does not disturb the ones around it", async () => {
     `the third should be a short form, got: ${third.rendered}`
   );
 });
+
+/** Whether each citation on a page is set off by a space, in order. */
+function spacing(source, styleClass) {
+  const tree = parseMdx(source);
+  run(tree, styleClass);
+  const out = [];
+  const walk = (n) => {
+    if (n.name === "Cite")
+      out.push(n.attributes.some((a) => a.name === "spaced"));
+    for (const c of n.children ?? []) walk(c);
+  };
+  walk(tree);
+  return out;
+}
+
+const CITE = '<Cite items={[{ key: "smith2020" }]} />';
+
+test("an in-text citation is spaced off the word it follows", () => {
+  for (const before of [
+    "reused",
+    "reused.",
+    "*reused*",
+    "`reused`",
+    "[reused](https://x.test)",
+    "reused<Footnote>Note.</Footnote>",
+    `reused ${CITE}`,
+  ]) {
+    assert.equal(
+      spacing(`${before}${CITE}.`, "in-text").at(-1),
+      true,
+      `after ${before}`
+    );
+  }
+});
+
+test("no space is added where one would be wrong", () => {
+  for (const before of [
+    "",
+    "reused ",
+    "reused\n",
+    "(",
+    "“",
+    "reused—",
+    "再利用されます",
+    "再利用。",
+  ]) {
+    assert.equal(
+      spacing(`${before}${CITE}.`, "in-text").at(-1),
+      false,
+      `after ${JSON.stringify(before)}`
+    );
+  }
+  assert.deepEqual(
+    spacing(`Text<Footnote>${CITE} Remark.</Footnote>.`, "in-text"),
+    [false],
+    "a citation opening a footnote starts the note"
+  );
+});
+
+test("a note style never spaces a citation", () => {
+  assert.deepEqual(
+    spacing(`reused${CITE}. More<Footnote>See${CITE}</Footnote>.`, "note"),
+    [false, false]
+  );
+});

@@ -47,7 +47,7 @@ export const DOCS_DIR = path.join(ROOT, "docs");
  * Site language -> CSL locale.
  *
  * "en" is deliberately absent, because English has no single right answer. Of
- * the vendored styles only Oxford declares a default-locale (en-GB); the rest
+ * the vendored styles only Oxford and MHRA declare a default-locale (en-GB); the rest
  * declare none and citeproc falls back to en-US, so a style that expects
  * day-first dates - Cite Them Right, for one - renders US ones instead. Rather
  * than hardcode which styles expect which, the English locale comes from the
@@ -160,7 +160,7 @@ export function makeLocaleLoader() {
  * A citeproc engine over the given items.
  *
  * `lang` null means "let the style decide" - the case for English, where only
- * Oxford declares a default-locale. Anything else is forced, because a German
+ * Oxford and MHRA declare a default-locale. Anything else is forced, because a German
  * page must not inherit an English style's en-US.
  */
 export function makeEngine(items, styleXml, lang) {
@@ -362,8 +362,17 @@ export function cslHtmlToMarkdown(html) {
 
   text = decodeEntities(text);
 
-  // MDX reads { } as an expression and < as a tag.
-  text = text.replace(/[{}]/g, "\\$&").replace(/<(?!\/?[a-zA-Z])/g, "\\<");
+  // MDX reads { } as an expression and < as a tag. Every real tag is gone by
+  // now, so any < still here is literal text, whatever follows it.
+  text = text.replace(/[{}<]/g, "\\$&");
+
+  // MHRA prints web addresses as <https://...>. MDX has no autolinks, and left
+  // bare the closing bracket would be swallowed into the link, so write the link
+  // out. Parentheses would end the target early, hence the encoding.
+  text = text.replace(/\\<(https?:\/\/[^\s<>]+)>/g, (_match, url) => {
+    const target = url.replace(/\(/g, "%28").replace(/\)/g, "%29");
+    return `\\<[${url}](${target})>`;
+  });
 
   return text.replace(/\s+/g, " ").trim();
 }

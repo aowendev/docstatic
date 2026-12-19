@@ -25,7 +25,12 @@ import bibliography from "../reuse/bibliography/index.json" with {
   type: "json",
 };
 import { foreignFrontmatterLines } from "../scripts/generate-bibliography.mjs";
-import { cslHtmlToMarkdown, cslHtmlToTokens } from "../scripts/lib/csl.mjs";
+import {
+  cslHtmlToMarkdown,
+  cslHtmlToTokens,
+  makeEngine,
+} from "../scripts/lib/csl.mjs";
+import { createProcessor } from "../scripts/lib/notes.mjs";
 import {
   NON_CSL_FIELDS,
   REFERENCE_TYPES,
@@ -52,10 +57,12 @@ const cslProperties = new Set(Object.keys(dataSchema.items.properties));
  * these needs a different rendering path, so the change must be deliberate.
  */
 const EXPECTED_STYLE_CLASS = {
+  apa: "in-text",
   "chicago-author-date": "in-text",
   "chicago-notes-bibliography": "note",
   "harvard-cite-them-right": "in-text",
   ieee: "in-text",
+  "mhra-notes": "note",
   "oxford-guide-to-style-notes": "note",
 };
 
@@ -492,4 +499,49 @@ test("a page with no usable frontmatter carries nothing", () => {
   );
   assert.deepEqual(foreignFrontmatterLines(undefined), []);
   assert.deepEqual(foreignFrontmatterLines(""), []);
+});
+
+/** Every link target in a piece of markdown, parsed the way Docusaurus does. */
+function linkTargets(markdown) {
+  const processor = createProcessor();
+  const targets = [];
+  const walk = (node) => {
+    if (node.type === "link") targets.push(node.url);
+    for (const child of node.children ?? []) walk(child);
+  };
+  walk(processor.parse(markdown));
+  return targets;
+}
+
+test("a URL in angle brackets becomes a working link, not a JSX tag", () => {
+  // MHRA prints web addresses as <https://...>. MDX has no autolinks: it reads
+  // "<h" as the start of a tag and fails the build of the sources page.
+  const out = cslHtmlToMarkdown(
+    "Spec, 2024 &#60;https://x.test/a_(b)&#62; [accessed 1 May 2026]"
+  );
+  assert.deepEqual(linkTargets(out), ["https://x.test/a_%28b%29"]);
+});
+
+test("a literal angle bracket before a letter is escaped too", () => {
+  const out = cslHtmlToMarkdown("On &lt;title&gt; elements");
+  assert.equal(out, "On \\<title> elements");
+  createProcessor().parse(out);
+});
+
+test("every vendored style renders the library to MDX that parses", () => {
+  const items = mapLibraryToCslJson(bibliography.bibliography);
+  for (const name of Object.keys(EXPECTED_STYLE_CLASS)) {
+    const xml = readFileSync(new URL(`${name}.csl`, stylesDir), "utf8");
+    for (const locale of [null, "de-DE", "es-ES", "fr-FR", "ja-JP"]) {
+      const engine = makeEngine(items, xml, locale);
+      engine.updateItems(Object.keys(items));
+      const [, entries] = engine.makeBibliography();
+      assert.equal(entries.length, Object.keys(items).length);
+
+      const markdown = entries.map(cslHtmlToMarkdown).join("\n\n");
+      for (const url of linkTargets(markdown)) {
+        assert.doesNotMatch(url, /[<>]/, `${name}/${locale}: ${url}`);
+      }
+    }
+  }
 });

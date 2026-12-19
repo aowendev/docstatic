@@ -1,5 +1,5 @@
 ---
-lastmod: '2026-08-24T20:47:14.121Z'
+lastmod: '2026-12-19T10:54:16.555Z'
 title: Citations
 description: Citez des sources depuis une bibliographie CSL centrale.
 tags:
@@ -67,6 +67,8 @@ Saisissez le repère comme une valeur brute — `14`, ou `14-16`. N'écrivez pas
 
 Une citation peut citer plusieurs sources. Ajoutez plusieurs éléments plutôt que de placer deux citations côte à côte, afin que le style de citation puisse les combiner.
 
+Placez la citation juste après le mot qu'elle appuie, sans saisir d'espace. Les styles à notes de bas de page n'en ont pas besoin, et docStatic en ajoute une pour les styles qui placent la citation dans le texte.
+
 #### Exemple
 
 La citation suivante renvoie à une seule source :
@@ -124,15 +126,17 @@ Sélectionnez **Settings** dans la liste des collections, ouvrez **Citations** e
 
 | Style | Où va la citation | Exemple de référence |
 |---|---|---|
+| APA (7th edition) | Dans le texte | Smith, J. (2020). *The Art of Documentation*. Oxford University Press. |
 | Chicago (author-date) | Dans le texte | Smith, Jane. 2020. *The Art of Documentation*. Oxford University Press. |
 | Chicago (notes and bibliography) | Dans une note de bas de page | Smith, Jane. *The Art of Documentation*. Oxford University Press, 2020. |
 | Harvard (Cite Them Right) | Dans le texte | Smith, J. (2020) *The Art of Documentation*. Oxford: Oxford University Press. |
 | IEEE | Dans le texte, numéroté | [1] J. Smith, *The Art of Documentation*. Oxford: Oxford University Press, 2020. |
+| MHRA (notes) | Dans une note de bas de page | Smith, Jane, *The Art of Documentation* (Oxford University Press, 2020) |
 | Oxford (Guide to Style, notes) | Dans une note de bas de page | Smith, J., *The Art of Documentation* (Oxford, 2020). |
 
 ### Variante d'anglais
 
-Seul le style Oxford précise pour quel anglais il est écrit. Les autres laissent le site en décider et retombent sur l'anglais américain, si bien qu'un style attendant des dates jour-mois — Cite Them Right, par exemple — date une source `August 18, 2026` sauf indication contraire.
+Seuls les styles MHRA et Oxford précisent pour quel anglais ils sont écrits. Les autres laissent le site en décider et retombent sur l'anglais américain, si bien qu'un style attendant des dates jour-mois — Cite Them Right, par exemple — date une source `August 18, 2026` sauf indication contraire.
 
 Réglez **English variant** sur **Global English** pour corriger cela. Cela affecte l'ordre des dates, les guillemets et l'orthographe uniquement sur les pages en anglais ; les autres langues suivent leurs propres conventions locales.
 
@@ -153,9 +157,9 @@ Définissez également un titre pour la nouvelle langue sous **References page t
 
 ## Citations dans un style à notes
 
-Avec **Chicago (notes and bibliography)** ou **Oxford**, une citation est aussi une note de bas de page. Le même `<Cite>` déjà rédigé devient une note numérotée ; rien ne change dans le sujet lui-même.
+Avec **Chicago (notes and bibliography)**, **MHRA** ou **Oxford**, une citation est aussi une note de bas de page. Le même `<Cite>` déjà rédigé devient une note numérotée ; rien ne change dans le sujet lui-même.
 
-Les citations et vos propres notes de bas de page partagent **une séquence numérotée unique**, dans l'ordre où elles apparaissent sur la page. Oxford comme Chicago numérotent les notes de façon continue sur l'ensemble du texte, et un lecteur ne peut pas distinguer deux séquences.
+Les citations et vos propres notes de bas de page partagent **une séquence numérotée unique**, dans l'ordre où elles apparaissent sur la page. Chicago, MHRA et Oxford numérotent les notes de façon continue sur l'ensemble du texte, et un lecteur ne peut pas distinguer deux séquences.
 
 Comme la numérotation est calculée à la génération du site, le style peut abréger correctement une citation répétée plutôt que de la répéter intégralement.
 
@@ -187,8 +191,8 @@ Le paragraphe ci-dessous est actif. Ses citations sont rendues dans le style act
 
 Ce qu'il faut observer dépend du style choisi dans **Settings** :
 
-* Avec un **style à notes** — Oxford, ou Chicago (notes and bibliography) — les marques ci-dessus sont des notes de bas de page, et les notes elles-mêmes se trouvent au bas de cette page. Les notes propres à l'auteur et les citations se déroulent en **une seule séquence**. La deuxième citation de *The Art of Documentation* est abrégée, car une autre note s'est intercalée entre elle et la première.
-* Avec un **style dans le texte** — Harvard, IEEE ou Chicago (author-date) — les citations apparaissent directement dans la phrase, et seules les deux notes de bas de page de ce paragraphe sont numérotées.
+* Avec un **style à notes** — Oxford, MHRA ou Chicago (notes and bibliography) — les marques ci-dessus sont des notes de bas de page, et les notes elles-mêmes se trouvent au bas de cette page. Les notes propres à l'auteur et les citations se déroulent en **une seule séquence**. La deuxième citation de *The Art of Documentation* est abrégée, car une autre note s'est intercalée entre elle et la première.
+* Avec un **style dans le texte** — APA, Harvard, IEEE ou Chicago (author-date) — les citations apparaissent directement dans la phrase, et seules les deux notes de bas de page de ce paragraphe sont numérotées.
 
 Le code source de ce paragraphe reste inchangé dans les deux cas :
 

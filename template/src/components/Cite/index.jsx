@@ -57,7 +57,9 @@ function renderTokens(tokens) {
   });
 }
 
-const Cite = ({ id }) => {
+// `spaced` is set by the remark plugin when an in-text citation directly follows
+// a word. The space sits outside the span so it can break the line.
+const Cite = ({ id, spaced }) => {
   const entry = lookupCitation(citations, id);
 
   // No entry yet: the citation was added to the page since the last
@@ -70,10 +72,20 @@ const Cite = ({ id }) => {
   // stands, the way a glossary term or a variable does. It used to fail the
   // build, which stopped anyone previewing the site over one mistyped key.
   if (entry.missing) {
-    return <NotFound name={entry.missing} />;
+    return (
+      <>
+        {spaced && " "}
+        <NotFound name={entry.missing} />
+      </>
+    );
   }
 
-  return <span className="citation">{renderTokens(entry.tokens)}</span>;
+  return (
+    <>
+      {spaced && " "}
+      <span className="citation">{renderTokens(entry.tokens)}</span>
+    </>
+  );
 };
 
 export default Cite;

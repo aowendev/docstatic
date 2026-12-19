@@ -82,13 +82,44 @@ function attribute(name, value) {
  * attribute expression into the page as a real JS literal, so leaving it would
  * put every citation's props back into the bundle we just took the text out of.
  */
-function citeNode(id) {
+function citeNode(id, spaced) {
   return {
     type: "mdxJsxTextElement",
     name: CITE_TAG,
-    attributes: [attribute("id", id)],
+    attributes: spaced
+      ? [attribute("id", id), attribute("spaced", null)]
+      : [attribute("id", id)],
     children: [],
   };
+}
+
+/**
+ * Characters an in-text citation follows without a space: whitespace, opening
+ * brackets and quotes, dashes and slashes, and CJK text, which sets none.
+ */
+const NO_SPACE_AFTER =
+  /[\s([{“‘«„‚¿¡\-–—/\u3000-\u30ff\u3400-\u9fff\uf900-\ufaff\uff00-\uffef]$/u;
+
+/** The text a node ends with, or null for one with no text of its own. */
+function trailingText(node) {
+  if (typeof node.value === "string") return node.value;
+  const last = node.children?.at(-1);
+  return last ? trailingText(last) : null;
+}
+
+/**
+ * Whether an in-text citation needs a space in front of it.
+ *
+ * Authors write `reused<Cite … />` with nothing between, because that is right
+ * for a note marker. Under an in-text style the same source has to read
+ * "reused (Smith, 2020)", and the page must not change with the style, so the
+ * space is decided here.
+ */
+function needsSpace(previous) {
+  if (!previous || previous.type === "break") return false;
+  const text = trailingText(previous);
+  // No text of its own: a footnote marker, another citation, a component.
+  return text === null || (text !== "" && !NO_SPACE_AFTER.test(text));
 }
 
 /**
@@ -159,7 +190,10 @@ export default function remarkCitations(options = {}) {
         const entry = entryByNode.get(child);
 
         if (entry?.kind === "cite") {
-          const marker = citeNode(idByNode.get(child));
+          const marker = citeNode(
+            idByNode.get(child),
+            !noteStyle && needsSpace(out.at(-1))
+          );
 
           // A citation nested in a footnote renders where the author put it,
           // inside that note - Chicago's "citation and comment in one note".

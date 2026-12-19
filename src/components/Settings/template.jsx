@@ -20,6 +20,7 @@ import HelpButton from "../HelpButton";
  * running text; the rest put it inline. All five produce a reference list.
  */
 const CITATION_STYLES = [
+  { value: "apa", label: "APA (7th edition)" },
   { value: "chicago-author-date", label: "Chicago (author-date)" },
   {
     value: "chicago-notes-bibliography",
@@ -27,6 +28,7 @@ const CITATION_STYLES = [
   },
   { value: "harvard-cite-them-right", label: "Harvard (Cite Them Right)" },
   { value: "ieee", label: "IEEE" },
+  { value: "mhra-notes", label: "MHRA (notes)" },
   {
     value: "oxford-guide-to-style-notes",
     label: "Oxford (Guide to Style, notes)",
@@ -36,8 +38,8 @@ const CITATION_STYLES = [
 /**
  * Which English the CSL locale supplies for English pages.
  *
- * Blank leaves the choice to the style. Only Oxford declares a default-locale
- * of its own (en-GB); the rest declare none, so citeproc falls back to en-US
+ * Blank leaves the choice to the style. Only Oxford and MHRA declare a
+ * default-locale of their own (en-GB); the rest declare none, so citeproc falls back to en-US
  * and renders "August 18, 2026" even under a style that expects "18 August
  * 2026". Setting this forces the locale instead.
  *

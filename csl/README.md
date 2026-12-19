@@ -1,6 +1,6 @@
 ---
 modifiedBy: aowendev <aowen@translationcommons.org>
-lastmod: '2026-08-24T08:56:25.879Z'
+lastmod: '2026-12-19T10:54:16.287Z'
 ---
 
 # CSL schemas and styles
@@ -31,10 +31,12 @@ pinned at commit `0819c0e0b7d4a0301ff063521f91818cb697ca5b`. Each is
 
 | File | Class | Style |
 |---|---|---|
+| `styles/apa.csl` | `in-text` | APA Style 7th edition (author-date) |
 | `styles/chicago-author-date.csl` | `in-text` | Chicago Manual of Style 18th edition (author-date) |
 | `styles/chicago-notes-bibliography.csl` | `note` | Chicago Manual of Style 18th edition (notes and bibliography) |
 | `styles/harvard-cite-them-right.csl` | `in-text` | Cite Them Right 12th edition (author-date/Harvard) |
 | `styles/ieee.csl` | `in-text` | IEEE Reference Guide |
+| `styles/mhra-notes.csl` | `note` | MHRA Style Guide 4th edition (notes) |
 | `styles/oxford-guide-to-style-notes.csl` | `note` | Oxford Guide to Style (notes) |
 
 `class` decides where a citation goes: `in-text` puts it in the running text,
@@ -75,8 +77,8 @@ file to add.
    to the English title, since the built-in titles cover only the five languages
    this site ships with.
 
-Both English locales are vendored because only `oxford-guide-to-style-notes`
-declares a `default-locale`; the rest declare none, so citeproc falls back to
+Both English locales are vendored because only `mhra-notes` and
+`oxford-guide-to-style-notes` declare a `default-locale`; the rest declare none, so citeproc falls back to
 en-US and renders US dates even under a style that expects day-first ones, such
 as Cite Them Right. The `Settings -> Citations -> English variant` field forces
 a locale when that matters.

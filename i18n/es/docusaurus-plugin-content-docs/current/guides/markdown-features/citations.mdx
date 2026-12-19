@@ -1,5 +1,5 @@
 ---
-lastmod: '2026-08-24T20:47:13.868Z'
+lastmod: '2026-12-19T10:54:16.487Z'
 title: Citas
 description: Cite fuentes desde una bibliografía CSL central.
 tags:
@@ -67,6 +67,8 @@ Introduzca el localizador como un valor sin adornos: `14`, o `14-16`. No escriba
 
 Una cita puede citar varias fuentes. Añada más de un elemento en lugar de colocar dos citas una junto a otra, para que el estilo de cita pueda combinarlas.
 
+Coloque la cita justo después de la palabra a la que respalda, sin escribir un espacio. Los estilos de notas al pie no lo necesitan, y docStatic lo añade en los estilos que sitúan la cita en el texto.
+
 #### Ejemplo
 
 La siguiente cita hace referencia a una única fuente:
@@ -124,15 +126,17 @@ Seleccione **Settings** en la lista de colecciones, abra **Citations** y elija u
 
 | Estilo | Dónde va la cita | Referencia de ejemplo |
 |---|---|---|
+| APA (7th edition) | En el texto | Smith, J. (2020). *The Art of Documentation*. Oxford University Press. |
 | Chicago (author-date) | En el texto | Smith, Jane. 2020. *The Art of Documentation*. Oxford University Press. |
 | Chicago (notes and bibliography) | En una nota al pie | Smith, Jane. *The Art of Documentation*. Oxford University Press, 2020. |
 | Harvard (Cite Them Right) | En el texto | Smith, J. (2020) *The Art of Documentation*. Oxford: Oxford University Press. |
 | IEEE | En el texto, numerado | [1] J. Smith, *The Art of Documentation*. Oxford: Oxford University Press, 2020. |
+| MHRA (notes) | En una nota al pie | Smith, Jane, *The Art of Documentation* (Oxford University Press, 2020) |
 | Oxford (Guide to Style, notes) | En una nota al pie | Smith, J., *The Art of Documentation* (Oxford, 2020). |
 
 ### Variante de inglés
 
-Solo el estilo Oxford indica para qué variante de inglés está escrito. Los demás lo dejan en manos del sitio y recurren por defecto al inglés americano, de modo que un estilo que espera fechas con el día por delante —Cite Them Right, por ejemplo— data una fuente como `August 18, 2026` a menos que se indique lo contrario.
+Solo los estilos MHRA y Oxford indican para qué variante de inglés están escritos. Los demás lo dejan en manos del sitio y recurren por defecto al inglés americano, de modo que un estilo que espera fechas con el día por delante —Cite Them Right, por ejemplo— data una fuente como `August 18, 2026` a menos que se indique lo contrario.
 
 Establezca **English variant** en **Global English** para corregirlo. Esto afecta al orden de la fecha, las comillas y la ortografía solo en las páginas en inglés; el resto de idiomas siguen sus propias convenciones locales.
 
@@ -153,9 +157,9 @@ Establezca también un título para el nuevo idioma en **References page title**
 
 ## Citas en un estilo de notas
 
-Con **Chicago (notes and bibliography)** u **Oxford**, una cita es también una nota al pie. El mismo `<Cite>` ya redactado se convierte en una nota numerada; en el tema no cambia nada.
+Con **Chicago (notes and bibliography)**, **MHRA** u **Oxford**, una cita es también una nota al pie. El mismo `<Cite>` ya redactado se convierte en una nota numerada; en el tema no cambia nada.
 
-Las citas y sus propias notas al pie comparten **una única secuencia numerada**, en el orden en que aparecen en la página. Tanto Oxford como Chicago numeran las notas de forma correlativa a lo largo de todo el texto, y un lector no puede distinguir dos secuencias distintas.
+Las citas y sus propias notas al pie comparten **una única secuencia numerada**, en el orden en que aparecen en la página. Chicago, MHRA y Oxford numeran las notas de forma correlativa a lo largo de todo el texto, y un lector no puede distinguir dos secuencias distintas.
 
 Como la numeración se calcula al compilar el sitio, el estilo puede abreviar correctamente una cita repetida en lugar de repetirla por completo.
 
@@ -187,8 +191,8 @@ El siguiente párrafo está activo. Sus citas se representan en el estilo con el
 
 Qué observar depende del estilo en **Settings**:
 
-* Con un **estilo de notas** —Oxford, o Chicago (notes and bibliography)— las marcas anteriores son notas al pie, y las notas propiamente dichas están al final de esta página. Las notas propias del autor y las citas transcurren en **una sola secuencia**. La segunda cita de *The Art of Documentation* aparece abreviada, porque entre ella y la primera se interpuso otra nota.
-* Con un **estilo de texto corrido** —Harvard, IEEE o Chicago (author-date)— las citas aparecen dentro de la propia frase, y solo se numeran las dos notas al pie de este párrafo.
+* Con un **estilo de notas** —Oxford, MHRA o Chicago (notes and bibliography)— las marcas anteriores son notas al pie, y las notas propiamente dichas están al final de esta página. Las notas propias del autor y las citas transcurren en **una sola secuencia**. La segunda cita de *The Art of Documentation* aparece abreviada, porque entre ella y la primera se interpuso otra nota.
+* Con un **estilo de texto corrido** —APA, Harvard, IEEE o Chicago (author-date)— las citas aparecen dentro de la propia frase, y solo se numeran las dos notas al pie de este párrafo.
 
 El origen de ese párrafo no cambia en ninguno de los dos casos:
 

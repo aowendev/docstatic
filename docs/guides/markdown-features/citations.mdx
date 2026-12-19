@@ -15,7 +15,7 @@ translate: false
 approved: false
 published: true
 unlisted: false
-lastmod: '2026-08-24T09:38:11.002Z'
+lastmod: '2026-12-19T10:54:16.354Z'
 modifiedBy: aowendev <aowen@translationcommons.org>
 ---
 
@@ -66,6 +66,8 @@ For a source the form cannot express, use **Raw CSL-JSON override**. Anything va
 Enter the locator as a bare value—`14`, or `14-16`. Do not type `p.`, because the citation style supplies that itself and styles disagree about what it should be.
 
 One citation can cite several sources. Add more than one item rather than placing two citations side by side, so that the citation style can combine them.
+
+Place the citation directly after the word it supports, without typing a space. Styles that use footnotes need none, and docStatic adds one for the styles that put the citation in the text.
 
 #### Example
 
@@ -124,15 +126,17 @@ Select **Settings** from the collection list, open **Citations**, and choose a *
 
 | Style | Where the citation goes | Example reference |
 |---|---|---|
+| APA (7th edition) | In the text | Smith, J. (2020). *The Art of Documentation*. Oxford University Press. |
 | Chicago (author-date) | In the text | Smith, Jane. 2020. *The Art of Documentation*. Oxford University Press. |
 | Chicago (notes and bibliography) | In a footnote | Smith, Jane. *The Art of Documentation*. Oxford University Press, 2020. |
 | Harvard (Cite Them Right) | In the text | Smith, J. (2020) *The Art of Documentation*. Oxford: Oxford University Press. |
 | IEEE | In the text, numbered | [1] J. Smith, *The Art of Documentation*. Oxford: Oxford University Press, 2020. |
+| MHRA (notes) | In a footnote | Smith, Jane, *The Art of Documentation* (Oxford University Press, 2020) |
 | Oxford (Guide to Style, notes) | In a footnote | Smith, J., *The Art of Documentation* (Oxford, 2020). |
 
 ### English variant
 
-Only the Oxford style states which English it is written for. The others leave it to the site and fall back to American English, so a style that expects day-first dates—Cite Them Right, for one—dates a source `August 18, 2026` unless told otherwise.
+Only the MHRA and Oxford styles state which English they are written for. The others leave it to the site and fall back to American English, so a style that expects day-first dates—Cite Them Right, for one—dates a source `August 18, 2026` unless told otherwise.
 
 Set **English variant** to **Global English** to correct this. It affects date order, quotation marks and spelling on English pages only; the other languages take their conventions from their own locale.
 
@@ -153,9 +157,9 @@ Set a title for the new language under **References page title** as well, or the
 
 ## Citations in a note style
 
-Under **Chicago (notes and bibliography)** or **Oxford**, a citation is a footnote. The same `<Cite>` you already authored becomes a numbered note; nothing in the topic changes.
+Under **Chicago (notes and bibliography)**, **MHRA** or **Oxford**, a citation is a footnote. The same `<Cite>` you already authored becomes a numbered note; nothing in the topic changes.
 
-Citations and your own footnotes share **one numbered sequence**, in the order they appear on the page. Both Oxford and Chicago number notes consecutively throughout, and a reader cannot tell two sequences apart.
+Citations and your own footnotes share **one numbered sequence**, in the order they appear on the page. Chicago, MHRA and Oxford all number notes consecutively throughout, and a reader cannot tell two sequences apart.
 
 Because the numbering is worked out when the site is built, the style can shorten a repeat citation correctly rather than repeating it in full.
 
@@ -187,8 +191,8 @@ The paragraph below is live. Its citations are rendered in whichever style this 
 
 What to look at depends on the style in **Settings**:
 
-* Under a **note** style—Oxford, or Chicago (notes and bibliography)—the markers above are footnotes, and the notes themselves are at the foot of this page. The author's own notes and the citations run in **one sequence**. The second citation of *The Art of Documentation* is shortened, because another note came between it and the first.
-* Under an **in-text** style—Harvard, IEEE, or Chicago (author-date)—the citations appear in the sentence itself, and only this paragraph's two author footnotes are numbered.
+* Under a **note** style—Oxford, MHRA, or Chicago (notes and bibliography)—the markers above are footnotes, and the notes themselves are at the foot of this page. The author's own notes and the citations run in **one sequence**. The second citation of *The Art of Documentation* is shortened, because another note came between it and the first.
+* Under an **in-text** style—APA, Harvard, IEEE, or Chicago (author-date)—the citations appear in the sentence itself, and only this paragraph's two author footnotes are numbered.
 
 The source of that paragraph is unchanged either way:
 

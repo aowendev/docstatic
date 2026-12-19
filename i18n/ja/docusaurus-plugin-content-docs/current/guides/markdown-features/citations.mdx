@@ -1,5 +1,5 @@
 ---
-lastmod: '2026-08-24T20:47:14.336Z'
+lastmod: '2026-12-19T10:54:16.622Z'
 title: 引用
 description: 中央のCSL文献データベースから資料を引用します。
 tags:
@@ -67,6 +67,8 @@ modifiedBy: aowendev <aowen@translationcommons.org>
 
 1つの引用で複数の資料を引用できます。2つの引用を並べて置くのではなく、1つの引用に複数の項目を追加してください。そうすることで、引用スタイルがそれらをまとめて表示できます。
 
+引用は、対象となる語の直後に、スペースを入力せずに配置してください。脚注を使用するスタイルではスペースは不要です。本文中に引用を表示するスタイルでは、必要に応じて docStatic がスペースを追加します。
+
 #### 例
 
 次の引用は、単一の資料を参照します。
@@ -124,15 +126,17 @@ Bibliography（文献リスト）コレクションで**資料**を編集する�
 
 | スタイル | 引用の位置 | 参照例 |
 |---|---|---|
+| APA (7th edition) | 本文中 | Smith, J. (2020). *The Art of Documentation*. Oxford University Press. |
 | Chicago (author-date) | 本文中 | Smith, Jane. 2020. *The Art of Documentation*. Oxford University Press. |
 | Chicago (notes and bibliography) | 脚注内 | Smith, Jane. *The Art of Documentation*. Oxford University Press, 2020. |
 | Harvard (Cite Them Right) | 本文中 | Smith, J. (2020) *The Art of Documentation*. Oxford: Oxford University Press. |
 | IEEE | 本文中、番号付き | [1] J. Smith, *The Art of Documentation*. Oxford: Oxford University Press, 2020. |
+| MHRA (notes) | 脚注内 | Smith, Jane, *The Art of Documentation* (Oxford University Press, 2020) |
 | Oxford (Guide to Style, notes) | 脚注内 | Smith, J., *The Art of Documentation* (Oxford, 2020). |
 
 ### 英語のバリエーション
 
-どの英語で書かれているかを明示しているのはOxfordスタイルだけです。他のスタイルはそれをサイト側に委ね、既定ではアメリカ英語になります。そのため、日を先に置く日付形式を想定するスタイル（Cite Them Rightなど）であっても、特に指定しない限り資料の日付は`August 18, 2026`のように表示されます。
+どの英語で書かれているかを明示しているのはMHRAスタイルとOxfordスタイルだけです。他のスタイルはそれをサイト側に委ね、既定ではアメリカ英語になります。そのため、日を先に置く日付形式を想定するスタイル（Cite Them Rightなど）であっても、特に指定しない限り資料の日付は`August 18, 2026`のように表示されます。
 
 これを修正するには、**English variant**（英語のバリエーション）を**Global English**に設定します。これは英語ページの日付の順序、引用符、綴りにのみ影響します。他の言語は、それぞれのロケールの慣習に従います。
 
@@ -153,9 +157,9 @@ docStaticに標準で含まれる5つの言語は、そのまま利用できま�
 
 ## 注釈形式の引用スタイルでの引用
 
-**Chicago (notes and bibliography)** や **Oxford** のもとでは、引用は脚注でもあります。すでに書かれている `<Cite>` は、そのまま番号付きの注釈になります。トピック側で何かを変更する必要はありません。
+**Chicago (notes and bibliography)**、**MHRA**、**Oxford** のもとでは、引用は脚注でもあります。すでに書かれている `<Cite>` は、そのまま番号付きの注釈になります。トピック側で何かを変更する必要はありません。
 
-引用と、あなた自身が書いた脚注は、ページに登場する順に**1つの共通した番号の並び**を共有します。OxfordもChicagoも、注釈は「文書全体を通して連続して」番号を振るため、読者は2つの並びを区別できません。
+引用と、あなた自身が書いた脚注は、ページに登場する順に**1つの共通した番号の並び**を共有します。Chicago、MHRA、Oxfordはいずれも、注釈は「文書全体を通して連続して」番号を振るため、読者は2つの並びを区別できません。
 
 番号付けはサイトのビルド時に計算されるため、繰り返し引用される資料をそのスタイルが正しく短縮でき、毎回全文を繰り返す必要がありません。
 
@@ -187,8 +191,8 @@ Chicagoスタイルでは、1つの注釈に資料と自分自身のコメント
 
 **Settings**（設定）で選んだスタイルによって、注目すべき点が変わります。
 
-* Oxford、あるいはChicago (notes and bibliography) のような**注釈形式**のスタイルでは、上記のマーカーはすべて脚注であり、注釈そのものはこのページの末尾にあります。著者自身の注釈と引用は**1つの並び**として続きます。*The Art of Documentation* への2回目の引用が短縮されているのは、最初の引用との間に別の注釈が入ったためです。
-* Harvard、IEEE、Chicago (author-date) のような**本文形式**のスタイルでは、引用は文の中にそのまま現れ、番号が振られるのはこの段落の2つの脚注だけです。
+* Oxford、MHRA、あるいはChicago (notes and bibliography) のような**注釈形式**のスタイルでは、上記のマーカーはすべて脚注であり、注釈そのものはこのページの末尾にあります。著者自身の注釈と引用は**1つの並び**として続きます。*The Art of Documentation* への2回目の引用が短縮されているのは、最初の引用との間に別の注釈が入ったためです。
+* APA、Harvard、IEEE、Chicago (author-date) のような**本文形式**のスタイルでは、引用は文の中にそのまま現れ、番号が振られるのはこの段落の2つの脚注だけです。
 
 その段落の元のソースは、どちらの場合でも変わりません。
 
