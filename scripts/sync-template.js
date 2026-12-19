@@ -206,6 +206,8 @@ function syncPackageJson() {
     scripts,
     dependencies: rootPkg.dependencies,
     resolutions: rootPkg.resolutions,
+    // The same pins for sites installed with npm, which ignores resolutions
+    overrides: rootPkg.overrides,
     browserslist: rootPkg.browserslist,
     devDependencies: rootPkg.devDependencies,
     engines: rootPkg.engines,
@@ -335,6 +337,7 @@ This is your first blog post. Edit it in the CMS at
       "dependencies",
       "devDependencies",
       "resolutions",
+      "overrides",
       "browserslist",
       "engines",
     ],

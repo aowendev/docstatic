@@ -110,11 +110,66 @@
     "graphql": "15.8.0",
     "gauge": "^5.0.2",
     "mkdirp": "^1.0.4",
-    "glob": "^13.0.0",
+    "glob": "^14.0.6",
     "inflight": "npm:lru-cache@^10.0.0",
     "prebuild-install": "^7.1.3",
     "react-redux": "^9.3.1",
-    "scheduler": "^0.28.0"
+    "scheduler": "^0.28.0",
+    "tinypool": "^2.1.2",
+    "websocket-driver": "^0.8.3",
+    "@graphql-tools/executor-legacy-ws": "^1.1.36",
+    "@graphql-tools/utils": "^12.1.0",
+    "lodash-es": "^4.18.1",
+    "serialize-javascript": "^7.1.4",
+    "katex": "^0.19.1",
+    "altair-express-middleware": "^8.5.8",
+    "css-what": "^8.1.0",
+    "qs": "^6.16.1",
+    "uuid": "^11.1.1",
+    "**/openapi-to-postmanv2/js-yaml": "^4.3.2",
+    "**/openapi-to-postmanv2/yaml": "^1.10.3",
+    "**/docusaurus-graphql-plugin/marked": "^4.3.0",
+    "**/docusaurus-graphql-plugin/@graphql-tools/load": "^8.0.0",
+    "**/docusaurus-graphql-plugin/@graphql-tools/graphql-file-loader": "^8.0.0",
+    "**/docusaurus-graphql-plugin/@graphql-tools/json-file-loader": "^8.0.0",
+    "**/docusaurus-graphql-plugin/@graphql-tools/url-loader": "^8.0.0",
+    "**/@tailwindcss/typography/postcss-selector-parser": "^6.1.5",
+    "**/postman-collection/semver": "^7.8.6",
+    "**/altair-static/zod": "^4.6.6"
+  },
+  "overrides": {
+    "glob": "^14.0.6",
+    "tinypool": "^2.1.2",
+    "websocket-driver": "^0.8.3",
+    "@graphql-tools/executor-legacy-ws": "^1.1.36",
+    "@graphql-tools/utils": "^12.1.0",
+    "lodash-es": "^4.18.1",
+    "serialize-javascript": "^7.1.4",
+    "katex": "^0.19.1",
+    "altair-express-middleware": "^8.5.8",
+    "css-what": "^8.1.0",
+    "qs": "^6.16.1",
+    "uuid": "^11.1.1",
+    "openapi-to-postmanv2": {
+      "js-yaml": "^4.3.2",
+      "yaml": "^1.10.3"
+    },
+    "docusaurus-graphql-plugin": {
+      "marked": "^4.3.0",
+      "@graphql-tools/load": "^8.0.0",
+      "@graphql-tools/graphql-file-loader": "^8.0.0",
+      "@graphql-tools/json-file-loader": "^8.0.0",
+      "@graphql-tools/url-loader": "^8.0.0"
+    },
+    "@tailwindcss/typography": {
+      "postcss-selector-parser": "^6.1.5"
+    },
+    "postman-collection": {
+      "semver": "^7.8.6"
+    },
+    "altair-static": {
+      "zod": "^4.6.6"
+    }
   },
   "browserslist": {
     "production": [

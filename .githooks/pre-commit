@@ -17,9 +17,12 @@ fi
 # GraphQL plugin, so a stamp there is erased on the next run and only shows up
 # as diff noise. Nobody edits those files, so "who changed this" has no answer
 # worth recording. biome.json skips the same directory for the same reason.
+#
+# template/ is excluded because it mirrors the main site: stamping the copy
+# alone would leave it out of sync and block the next commit.
 raw=$(git diff --cached --name-only --diff-filter=AM || true)
 echo "[pre-commit] staged files: $(printf '%s' "$raw" | tr '\n' ' ')" 1>&2
-files=$(printf '%s' "$raw" | grep -E '\.(md|mdx)$' | grep -v -E '^docs/api/' || true)
+files=$(printf '%s' "$raw" | grep -E '\.(md|mdx)$' | grep -v -E '^(docs/api|template)/' || true)
 echo "[pre-commit] filtered files: $(printf '%s' "$files" | tr '\n' ' ')" 1>&2
 
 if [ -z "$files" ]; then

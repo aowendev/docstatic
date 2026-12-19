@@ -1,6 +1,6 @@
 ---
 modifiedBy: aowendev <aowen@translationcommons.org>
-lastmod: '2026-12-19T11:09:47.736Z'
+lastmod: '2026-12-19T10:54:16.287Z'
 ---
 
 # CSL schemas and styles
