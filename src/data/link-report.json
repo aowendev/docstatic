@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-09-10T07:48:08.148Z",
-  "lastCheckedAt": "2026-08-17T17:48:33.969Z",
-  "checked": false,
+  "generatedAt": "2026-12-19T10:23:03.191Z",
+  "lastCheckedAt": "2026-12-19T10:23:03.189Z",
+  "checked": true,
   "stats": {
     "total": 247,
     "ok": 208,
     "broken": 0,
-    "unverified": 0,
-    "unchecked": 1,
+    "unverified": 1,
+    "unchecked": 0,
     "skipped": 38,
     "centralized": 161,
     "migrationCandidates": 48
@@ -386,7 +386,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:27.841Z",
+      "checkedAt": "2026-12-19T10:22:53.916Z",
       "hreflang": false
     },
     {
@@ -400,7 +400,8 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:27.831Z",
+      "redirectedTo": "https://frontmatter.codes/docs/",
+      "checkedAt": "2026-12-19T10:22:54.110Z",
       "hreflang": false
     },
     {
@@ -414,7 +415,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:27.859Z",
+      "checkedAt": "2026-12-19T10:22:53.820Z",
       "hreflang": false
     },
     {
@@ -428,7 +429,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:28.388Z",
+      "checkedAt": "2026-12-19T10:22:54.162Z",
       "hreflang": false
     },
     {
@@ -442,7 +443,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:27.791Z",
+      "checkedAt": "2026-12-19T10:22:53.508Z",
       "hreflang": false
     },
     {
@@ -456,7 +457,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:27.787Z",
+      "checkedAt": "2026-12-19T10:22:53.920Z",
       "hreflang": false
     },
     {
@@ -470,8 +471,8 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "redirectedTo": "https://support.microsoft.com/en-US/Outlook/pop-imap-and-smtp-settings-for-outlook-com",
-      "checkedAt": "2026-08-17T17:48:28.093Z",
+      "redirectedTo": "https://support.microsoft.com/en-us/outlook/pop-imap-and-smtp-settings-for-outlook-com",
+      "checkedAt": "2026-12-19T10:22:53.849Z",
       "hreflang": false
     },
     {
@@ -485,7 +486,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:27.973Z",
+      "checkedAt": "2026-12-19T10:22:53.613Z",
       "hreflang": false
     },
     {
@@ -499,7 +500,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:28.442Z",
+      "checkedAt": "2026-12-19T10:22:54.145Z",
       "hreflang": false
     },
     {
@@ -513,7 +514,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:28.314Z",
+      "checkedAt": "2026-12-19T10:22:54.153Z",
       "hreflang": false
     },
     {
@@ -527,7 +528,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:27.958Z",
+      "checkedAt": "2026-12-19T10:22:53.988Z",
       "hreflang": false
     },
     {
@@ -541,7 +542,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:27.878Z",
+      "checkedAt": "2026-12-19T10:22:53.894Z",
       "hreflang": false
     },
     {
@@ -555,7 +556,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:28.839Z",
+      "checkedAt": "2026-12-19T10:22:54.537Z",
       "hreflang": false
     },
     {
@@ -588,7 +589,7 @@
       "reason": "HTTP 200",
       "code": 200,
       "redirectedTo": "https://github.com/PaloAltoNetworks/docusaurus-openapi-docs?tab=readme-ov-file",
-      "checkedAt": "2026-08-17T17:48:28.462Z",
+      "checkedAt": "2026-12-19T10:22:54.532Z",
       "hreflang": false
     },
     {
@@ -603,7 +604,7 @@
       "reason": "HTTP 200",
       "code": 200,
       "redirectedTo": "https://github.com/Zhouzi/docusaurus-graphql-plugin?tab=readme-ov-file",
-      "checkedAt": "2026-08-17T17:48:28.901Z",
+      "checkedAt": "2026-12-19T10:22:54.359Z",
       "hreflang": false
     },
     {
@@ -689,7 +690,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:28.077Z",
+      "checkedAt": "2026-12-19T10:22:54.125Z",
       "hreflang": false
     },
     {
@@ -712,7 +713,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:28.117Z",
+      "checkedAt": "2026-12-19T10:22:54.400Z",
       "hreflang": false
     },
     {
@@ -723,8 +724,10 @@
       "line": 130,
       "source": "doc",
       "inUrlsJson": false,
-      "status": "unchecked",
-      "reason": "Not checked yet",
+      "status": "ok",
+      "reason": "HTTP 200",
+      "code": 200,
+      "checkedAt": "2026-12-19T10:22:54.644Z",
       "hreflang": false
     },
     {
@@ -747,7 +750,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:28.137Z",
+      "checkedAt": "2026-12-19T10:22:54.440Z",
       "hreflang": false
     },
     {
@@ -770,7 +773,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:28.260Z",
+      "checkedAt": "2026-12-19T10:22:54.342Z",
       "hreflang": false
     },
     {
@@ -784,7 +787,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:28.165Z",
+      "checkedAt": "2026-12-19T10:22:54.354Z",
       "hreflang": false
     },
     {
@@ -798,7 +801,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:28.332Z",
+      "checkedAt": "2026-12-19T10:22:54.647Z",
       "hreflang": false
     },
     {
@@ -938,7 +941,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:28.397Z",
+      "checkedAt": "2026-12-19T10:22:54.626Z",
       "hreflang": false
     },
     {
@@ -952,7 +955,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:28.463Z",
+      "checkedAt": "2026-12-19T10:22:54.771Z",
       "hreflang": false
     },
     {
@@ -975,7 +978,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:28.459Z",
+      "checkedAt": "2026-12-19T10:22:54.578Z",
       "hreflang": false
     },
     {
@@ -1016,7 +1019,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:29.472Z",
+      "checkedAt": "2026-12-19T10:22:54.645Z",
       "hreflang": false
     },
     {
@@ -1031,7 +1034,7 @@
       "reason": "HTTP 200",
       "code": 200,
       "redirectedTo": "https://docstatic.com/docs/guides/markdown-features/toc",
-      "checkedAt": "2026-08-17T17:48:28.529Z",
+      "checkedAt": "2026-12-19T10:22:54.675Z",
       "hreflang": false
     },
     {
@@ -1051,10 +1054,10 @@
       "line": 4,
       "source": "doc",
       "inUrlsJson": false,
-      "status": "ok",
-      "reason": "HTTP 200",
-      "code": 200,
-      "checkedAt": "2026-08-17T17:48:28.553Z",
+      "status": "unverified",
+      "reason": "HTTP 403 — access restricted, check manually",
+      "code": 403,
+      "checkedAt": "2026-12-19T10:22:54.610Z",
       "hreflang": false
     },
     {
@@ -1069,7 +1072,7 @@
       "reason": "HTTP 200",
       "code": 200,
       "redirectedTo": "https://vale.sh/",
-      "checkedAt": "2026-08-17T17:48:28.571Z",
+      "checkedAt": "2026-12-19T10:22:55.015Z",
       "hreflang": false
     },
     {
@@ -1083,7 +1086,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:28.593Z",
+      "checkedAt": "2026-12-19T10:22:55.183Z",
       "hreflang": false
     },
     {
@@ -1097,7 +1100,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:28.590Z",
+      "checkedAt": "2026-12-19T10:22:54.972Z",
       "hreflang": false
     },
     {
@@ -1111,7 +1114,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:28.908Z",
+      "checkedAt": "2026-12-19T10:22:54.948Z",
       "hreflang": false
     },
     {
@@ -1126,7 +1129,7 @@
       "reason": "HTTP 200",
       "code": 200,
       "redirectedTo": "https://eclipseide.org/",
-      "checkedAt": "2026-08-17T17:48:28.991Z",
+      "checkedAt": "2026-12-19T10:22:55.080Z",
       "hreflang": false
     },
     {
@@ -1140,7 +1143,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:29.193Z",
+      "checkedAt": "2026-12-19T10:22:55.206Z",
       "hreflang": false
     },
     {
@@ -1163,7 +1166,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:29.099Z",
+      "checkedAt": "2026-12-19T10:22:55.277Z",
       "hreflang": false
     },
     {
@@ -1204,7 +1207,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:28.838Z",
+      "checkedAt": "2026-12-19T10:22:56.072Z",
       "hreflang": false
     },
     {
@@ -1218,7 +1221,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:28.995Z",
+      "checkedAt": "2026-12-19T10:22:55.139Z",
       "hreflang": false
     },
     {
@@ -1232,7 +1235,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:28.899Z",
+      "checkedAt": "2026-12-19T10:22:55.220Z",
       "hreflang": false
     },
     {
@@ -1246,7 +1249,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:28.984Z",
+      "checkedAt": "2026-12-19T10:22:55.240Z",
       "hreflang": false
     },
     {
@@ -1260,7 +1263,8 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:28.942Z",
+      "redirectedTo": "https://openapis.org/",
+      "checkedAt": "2026-12-19T10:22:56.100Z",
       "hreflang": false
     },
     {
@@ -1283,7 +1287,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:28.971Z",
+      "checkedAt": "2026-12-19T10:22:55.615Z",
       "hreflang": false
     },
     {
@@ -1297,7 +1301,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:28.991Z",
+      "checkedAt": "2026-12-19T10:22:55.265Z",
       "hreflang": false
     },
     {
@@ -1320,7 +1324,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:29.504Z",
+      "checkedAt": "2026-12-19T10:22:55.744Z",
       "hreflang": false
     },
     {
@@ -1335,7 +1339,7 @@
       "reason": "HTTP 200",
       "code": 200,
       "redirectedTo": "https://github.com/oramasearch/orama/tree/main/packages/plugin-docusaurus-v3",
-      "checkedAt": "2026-08-17T17:48:29.844Z",
+      "checkedAt": "2026-12-19T10:22:55.866Z",
       "hreflang": false
     },
     {
@@ -1349,7 +1353,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:29.328Z",
+      "checkedAt": "2026-12-19T10:22:56.230Z",
       "hreflang": false
     },
     {
@@ -1363,7 +1367,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:29.049Z",
+      "checkedAt": "2026-12-19T10:22:56.482Z",
       "hreflang": false
     },
     {
@@ -1377,7 +1381,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:29.189Z",
+      "checkedAt": "2026-12-19T10:22:55.412Z",
       "hreflang": false
     },
     {
@@ -1391,7 +1395,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:29.170Z",
+      "checkedAt": "2026-12-19T10:22:55.599Z",
       "hreflang": false
     },
     {
@@ -1406,7 +1410,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:29.226Z"
+      "checkedAt": "2026-12-19T10:22:56.236Z"
     },
     {
       "text": "apple-app-specific-passwords",
@@ -1420,7 +1424,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:29.231Z"
+      "checkedAt": "2026-12-19T10:22:56.420Z"
     },
     {
       "text": "apple-app-specific-passwords",
@@ -1434,7 +1438,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:29.228Z"
+      "checkedAt": "2026-12-19T10:22:56.719Z"
     },
     {
       "text": "apple-app-specific-passwords",
@@ -1448,7 +1452,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:29.251Z"
+      "checkedAt": "2026-12-19T10:22:56.751Z"
     },
     {
       "text": "apple-app-specific-passwords",
@@ -1463,7 +1467,7 @@
       "reason": "HTTP 200",
       "code": 200,
       "redirectedTo": "https://support.apple.com/en-us/102654",
-      "checkedAt": "2026-08-17T17:48:29.355Z"
+      "checkedAt": "2026-12-19T10:22:56.238Z"
     },
     {
       "text": "biome-cli",
@@ -1477,7 +1481,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:29.485Z"
+      "checkedAt": "2026-12-19T10:22:56.553Z"
     },
     {
       "text": "biome-cli",
@@ -1491,7 +1495,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:29.353Z"
+      "checkedAt": "2026-12-19T10:22:56.625Z"
     },
     {
       "text": "biome-cli",
@@ -1505,7 +1509,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:30.114Z"
+      "checkedAt": "2026-12-19T10:22:56.592Z"
     },
     {
       "text": "biome-cli",
@@ -1519,7 +1523,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:30.208Z"
+      "checkedAt": "2026-12-19T10:22:56.698Z"
     },
     {
       "text": "cals-table-model",
@@ -1533,7 +1537,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:29.680Z"
+      "checkedAt": "2026-12-19T10:22:56.790Z"
     },
     {
       "text": "docusaurus",
@@ -1547,7 +1551,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:29.523Z"
+      "checkedAt": "2026-12-19T10:22:56.691Z"
     },
     {
       "text": "docusaurus",
@@ -1561,7 +1565,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:29.540Z"
+      "checkedAt": "2026-12-19T10:22:56.993Z"
     },
     {
       "text": "docusaurus-advanced-guides",
@@ -1575,7 +1579,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:29.837Z"
+      "checkedAt": "2026-12-19T10:22:57.178Z"
     },
     {
       "text": "docusaurus-advanced-guides",
@@ -1589,7 +1593,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:29.797Z"
+      "checkedAt": "2026-12-19T10:22:57.089Z"
     },
     {
       "text": "docusaurus-autogenerated",
@@ -1604,7 +1608,7 @@
       "reason": "HTTP 200",
       "code": 200,
       "redirectedTo": "https://docusaurus.io/docs/sidebar/autogenerated",
-      "checkedAt": "2026-08-17T17:48:30.611Z"
+      "checkedAt": "2026-12-19T10:22:57.213Z"
     },
     {
       "text": "docusaurus-autogenerated",
@@ -1619,7 +1623,7 @@
       "reason": "HTTP 200",
       "code": 200,
       "redirectedTo": "https://docusaurus.io/fr/docs/sidebar/autogenerated",
-      "checkedAt": "2026-08-17T17:48:29.970Z"
+      "checkedAt": "2026-12-19T10:22:57.257Z"
     },
     {
       "text": "docusaurus-blog",
@@ -1633,7 +1637,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:29.740Z"
+      "checkedAt": "2026-12-19T10:22:56.784Z"
     },
     {
       "text": "docusaurus-blog",
@@ -1647,7 +1651,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:30.195Z"
+      "checkedAt": "2026-12-19T10:22:57.331Z"
     },
     {
       "text": "docusaurus-blog-plugin-api-reference",
@@ -1661,7 +1665,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:30.663Z"
+      "checkedAt": "2026-12-19T10:22:57.135Z"
     },
     {
       "text": "docusaurus-blog-plugin-api-reference",
@@ -1675,7 +1679,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:30.509Z"
+      "checkedAt": "2026-12-19T10:22:57.149Z"
     },
     {
       "text": "docusaurus-browser-support",
@@ -1689,7 +1693,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:29.895Z"
+      "checkedAt": "2026-12-19T10:22:57.316Z"
     },
     {
       "text": "docusaurus-browser-support",
@@ -1703,7 +1707,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:30.067Z"
+      "checkedAt": "2026-12-19T10:22:57.600Z"
     },
     {
       "text": "docusaurus-cli",
@@ -1717,7 +1721,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:30.949Z"
+      "checkedAt": "2026-12-19T10:22:57.395Z"
     },
     {
       "text": "docusaurus-cli",
@@ -1731,7 +1735,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:30.535Z"
+      "checkedAt": "2026-12-19T10:22:57.646Z"
     },
     {
       "text": "docusaurus-configuration",
@@ -1745,7 +1749,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:30.166Z"
+      "checkedAt": "2026-12-19T10:22:57.677Z"
     },
     {
       "text": "docusaurus-configuration",
@@ -1759,7 +1763,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:30.692Z"
+      "checkedAt": "2026-12-19T10:22:57.782Z"
     },
     {
       "text": "docusaurus-create-a-doc",
@@ -1773,7 +1777,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:30.264Z"
+      "checkedAt": "2026-12-19T10:22:57.546Z"
     },
     {
       "text": "docusaurus-create-a-doc",
@@ -1787,7 +1791,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:30.391Z"
+      "checkedAt": "2026-12-19T10:22:57.380Z"
     },
     {
       "text": "docusaurus-creating-pages",
@@ -1801,7 +1805,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:30.453Z"
+      "checkedAt": "2026-12-19T10:22:57.850Z"
     },
     {
       "text": "docusaurus-creating-pages",
@@ -1815,7 +1819,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:30.679Z"
+      "checkedAt": "2026-12-19T10:22:57.895Z"
     },
     {
       "text": "docusaurus-deployment",
@@ -1830,7 +1834,7 @@
       "reason": "HTTP 200",
       "code": 200,
       "redirectedTo": "https://docusaurus.io/docs/deployment",
-      "checkedAt": "2026-08-17T17:48:31.261Z"
+      "checkedAt": "2026-12-19T10:22:57.569Z"
     },
     {
       "text": "docusaurus-deployment",
@@ -1845,7 +1849,7 @@
       "reason": "HTTP 200",
       "code": 200,
       "redirectedTo": "https://docusaurus.io/fr/docs/deployment",
-      "checkedAt": "2026-08-17T17:48:30.934Z"
+      "checkedAt": "2026-12-19T10:22:58.171Z"
     },
     {
       "text": "docusaurus-diagrams",
@@ -1859,7 +1863,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:31.494Z"
+      "checkedAt": "2026-12-19T10:22:57.834Z"
     },
     {
       "text": "docusaurus-diagrams",
@@ -1873,7 +1877,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:31.145Z"
+      "checkedAt": "2026-12-19T10:22:57.919Z"
     },
     {
       "text": "docusaurus-docs-introduction",
@@ -1887,7 +1891,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:30.714Z"
+      "checkedAt": "2026-12-19T10:22:57.918Z"
     },
     {
       "text": "docusaurus-docs-introduction",
@@ -1901,7 +1905,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:30.937Z"
+      "checkedAt": "2026-12-19T10:22:58.229Z"
     },
     {
       "text": "docusaurus-docs-plugin-api-reference",
@@ -1915,7 +1919,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:30.855Z"
+      "checkedAt": "2026-12-19T10:22:58.063Z"
     },
     {
       "text": "docusaurus-docs-plugin-api-reference",
@@ -1929,7 +1933,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:30.768Z"
+      "checkedAt": "2026-12-19T10:22:58.154Z"
     },
     {
       "text": "docusaurus-guides",
@@ -1943,7 +1947,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:30.835Z"
+      "checkedAt": "2026-12-19T10:22:58.127Z"
     },
     {
       "text": "docusaurus-guides",
@@ -1957,7 +1961,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:31.313Z"
+      "checkedAt": "2026-12-19T10:22:58.166Z"
     },
     {
       "text": "docusaurus-head-metadata",
@@ -1971,7 +1975,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:31.304Z"
+      "checkedAt": "2026-12-19T10:22:58.192Z"
     },
     {
       "text": "docusaurus-head-metadata",
@@ -1985,7 +1989,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:31.106Z"
+      "checkedAt": "2026-12-19T10:22:58.194Z"
     },
     {
       "text": "docusaurus-headings-and-table-of-contents",
@@ -1999,7 +2003,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:31.116Z"
+      "checkedAt": "2026-12-19T10:22:58.325Z"
     },
     {
       "text": "docusaurus-headings-and-table-of-contents",
@@ -2013,7 +2017,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:31.591Z"
+      "checkedAt": "2026-12-19T10:22:58.666Z"
     },
     {
       "text": "docusaurus-i18n-introduction",
@@ -2027,7 +2031,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:31.152Z"
+      "checkedAt": "2026-12-19T10:22:58.583Z"
     },
     {
       "text": "docusaurus-i18n-introduction",
@@ -2041,7 +2045,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:31.170Z"
+      "checkedAt": "2026-12-19T10:22:58.477Z"
     },
     {
       "text": "docusaurus-markdown-features",
@@ -2055,7 +2059,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:31.595Z"
+      "checkedAt": "2026-12-19T10:22:58.244Z"
     },
     {
       "text": "docusaurus-markdown-features",
@@ -2069,7 +2073,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:31.457Z"
+      "checkedAt": "2026-12-19T10:22:58.511Z"
     },
     {
       "text": "docusaurus-markdown-links",
@@ -2083,7 +2087,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:31.454Z"
+      "checkedAt": "2026-12-19T10:22:58.728Z"
     },
     {
       "text": "docusaurus-markdown-links",
@@ -2097,7 +2101,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:31.321Z"
+      "checkedAt": "2026-12-19T10:22:58.760Z"
     },
     {
       "text": "docusaurus-mdx-and-react",
@@ -2111,7 +2115,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:31.505Z"
+      "checkedAt": "2026-12-19T10:22:58.507Z"
     },
     {
       "text": "docusaurus-mdx-and-react",
@@ -2125,7 +2129,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:31.388Z"
+      "checkedAt": "2026-12-19T10:22:58.677Z"
     },
     {
       "text": "docusaurus-mdx-plugins",
@@ -2139,7 +2143,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:31.763Z"
+      "checkedAt": "2026-12-19T10:22:59.022Z"
     },
     {
       "text": "docusaurus-mdx-plugins",
@@ -2153,7 +2157,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:31.766Z"
+      "checkedAt": "2026-12-19T10:22:58.831Z"
     },
     {
       "text": "docusaurus-monorepos",
@@ -2168,7 +2172,7 @@
       "reason": "HTTP 200",
       "code": 200,
       "redirectedTo": "https://docusaurus.io/docs/installation",
-      "checkedAt": "2026-08-17T17:48:31.513Z"
+      "checkedAt": "2026-12-19T10:22:58.675Z"
     },
     {
       "text": "docusaurus-monorepos",
@@ -2183,7 +2187,7 @@
       "reason": "HTTP 200",
       "code": 200,
       "redirectedTo": "https://docusaurus.io/fr/docs/installation",
-      "checkedAt": "2026-08-17T17:48:32.218Z"
+      "checkedAt": "2026-12-19T10:22:58.861Z"
     },
     {
       "text": "docusaurus-pages-plugin",
@@ -2197,7 +2201,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:31.858Z"
+      "checkedAt": "2026-12-19T10:22:59.204Z"
     },
     {
       "text": "docusaurus-pages-plugin",
@@ -2211,7 +2215,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:31.561Z"
+      "checkedAt": "2026-12-19T10:22:59.025Z"
     },
     {
       "text": "docusaurus-search",
@@ -2226,7 +2230,7 @@
       "reason": "HTTP 200",
       "code": 200,
       "redirectedTo": "https://docusaurus.io/docs/search",
-      "checkedAt": "2026-08-17T17:48:32.149Z"
+      "checkedAt": "2026-12-19T10:22:58.916Z"
     },
     {
       "text": "docusaurus-search",
@@ -2241,7 +2245,7 @@
       "reason": "HTTP 200",
       "code": 200,
       "redirectedTo": "https://docusaurus.io/fr/docs/search",
-      "checkedAt": "2026-08-17T17:48:32.046Z"
+      "checkedAt": "2026-12-19T10:22:59.314Z"
     },
     {
       "text": "docusaurus-static-assets",
@@ -2255,7 +2259,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.298Z"
+      "checkedAt": "2026-12-19T10:22:59.290Z"
     },
     {
       "text": "docusaurus-static-assets",
@@ -2269,7 +2273,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.178Z"
+      "checkedAt": "2026-12-19T10:22:59.131Z"
     },
     {
       "text": "docusaurus-tabs",
@@ -2283,7 +2287,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.051Z"
+      "checkedAt": "2026-12-19T10:22:59.212Z"
     },
     {
       "text": "docusaurus-tabs",
@@ -2297,7 +2301,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:31.823Z"
+      "checkedAt": "2026-12-19T10:22:59.462Z"
     },
     {
       "text": "docusaurus-using-plugins",
@@ -2311,7 +2315,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.391Z"
+      "checkedAt": "2026-12-19T10:22:59.295Z"
     },
     {
       "text": "docusaurus-using-plugins",
@@ -2325,7 +2329,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.382Z"
+      "checkedAt": "2026-12-19T10:22:59.341Z"
     },
     {
       "text": "github",
@@ -2339,7 +2343,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.076Z"
+      "checkedAt": "2026-12-19T10:22:59.159Z"
     },
     {
       "text": "github-actions",
@@ -2353,7 +2357,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.089Z"
+      "checkedAt": "2026-12-19T10:22:59.208Z"
     },
     {
       "text": "github-actions",
@@ -2367,7 +2371,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.100Z"
+      "checkedAt": "2026-12-19T10:23:00.500Z"
     },
     {
       "text": "github-actions",
@@ -2381,7 +2385,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.112Z"
+      "checkedAt": "2026-12-19T10:22:59.317Z"
     },
     {
       "text": "github-actions",
@@ -2395,7 +2399,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.125Z"
+      "checkedAt": "2026-12-19T10:22:59.323Z"
     },
     {
       "text": "github-actions",
@@ -2409,7 +2413,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.125Z"
+      "checkedAt": "2026-12-19T10:22:59.323Z"
     },
     {
       "text": "github-pages",
@@ -2423,7 +2427,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.140Z"
+      "checkedAt": "2026-12-19T10:22:59.319Z"
     },
     {
       "text": "github-pages",
@@ -2437,7 +2441,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.146Z"
+      "checkedAt": "2026-12-19T10:22:59.583Z"
     },
     {
       "text": "github-pages",
@@ -2451,7 +2455,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.159Z"
+      "checkedAt": "2026-12-19T10:22:59.424Z"
     },
     {
       "text": "github-pages",
@@ -2465,7 +2469,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.162Z"
+      "checkedAt": "2026-12-19T10:22:59.425Z"
     },
     {
       "text": "github-pages",
@@ -2479,7 +2483,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.170Z"
+      "checkedAt": "2026-12-19T10:22:59.425Z"
     },
     {
       "text": "github-use-secrets",
@@ -2493,7 +2497,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.183Z"
+      "checkedAt": "2026-12-19T10:22:59.431Z"
     },
     {
       "text": "github-use-secrets",
@@ -2507,7 +2511,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.184Z"
+      "checkedAt": "2026-12-19T10:22:59.910Z"
     },
     {
       "text": "github-use-secrets",
@@ -2521,7 +2525,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.184Z"
+      "checkedAt": "2026-12-19T10:22:59.910Z"
     },
     {
       "text": "github-use-secrets",
@@ -2535,7 +2539,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.190Z"
+      "checkedAt": "2026-12-19T10:22:59.992Z"
     },
     {
       "text": "github-use-secrets",
@@ -2549,7 +2553,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.200Z"
+      "checkedAt": "2026-12-19T10:22:59.954Z"
     },
     {
       "text": "icloud-mailserver",
@@ -2563,7 +2567,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.222Z"
+      "checkedAt": "2026-12-19T10:23:00.397Z"
     },
     {
       "text": "icloud-mailserver",
@@ -2577,7 +2581,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.224Z"
+      "checkedAt": "2026-12-19T10:23:00.485Z"
     },
     {
       "text": "icloud-mailserver",
@@ -2591,7 +2595,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.229Z"
+      "checkedAt": "2026-12-19T10:23:00.263Z"
     },
     {
       "text": "icloud-mailserver",
@@ -2605,7 +2609,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.240Z"
+      "checkedAt": "2026-12-19T10:23:00.453Z"
     },
     {
       "text": "infima",
@@ -2619,7 +2623,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.397Z"
+      "checkedAt": "2026-12-19T10:23:00.254Z"
     },
     {
       "text": "katex",
@@ -2634,7 +2638,7 @@
       "reason": "HTTP 200",
       "code": 200,
       "redirectedTo": "https://katex.org/",
-      "checkedAt": "2026-08-17T17:48:32.331Z"
+      "checkedAt": "2026-12-19T10:23:00.185Z"
     },
     {
       "text": "languagetool",
@@ -2648,7 +2652,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.540Z"
+      "checkedAt": "2026-12-19T10:23:00.335Z"
     },
     {
       "text": "languagetool",
@@ -2662,7 +2666,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.467Z"
+      "checkedAt": "2026-12-19T10:23:00.523Z"
     },
     {
       "text": "languagetool",
@@ -2676,7 +2680,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.546Z"
+      "checkedAt": "2026-12-19T10:23:00.600Z"
     },
     {
       "text": "languagetool",
@@ -2690,7 +2694,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.589Z"
+      "checkedAt": "2026-12-19T10:23:00.499Z"
     },
     {
       "text": "languagetool-business",
@@ -2704,7 +2708,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.605Z"
+      "checkedAt": "2026-12-19T10:23:00.667Z"
     },
     {
       "text": "languagetool-business",
@@ -2718,7 +2722,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.707Z"
+      "checkedAt": "2026-12-19T10:23:00.630Z"
     },
     {
       "text": "languagetool-business",
@@ -2732,7 +2736,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.670Z"
+      "checkedAt": "2026-12-19T10:23:00.793Z"
     },
     {
       "text": "languagetool-business",
@@ -2746,7 +2750,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.752Z"
+      "checkedAt": "2026-12-19T10:23:00.713Z"
     },
     {
       "text": "langaugetool-premium",
@@ -2760,7 +2764,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.973Z"
+      "checkedAt": "2026-12-19T10:23:01.095Z"
     },
     {
       "text": "langaugetool-premium",
@@ -2774,7 +2778,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.783Z"
+      "checkedAt": "2026-12-19T10:23:00.731Z"
     },
     {
       "text": "langaugetool-premium",
@@ -2788,7 +2792,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.800Z"
+      "checkedAt": "2026-12-19T10:23:00.847Z"
     },
     {
       "text": "langaugetool-premium",
@@ -2802,7 +2806,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.798Z"
+      "checkedAt": "2026-12-19T10:23:00.921Z"
     },
     {
       "text": "langaugetool-register",
@@ -2816,7 +2820,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.941Z"
+      "checkedAt": "2026-12-19T10:23:00.937Z"
     },
     {
       "text": "langaugetool-register",
@@ -2830,7 +2834,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.967Z"
+      "checkedAt": "2026-12-19T10:23:00.972Z"
     },
     {
       "text": "langaugetool-register",
@@ -2844,7 +2848,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.948Z"
+      "checkedAt": "2026-12-19T10:23:00.939Z"
     },
     {
       "text": "langaugetool-register",
@@ -2858,7 +2862,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:32.958Z"
+      "checkedAt": "2026-12-19T10:23:00.970Z"
     },
     {
       "text": "langaugetool-development",
@@ -2872,7 +2876,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.004Z"
+      "checkedAt": "2026-12-19T10:23:01.018Z"
     },
     {
       "text": "langaugetool-development",
@@ -2886,7 +2890,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.015Z"
+      "checkedAt": "2026-12-19T10:23:01.073Z"
     },
     {
       "text": "langaugetool-development",
@@ -2900,7 +2904,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.217Z"
+      "checkedAt": "2026-12-19T10:23:01.139Z"
     },
     {
       "text": "langaugetool-development",
@@ -2914,7 +2918,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.256Z"
+      "checkedAt": "2026-12-19T10:23:01.178Z"
     },
     {
       "text": "lunr",
@@ -2928,7 +2932,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.000Z"
+      "checkedAt": "2026-12-19T10:23:01.020Z"
     },
     {
       "text": "markprompt",
@@ -2942,7 +2946,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.470Z"
+      "checkedAt": "2026-12-19T10:23:01.584Z"
     },
     {
       "text": "mermaid",
@@ -2956,7 +2960,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.035Z"
+      "checkedAt": "2026-12-19T10:23:01.447Z"
     },
     {
       "text": "node-js",
@@ -2970,7 +2974,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.069Z"
+      "checkedAt": "2026-12-19T10:23:01.075Z"
     },
     {
       "text": "node-js",
@@ -2985,7 +2989,7 @@
       "reason": "HTTP 200",
       "code": 200,
       "redirectedTo": "https://nodejs.org/en/",
-      "checkedAt": "2026-08-17T17:48:33.263Z"
+      "checkedAt": "2026-12-19T10:23:01.271Z"
     },
     {
       "text": "node-js",
@@ -2999,7 +3003,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.195Z"
+      "checkedAt": "2026-12-19T10:23:01.233Z"
     },
     {
       "text": "node-js",
@@ -3013,7 +3017,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.199Z"
+      "checkedAt": "2026-12-19T10:23:01.256Z"
     },
     {
       "text": "node-js",
@@ -3027,7 +3031,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.278Z"
+      "checkedAt": "2026-12-19T10:23:01.264Z"
     },
     {
       "text": "nodejs-prebuilt-installer",
@@ -3042,7 +3046,7 @@
       "reason": "HTTP 200",
       "code": 200,
       "redirectedTo": "https://nodejs.org/en/download",
-      "checkedAt": "2026-08-17T17:48:33.387Z"
+      "checkedAt": "2026-12-19T10:23:01.322Z"
     },
     {
       "text": "nodejs-prebuilt-installer",
@@ -3057,7 +3061,7 @@
       "reason": "HTTP 200",
       "code": 200,
       "redirectedTo": "https://nodejs.org/en/download",
-      "checkedAt": "2026-08-17T17:48:33.464Z"
+      "checkedAt": "2026-12-19T10:23:01.597Z"
     },
     {
       "text": "nodejs-prebuilt-installer",
@@ -3072,7 +3076,7 @@
       "reason": "HTTP 200",
       "code": 200,
       "redirectedTo": "https://nodejs.org/es/download",
-      "checkedAt": "2026-08-17T17:48:33.411Z"
+      "checkedAt": "2026-12-19T10:23:01.416Z"
     },
     {
       "text": "nodejs-prebuilt-installer",
@@ -3087,7 +3091,7 @@
       "reason": "HTTP 200",
       "code": 200,
       "redirectedTo": "https://nodejs.org/fr/download",
-      "checkedAt": "2026-08-17T17:48:33.486Z"
+      "checkedAt": "2026-12-19T10:23:01.456Z"
     },
     {
       "text": "nodejs-prebuilt-installer",
@@ -3102,7 +3106,7 @@
       "reason": "HTTP 200",
       "code": 200,
       "redirectedTo": "https://nodejs.org/ja/download",
-      "checkedAt": "2026-08-17T17:48:33.539Z"
+      "checkedAt": "2026-12-19T10:23:01.470Z"
     },
     {
       "text": "outlook",
@@ -3116,7 +3120,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.575Z"
+      "checkedAt": "2026-12-19T10:23:01.474Z"
     },
     {
       "text": "outlook",
@@ -3130,7 +3134,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.694Z"
+      "checkedAt": "2026-12-19T10:23:01.528Z"
     },
     {
       "text": "outlook",
@@ -3144,7 +3148,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.633Z"
+      "checkedAt": "2026-12-19T10:23:01.733Z"
     },
     {
       "text": "outlook",
@@ -3158,7 +3162,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.670Z"
+      "checkedAt": "2026-12-19T10:23:01.679Z"
     },
     {
       "text": "outlook",
@@ -3172,7 +3176,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.890Z"
+      "checkedAt": "2026-12-19T10:23:01.739Z"
     },
     {
       "text": "react",
@@ -3186,7 +3190,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.542Z"
+      "checkedAt": "2026-12-19T10:23:01.548Z"
     },
     {
       "text": "react",
@@ -3200,7 +3204,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.557Z"
+      "checkedAt": "2026-12-19T10:23:01.767Z"
     },
     {
       "text": "react",
@@ -3214,7 +3218,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.596Z"
+      "checkedAt": "2026-12-19T10:23:01.590Z"
     },
     {
       "text": "react",
@@ -3228,7 +3232,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.605Z"
+      "checkedAt": "2026-12-19T10:23:01.615Z"
     },
     {
       "text": "react",
@@ -3242,7 +3246,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.616Z"
+      "checkedAt": "2026-12-19T10:23:01.822Z"
     },
     {
       "text": "tinacms",
@@ -3256,7 +3260,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.651Z"
+      "checkedAt": "2026-12-19T10:23:01.673Z"
     },
     {
       "text": "vscodium",
@@ -3270,7 +3274,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.662Z"
+      "checkedAt": "2026-12-19T10:23:01.793Z"
     },
     {
       "text": "wikipedia-component-content-management-system",
@@ -3284,7 +3288,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.687Z"
+      "checkedAt": "2026-12-19T10:23:01.815Z"
     },
     {
       "text": "wikipedia-component-content-management-system",
@@ -3298,7 +3302,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.693Z"
+      "checkedAt": "2026-12-19T10:23:02.010Z"
     },
     {
       "text": "wikipedia-context-sensitive-help",
@@ -3312,7 +3316,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.718Z"
+      "checkedAt": "2026-12-19T10:23:01.971Z"
     },
     {
       "text": "wikipedia-context-sensitive-help",
@@ -3326,7 +3330,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.724Z"
+      "checkedAt": "2026-12-19T10:23:02.036Z"
     },
     {
       "text": "wikipedia-headless-content-management-system",
@@ -3340,7 +3344,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.740Z"
+      "checkedAt": "2026-12-19T10:23:01.807Z"
     },
     {
       "text": "wikipedia-headless-content-management-system",
@@ -3354,7 +3358,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.746Z"
+      "checkedAt": "2026-12-19T10:23:01.953Z"
     },
     {
       "text": "wikipedia-headless-content-management-system",
@@ -3368,7 +3372,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.773Z"
+      "checkedAt": "2026-12-19T10:23:02.004Z"
     },
     {
       "text": "wikipedia-headless-content-management-system",
@@ -3382,7 +3386,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.768Z"
+      "checkedAt": "2026-12-19T10:23:02.226Z"
     },
     {
       "text": "wikipedia-headless-content-management-system",
@@ -3396,7 +3400,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.771Z"
+      "checkedAt": "2026-12-19T10:23:02.156Z"
     },
     {
       "text": "wikipedia-i18n",
@@ -3410,7 +3414,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.799Z"
+      "checkedAt": "2026-12-19T10:23:01.890Z"
     },
     {
       "text": "wikipedia-i18n",
@@ -3424,7 +3428,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.791Z"
+      "checkedAt": "2026-12-19T10:23:02.174Z"
     },
     {
       "text": "wikipedia-i18n",
@@ -3438,7 +3442,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.814Z"
+      "checkedAt": "2026-12-19T10:23:02.298Z"
     },
     {
       "text": "wikipedia-i18n",
@@ -3452,7 +3456,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.820Z"
+      "checkedAt": "2026-12-19T10:23:02.151Z"
     },
     {
       "text": "wikipedia-i18n",
@@ -3466,7 +3470,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.845Z"
+      "checkedAt": "2026-12-19T10:23:02.311Z"
     },
     {
       "text": "wikipedia-information-architecture",
@@ -3480,7 +3484,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.850Z"
+      "checkedAt": "2026-12-19T10:23:02.094Z"
     },
     {
       "text": "wikipedia-information-architecture",
@@ -3494,7 +3498,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.847Z"
+      "checkedAt": "2026-12-19T10:23:02.238Z"
     },
     {
       "text": "wikipedia-information-architecture",
@@ -3508,7 +3512,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.866Z"
+      "checkedAt": "2026-12-19T10:23:02.483Z"
     },
     {
       "text": "wikipedia-information-architecture",
@@ -3522,7 +3526,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.879Z"
+      "checkedAt": "2026-12-19T10:23:02.598Z"
     },
     {
       "text": "wikipedia-information-architecture",
@@ -3536,7 +3540,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.887Z"
+      "checkedAt": "2026-12-19T10:23:02.399Z"
     },
     {
       "text": "wikipedia-online-help",
@@ -3550,7 +3554,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.897Z"
+      "checkedAt": "2026-12-19T10:23:02.499Z"
     },
     {
       "text": "wikipedia-online-help",
@@ -3564,7 +3568,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.920Z"
+      "checkedAt": "2026-12-19T10:23:03.189Z"
     },
     {
       "text": "wikipedia-online-help",
@@ -3578,7 +3582,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.925Z"
+      "checkedAt": "2026-12-19T10:23:02.479Z"
     },
     {
       "text": "wikipedia-online-help",
@@ -3592,7 +3596,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.924Z"
+      "checkedAt": "2026-12-19T10:23:02.646Z"
     },
     {
       "text": "wikipedia-static-site-generator",
@@ -3606,7 +3610,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.931Z"
+      "checkedAt": "2026-12-19T10:23:02.385Z"
     },
     {
       "text": "wikipedia-static-site-generator",
@@ -3621,7 +3625,7 @@
       "reason": "HTTP 200",
       "code": 200,
       "redirectedTo": "https://de.wikipedia.org/wiki/Statische_Webseite",
-      "checkedAt": "2026-08-17T17:48:33.948Z"
+      "checkedAt": "2026-12-19T10:23:02.805Z"
     },
     {
       "text": "wikipedia-static-site-generator",
@@ -3635,7 +3639,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.958Z"
+      "checkedAt": "2026-12-19T10:23:02.684Z"
     },
     {
       "text": "wikipedia-static-site-generator",
@@ -3649,7 +3653,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.957Z"
+      "checkedAt": "2026-12-19T10:23:02.748Z"
     },
     {
       "text": "wikipedia-static-site-generator",
@@ -3663,7 +3667,7 @@
       "status": "ok",
       "reason": "HTTP 200",
       "code": 200,
-      "checkedAt": "2026-08-17T17:48:33.969Z"
+      "checkedAt": "2026-12-19T10:23:02.872Z"
     }
   ]
 }
