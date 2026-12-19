@@ -1,5 +1,5 @@
 ---
-lastmod: '2026-08-15T09:53:48.959Z'
+lastmod: '2026-12-19T10:38:42.671Z'
 title: Creating pages
 tags:
   - "computer-languages"
@@ -39,4 +39,10 @@ Die React-Komponenten von docStatic sind global verfügbar. Wenn Sie eine Kompon
 <Passthrough type="jsx" string="<ColorGenerator />" summary="JSX Component" />
 ```
 
+<Admonition type="caution" title="Passthrough-Inhalte sind ausführbar">
+  Passthrough gibt seinen `string` als echtes Markup aus, anstatt ihn zu maskieren. Dadurch bleibt eine benutzerdefinierte Seite im CMS bearbeitbar. Das bedeutet aber auch, dass das Feld ausführbar ist: Ein dort eingegebenes `<script>`-Tag wird bei allen ausgeführt, die die veröffentlichte Seite besuchen. Behandeln Sie den CMS-Schreibzugriff auf eine Seite mit Passthrough so, als könnte damit Code auf der Website ausgeführt werden, und vergeben Sie Bearbeitungsrechte nur an Personen, denen Sie dies anvertrauen würden.
+</Admonition>
+
 Weitere Informationen finden Sie unter <Url urlKey="docusaurus-creating-pages" /> in der Docusaurus-Dokumentation.
+
+<RelatedTopics maxResults={7} />

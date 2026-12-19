@@ -1,5 +1,5 @@
 ---
-lastmod: '2026-08-19T14:49:59.725Z'
+lastmod: '2026-12-19T10:38:43.760Z'
 title: Creating pages
 tags:
   - "computer-languages"
@@ -39,4 +39,10 @@ Los componentes React de docStatic están disponibles globalmente. Pero si solo 
 <Passthrough type="jsx" string="<ColorGenerator />" summary="JSX Component" />
 ```
 
+<Admonition type="caution" title="El contenido de Passthrough es ejecutable">
+  Passthrough muestra su `string` como marcado real en lugar de escaparlo, lo que permite que una página personalizada siga siendo editable en el CMS. También significa que el campo es ejecutable: una etiqueta `<script>` introducida ahí se ejecuta para todas las personas que visiten la página publicada. Considera que el acceso de escritura en el CMS a una página que utiliza Passthrough equivale a poder ejecutar código en el sitio, y limita los permisos de edición a personas a las que confiarías esa capacidad.
+</Admonition>
+
 Para obtener más información, consulta <Url urlKey="docusaurus-creating-pages" /> en la documentación de Docusaurus.
+
+<RelatedTopics maxResults={7} />

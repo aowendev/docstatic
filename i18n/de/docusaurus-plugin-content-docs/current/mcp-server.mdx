@@ -1,5 +1,5 @@
 ---
-lastmod: '2026-12-19T10:21:53.753Z'
+lastmod: '2026-12-19T10:38:43.218Z'
 title: MCP Server Integration
 tags:
   - software
@@ -36,7 +36,7 @@ Der MCP-Server verbindet KI-Assistenten über den TinaCMS-GraphQL-Endpunkt direk
 
 * Node.js 24.0 oder höher, dieselbe Version, die auch docStatic selbst benötigt
 * Ein laufender docStatic-Entwicklungsserver (`npm run dev`)
-* TinaCMS-GraphQL-Endpunkt verfügbar unter `[localhost](http://localhost:4001/graphql`)
+* TinaCMS-GraphQL-Endpunkt verfügbar unter `http://localhost:4001/graphql`
 
 ## Einrichtung
 
@@ -68,9 +68,9 @@ npm run dev
 
 Dadurch werden gestartet:
 
-* Docusaurus unter `[http://localhost:3000`]\(http\://localhost:3000\`)
-* TinaCMS-Admin unter `[localhost](http://localhost:3000/admin`)
-* GraphQL-Endpunkt unter `[localhost](http://localhost:4001/graphql`)
+* Docusaurus unter `http://localhost:3000`
+* TinaCMS-Admin unter `http://localhost:3000/admin`
+* GraphQL-Endpunkt unter `http://localhost:4001/graphql`
 
 ### 4. MCP-Server ausführen
 
@@ -133,7 +133,7 @@ BefehlBeschreibung`npm run mcp:install`MCP-Server-Abhängigkeiten installieren`n
 **„GraphQL-Server läuft nicht“**
 
 * Stelle sicher, dass `npm run dev` im Hauptverzeichnis läuft
-* Überprüfe, ob `[localhost](http://localhost:4001/graphql`) erreichbar ist
+* Überprüfe, ob `http://localhost:4001/graphql` erreichbar ist
 * Überprüfe, ob TinaCMS vollständig gestartet wurde
 
 **„Verbindung abgelehnt“**

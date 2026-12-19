@@ -11,7 +11,7 @@ translate: false
 approved: false
 published: true
 unlisted: false
-lastmod: '2026-08-15T09:53:55.437Z'
+lastmod: '2026-12-19T10:38:44.961Z'
 modifiedBy: aowendev <aowen@translationcommons.org>
 ---
 
@@ -39,4 +39,10 @@ Les composants React de docStatic sont disponibles globalement. Mais si vous n'u
 <Passthrough type="jsx" string="<ColorGenerator />" summary="JSX Component" />
 ```
 
+<Admonition type="caution" title="Le contenu de Passthrough est exécutable">
+  Passthrough affiche sa valeur `string` sous forme de balisage réel au lieu de l'échapper, ce qui permet à une page personnalisée de rester modifiable dans le CMS. Cela signifie également que le champ est exécutable : une balise `<script>` saisie à cet endroit s'exécute pour toutes les personnes qui consultent la page publiée. Considérez que l'accès en écriture dans le CMS à une page utilisant Passthrough équivaut à pouvoir exécuter du code sur le site, et réservez les droits de modification aux personnes à qui vous confieriez cette possibilité.
+</Admonition>
+
 Pour plus d'informations, voir <Url urlKey="docusaurus-creating-pages" /> dans la documentation de Docusaurus.
+
+<RelatedTopics maxResults={7} />

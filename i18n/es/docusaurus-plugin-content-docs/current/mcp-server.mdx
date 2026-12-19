@@ -1,5 +1,5 @@
 ---
-lastmod: '2026-12-19T10:21:53.962Z'
+lastmod: '2026-12-19T10:38:44.357Z'
 title: MCP Server Integration
 tags:
   - software
@@ -36,7 +36,7 @@ El servidor MCP conecta a los asistentes de IA directamente con su documentació
 
 * Node.js 24.0 o superior, la misma versión que requiere el propio docStatic
 * Un servidor de desarrollo de docStatic en ejecución (`npm run dev`)
-* Punto final GraphQL de TinaCMS disponible en `[localhost](http://localhost:4001/graphql`)
+* Punto final GraphQL de TinaCMS disponible en `http://localhost:4001/graphql`
 
 ## Configuración
 
@@ -68,9 +68,9 @@ npm run dev
 
 Esto inicia:
 
-* Docusaurus en `[http://localhost:3000`]\(http\://localhost:3000\`)
-* El panel de administración de TinaCMS en `[localhost](http://localhost:3000/admin`)
-* El punto final de GraphQL en `[localhost](http://localhost:4001/graphql`)
+* Docusaurus en `http://localhost:3000`
+* El panel de administración de TinaCMS en `http://localhost:3000/admin`
+* El punto final de GraphQL en `http://localhost:4001/graphql`
 
 ### 4. Ejecutar el servidor MCP
 
@@ -133,7 +133,7 @@ ComandoDescripción`npm run mcp:install`Instalar las dependencias del servidor M
 **«El servidor GraphQL no se está ejecutando»**
 
 * Asegúrate de que `npm run dev` se está ejecutando en el directorio principal
-* Comprueba que se pueda acceder a `[localhost](http://localhost:4001/graphql`)
+* Comprueba que se pueda acceder a `http://localhost:4001/graphql`
 * Comprueba que TinaCMS se haya iniciado por completo
 
 **«Conexión rechazada»**

@@ -1,6 +1,6 @@
 ---
 help: null
-lastmod: '2026-08-15T09:53:58.850Z'
+lastmod: '2026-12-19T10:38:46.117Z'
 title: Creating pages
 tags:
   - "computer-languages"
@@ -45,6 +45,10 @@ docStatic の React コンポーネントはグローバルに利用可能です
 
 <Passthrough type="jsx" string="<ColorGenerator />" summary="JSX Component" />
 ```
+
+<Admonition type="caution" title="Passthrough のコンテンツは実行可能です">
+  Passthrough は `string` をエスケープせず、実際のマークアップとしてレンダリングします。これにより、カスタムページを CMS で編集できる状態に保てます。一方で、このフィールドは実行可能でもあります。ここに記述された `<script>` タグは、公開ページを訪れるすべてのユーザーの環境で実行されます。Passthrough を使用するページへの CMS の書き込み権限は、サイト上でコードを実行できる権限と同等とみなし、編集権限はそれを任せられる信頼できる人に限定してください。
+</Admonition>
 
 詳細については、Docusaurus ドキュメントの <Url urlKey="docusaurus-creating-pages" /> を参照してください。
 

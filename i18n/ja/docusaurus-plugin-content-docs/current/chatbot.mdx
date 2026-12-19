@@ -1,5 +1,5 @@
 ---
-lastmod: '2026-08-19T14:50:07.059Z'
+lastmod: '2026-12-19T10:38:46.048Z'
 modifiedBy: aowendev <aowen@translationcommons.org>
 title: Chatbot
 tags:
@@ -65,8 +65,8 @@ docStaticサイトは静的であり、独自のバックエンドを持たな�
 
 以下の例はあくまで参考実装です。これは docStatic によってデプロイされるものではなく、別途ホスト（たとえば Cloudflare Worker や Netlify Function など）し、独自の API キーをシークレットとして設定する必要があります。
 
-\<Tabs>
-  \<TabItem value="cloudflare" label="Cloudflare Worker">
+<Tabs>
+  <TabItem value="cloudflare" label="Cloudflare Worker">
 
 ```javascript
 export default {
@@ -96,8 +96,8 @@ export default {
 };
 ```
 
-  \</TabItem>
-  \<TabItem value="netlify" label="Netlify Function">
+  </TabItem>
+  <TabItem value="netlify" label="Netlify Function">
 
 ```javascript
 export default async (request) => {
@@ -124,8 +124,8 @@ export default async (request) => {
 };
 ```
 
-  \</TabItem>
-\</Tabs>
+  </TabItem>
+</Tabs>
 
 <Admonition type="caution" title="共有鍵をクライアント側に埋め込んではいけません">
   チャットボットの設定にある「エンドポイントURL」フィールドや、構築されたサイト内で公開されるその他の場所には、実際のAPIキーを入力しないでください。設定するエンドポイントは、ご自身で用意したバックエンドとし、APIキーはサーバー側のシークレットとして管理してください。

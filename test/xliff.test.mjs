@@ -22,6 +22,7 @@ import {
   parseMarkdownToTinaAst,
 } from "../src/utils/xliff.js";
 import { CURRENT, makeClient } from "./helpers/fake-tina-client.mjs";
+import { MiniDOMParser } from "./helpers/mini-dom-parser.mjs";
 
 const SAMPLE = `---
 title: Sample
@@ -228,4 +229,138 @@ test("parseJsxProps handles bare boolean props alongside typed ones", () => {
   assert.equal(props.initcap, true);
   assert.equal(props.count, 3);
   assert.equal(props.label, "x");
+});
+
+/**
+ * Context Help anchors. The component is registered in Tina as a lowercase
+ * `a` (src/theme/template.jsx), and the import side used to recognise only
+ * capitalised names. The anchor fell through to plain text, Tina escaped it,
+ * and translated pages shipped a literal `(jsx\:a id="help-example")...` in
+ * place of the link target.
+ */
+const ANCHOR_DOC = `---
+title: Anchors
+lastmod: "2026-01-01T00:00:00.000Z"
+---
+
+See [the example](/docs/context-help#help-example).
+
+<a id="help-example" />
+
+## Developers
+
+Text with \`<a id="in-code" />\` shown as code.
+`;
+
+// Runs a real export -> edit target -> import and returns the saved body.
+async function importTarget(target) {
+  const client = makeClient([{ name: "anchors", raw: ANCHOR_DOC }]);
+  let saved = null;
+  client.request = async ({ variables }) => {
+    saved = variables.params.body;
+    return { data: { updateI18n: { id: "anchors" } } };
+  };
+  const xml = await exportOutOfDateAsXliff(client, "fr");
+  const escaped = target
+    ?.replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;");
+  const edited =
+    target === undefined
+      ? xml
+      : xml.replace(/(<target[^>]*>)[\s\S]*?(<\/target>)/, (_m, a, b) =>
+          [a, escaped, b].join("")
+        );
+  const original = globalThis.DOMParser;
+  globalThis.DOMParser = MiniDOMParser;
+  try {
+    const results = await importXliffBundle(client, edited, "fr");
+    assert.equal(results[0].status, "updated", results[0].error);
+  } finally {
+    globalThis.DOMParser = original;
+  }
+  return saved;
+}
+
+function assertAnchor(body, id) {
+  const anchor = body.children.find((n) => n.name === "a");
+  assert.ok(anchor, `no anchor element in ${JSON.stringify(body)}`);
+  assert.equal(anchor.type, "mdxJsxFlowElement");
+  assert.deepEqual(anchor.props, { id });
+}
+
+test("a Context Help anchor is exported as a marker", async () => {
+  const xml = await exportOutOfDateAsXliff(
+    makeClient([{ name: "anchors", raw: ANCHOR_DOC }]),
+    "fr"
+  );
+  assert.match(xml, /\(jsx:a id=(?:"|&quot;)help-example(?:"|&quot;)\/\)/);
+});
+
+test("a Context Help anchor survives an export -> import round trip", async () => {
+  const body = await importTarget();
+  assertAnchor(body, "help-example");
+
+  const link = body.children[0].children.find((n) => n.type === "a");
+  assert.equal(link.url, "/docs/context-help#help-example");
+});
+
+for (const [label, target] of [
+  ["self-closing marker", '(jsx:a id="x"/)'],
+  ["empty paired marker", '(jsx:a id="x")(/jsx:a)'],
+  ["annotated marker", '(jsx:a id="x")(id:x)(/jsx:a)'],
+  [
+    "annotated marker with escaped colons",
+    '(jsx\\:a id="x")(id\\:x)(/jsx\\:a)',
+  ],
+  ["raw self-closing tag", '<a id="x" />'],
+  ["raw paired tag", '<a id="x"></a>'],
+]) {
+  test(`imports a Context Help anchor written as: ${label}`, async () => {
+    assertAnchor(await importTarget(`Avant.\n\n${target}\n\n## Titre`), "x");
+  });
+}
+
+test("an anchor directly under a paragraph is not absorbed into it", () => {
+  const ast = parseMarkdownToTinaAst('Avant.\n(jsx:a id="x"/)');
+  assert.deepEqual(
+    ast.children.map((n) => n.type),
+    ["p", "mdxJsxFlowElement"]
+  );
+});
+
+test("import restores components a CAT tool turned back into angle brackets", async () => {
+  const body = await importTarget(
+    '<Figure img="/a.png" />\n\n<Admonition type="note">Texte</Admonition>'
+  );
+  assert.deepEqual(
+    body.children.map((n) => n.name),
+    ["Figure", "Admonition"]
+  );
+});
+
+test("import leaves tags in code and unregistered lowercase tags alone", async () => {
+  const body = await importTarget(
+    'Utilisez `<a id="x" />` et `<Figure />` avec <slug>.\n\n```html\n<a id="y" />\n```'
+  );
+  const [p, code] = body.children;
+  assert.deepEqual(
+    p.children.filter((n) => n.code).map((n) => n.text),
+    ['<a id="x" />', "<Figure />"]
+  );
+  assert.match(p.children.at(-1).text, /<slug>/);
+  assert.match(JSON.stringify(code), /<a id=\\"y\\" \/>/);
+});
+
+test("URLs in inline code are exported verbatim, bare URLs still become links", async () => {
+  // Autolinking inside backticks produced `[localhost](http://localhost:3000`)
+  // in the XLIFF, which translated pages then shipped as garbled text.
+  const raw =
+    "---\ntitle: Urls\n---\n\nOpen `http://localhost:3000/admin` or https://example.com/docs now.\n";
+  const xml = await exportOutOfDateAsXliff(
+    makeClient([{ name: "urls", raw }]),
+    "fr"
+  );
+  assert.ok(xml.includes("`http://localhost:3000/admin`"));
+  assert.ok(xml.includes("[example.com](https://example.com/docs)"));
 });

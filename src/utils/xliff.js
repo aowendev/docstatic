@@ -91,6 +91,36 @@ export function outsideCodeFences(fn) {
   };
 }
 
+// Component names recognised by the JSX <-> marker conversions: capitalised
+// names, plus `a`, which is how the Context Help template is registered
+// (src/theme/template.jsx). Deliberately not "any lowercase name": `a` is the
+// only lowercase template, and prose such as `<slug>` is not a component.
+const JSX_NAME = "(?:[A-Z][\\w-]*|a(?![\\w-]))";
+const PAIRED_TAG_RE = new RegExp(
+  // (?<!/) stops a self-closing tag from being read as an opening one.
+  `<(${JSX_NAME})\\b([^>]*)(?<!/)>([\\s\\S]*?)</\\1>`,
+  "g"
+);
+const SELF_CLOSING_TAG_RE = new RegExp(`<(${JSX_NAME})\\b([^>]*)/>`, "g");
+
+// Run `fn` with `inline code` spans hidden from it, so documentation that shows
+// a tag in backticks is not rewritten as if it were the component itself.
+function outsideInlineCode(fn) {
+  return (s) => {
+    const spans = [];
+    const hidden = s.replace(
+      /`[^`\n]+`/g,
+      (m) => `\uE000${spans.push(m) - 1}\uE001`
+    );
+    return fn(hidden).replace(/\uE000(\d+)\uE001/g, (_m, i) => spans[i]);
+  };
+}
+
+// Prop annotations that serialization appends for translator visibility, e.g.
+// "(id:help-example)" after "(jsx:a id=...)". CAT tools may escape the colon.
+const PROP_ANNOTATION_RE =
+  /\)\s*\((?!jsx\\?:|\/?jsx\\?:)([a-zA-Z][\w-]*\\?:[^()]*)\)/g;
+
 // Convert angle-bracket JSX/MDX to a robust marker form that begins with
 // `(jsx:` so CAT tools like Swordfish won't treat tags as HTML and drop the
 // component name. Examples:
@@ -161,7 +191,7 @@ function angleToMarker(source) {
     return out;
   })(source);
   // self-closing
-  source = source.replace(/<([A-Z][\w-]*)\b([^>]*)\/>/g, (_m, name, props) => {
+  source = source.replace(SELF_CLOSING_TAG_RE, (_m, name, props) => {
     const p = props.trim().replace(/\s+/g, " ");
     return `(jsx:${name}${p ? ` ${p}` : ""}/)`;
   });
@@ -176,13 +206,10 @@ function angleToMarker(source) {
     }
   );
   // paired tags (non-greedy children)
-  source = source.replace(
-    /<([A-Z][\w-]*)\b([^>]*)>([\s\S]*?)<\/\1>/g,
-    (_m, name, props, children) => {
-      const p = props.trim().replace(/\s+/g, " ");
-      return `(jsx:${name}${p ? ` ${p}` : ""})${children}(/jsx:${name})`;
-    }
-  );
+  source = source.replace(PAIRED_TAG_RE, (_m, name, props, children) => {
+    const p = props.trim().replace(/\s+/g, " ");
+    return `(jsx:${name}${p ? ` ${p}` : ""})${children}(/jsx:${name})`;
+  });
   return source;
 }
 
@@ -412,7 +439,7 @@ export function parseJsxProps(rawProps) {
 // `(/jsx:Name)` never shows up, since that's not a marker this parser can
 // safely consume.
 function findInlineJsxMarker(text) {
-  const openRe = /\(jsx:([A-Z][\w-]*)\b/g;
+  const openRe = new RegExp(`\\(jsx:(${JSX_NAME})\\b`, "g");
   let m = openRe.exec(text);
   while (m) {
     const name = m[1];
@@ -461,7 +488,7 @@ function findInlineJsxMarker(text) {
 // `firstLineContent` holding whatever followed the opening tag on this
 // line). Returns null if `line` doesn't start with a JSX marker at all.
 function matchBlockJsxMarker(line) {
-  const nameMatch = /^\(jsx:([A-Z][\w-]*)\b/.exec(line);
+  const nameMatch = new RegExp(`^\\(jsx:(${JSX_NAME})\\b`).exec(line);
   if (!nameMatch) return null;
   const name = nameMatch[1];
   const propsStart = nameMatch[0].length;
@@ -904,7 +931,7 @@ export function parseMarkdownToTinaAst(md) {
       if (/^[*\-+]\s+/.test(cur)) break;
       if (/^\d+\.\s+/.test(cur)) break;
       if (/^>\s/.test(cur)) break;
-      if (/^\(jsx:[A-Z]/.test(cur)) break;
+      if (/^\(jsx:(?:[A-Z]|a(?![\w-]))/.test(cur)) break;
       paraLines.push(cur);
       i++;
     }
@@ -1767,7 +1794,7 @@ export async function exportOutOfDateAsXliff(client, language) {
         String(safeSource)
       );
       conv = outsideCodeFences(markdownLinksToInlineUrl)(conv);
-      conv = outsideCodeFences(htmlAnchorsToMarkdown)(conv);
+      conv = outsideCodeFences(outsideInlineCode(htmlAnchorsToMarkdown))(conv);
       // Convert JSX/marker props that look like links into explicit markdown
       // prior to angle->marker conversion so hrefs are visible to translators.
       conv = outsideCodeFences(convertJsxPropLinksToMarkdown)(conv);
@@ -1778,17 +1805,14 @@ export async function exportOutOfDateAsXliff(client, language) {
       // append parenthetical annotations here to avoid duplicate prop
       // annotations in the exported XLIFF. Translators will see props
       // inside the marker form itself.
-      conv = outsideCodeFences(angleToMarker)(conv);
+      conv = outsideCodeFences(outsideInlineCode(angleToMarker))(conv);
       // Strip prop-annotation parentheticals that serialization may have added
       // (e.g. "(variableSelection:..., initcap:false)") so CAT tools see only
       // the marker-form JSX. Translators can inspect props in the markers.
       // Uses a single robust regex: match any ')' followed by a parenthetical
       // containing key:value pairs (but not jsx: or /jsx: markers). This avoids
       // the previous [^)]* approach which failed when JSX props contained ')'.
-      conv = conv.replace(
-        /\)\s*\((?!jsx:|\/?jsx:)([a-zA-Z][\w-]*:[^()]*)\)/g,
-        ")"
-      );
+      conv = conv.replace(PROP_ANNOTATION_RE, ")");
       safeSource = conv;
     } catch {
       // ignore and fall back to raw source
@@ -1803,18 +1827,19 @@ export async function exportOutOfDateAsXliff(client, language) {
       String(u.targetBody || "")
     );
     safeTarget = outsideCodeFences(markdownLinksToInlineUrl)(safeTarget);
-    safeTarget = outsideCodeFences(htmlAnchorsToMarkdown)(safeTarget);
+    safeTarget = outsideCodeFences(outsideInlineCode(htmlAnchorsToMarkdown))(
+      safeTarget
+    );
     safeTarget = outsideCodeFences(convertJsxPropLinksToMarkdown)(safeTarget);
     // Convert JSX to marker form and strip annotations (same pipeline as source)
     try {
       safeTarget = outsideCodeFences((s) =>
         s.replace(/&lt;/g, "<").replace(/&gt;/g, ">")
       )(safeTarget);
-      safeTarget = outsideCodeFences(angleToMarker)(safeTarget);
-      safeTarget = safeTarget.replace(
-        /\)\s*\((?!jsx:|\/?jsx:)([a-zA-Z][\w-]*:[^()]*)\)/g,
-        ")"
+      safeTarget = outsideCodeFences(outsideInlineCode(angleToMarker))(
+        safeTarget
       );
+      safeTarget = safeTarget.replace(PROP_ANNOTATION_RE, ")");
     } catch {
       /* keep as-is on error */
     }
@@ -2060,10 +2085,7 @@ export async function importXliffBundle(
       // Single robust regex: match ')' followed by a parenthetical containing
       // key:value pairs (excluding jsx:/​/jsx: markers). Uses [^()]* for values
       // so props containing ')' in the preceding marker don't break matching.
-      rawTarget = rawTarget.replace(
-        /\)\s*\((?!jsx:|\/?jsx:)([a-zA-Z][\w-]*:[^()]*)\)/g,
-        ")"
-      );
+      rawTarget = rawTarget.replace(PROP_ANNOTATION_RE, ")");
 
       // Remove backslashes that CAT tools (e.g. Swordfish) insert before
       // markdown-significant characters. This must be done before we parse
@@ -2111,26 +2133,17 @@ export async function importXliffBundle(
     // HTML-entity angle brackets which extractVisible decodes back to real
     // angle brackets. We must NOT touch JSX inside fenced code blocks.
     try {
-      // Split on fenced code block boundaries, convert only outside fences
-      const fenceParts = rawTarget.split(/(^```[\s\S]*?^```)/m);
-      for (let fp = 0; fp < fenceParts.length; fp++) {
-        if (fp % 2 === 0) {
-          // Outside fenced code – convert angle-bracket JSX to marker form
-          // Paired: <Name props>content</Name>
-          fenceParts[fp] = fenceParts[fp].replace(
-            /<([A-Z][\w-]*)\b([^>]*)>([\s\S]*?)<\/\1>/g,
-            "(jsx:$1$2)$3(/jsx:$1)"
-          );
-          // Self-closing: <Name props />
-          fenceParts[fp] = fenceParts[fp].replace(
-            /<([A-Z][\w-]*)\b([^>]*)\s*\/>/g,
-            "(jsx:$1$2/)"
-          );
-        }
+      if (typeof parsedBody === "string") {
+        parsedBody = outsideCodeFences(
+          outsideInlineCode((s) =>
+            s
+              .replace(PAIRED_TAG_RE, "(jsx:$1$2)$3(/jsx:$1)")
+              .replace(SELF_CLOSING_TAG_RE, "(jsx:$1$2/)")
+          )
+        )(parsedBody);
       }
-      rawTarget = fenceParts.join("");
     } catch {
-      // Fence-aware JSX restoration is best-effort; leave rawTarget as it was
+      // Fence-aware JSX restoration is best-effort; leave parsedBody as it was
       // rather than failing the unit.
     }
     // The parseMarkdownToTinaAst parser handles marker-form JSX directly

@@ -1,5 +1,5 @@
 ---
-lastmod: '2026-12-19T10:21:54.382Z'
+lastmod: '2026-12-19T10:38:46.250Z'
 title: MCP Server Integration
 tags:
   - software
@@ -36,7 +36,7 @@ MCPサーバーは、TinaCMSのGraphQLエンドポイントを介してAIアシ�
 
 * Node.js 24.0 以降（docStatic 本体が要求するバージョンと同じ）
 * 実行中の docStatic 開発サーバー（`npm run dev`）
-* `[localhost](http://localhost:4001/graphql)` で利用可能な TinaCMS GraphQL エンドポイント
+* `http://localhost:4001/graphql` で利用可能な TinaCMS GraphQL エンドポイント
 
 ## セットアップ
 
@@ -68,9 +68,9 @@ npm run dev
 
 これにより、以下が起動します：
 
-* `[http://localhost:3000`]\(http\://localhost:3000\`) での Docusaurus
-* `[localhost](http://localhost:3000/admin)` での TinaCMS 管理画面
-* `[localhost](http://localhost:4001/graphql)` での GraphQL エンドポイント
+* `http://localhost:3000` での Docusaurus
+* `http://localhost:3000/admin` での TinaCMS 管理画面
+* `http://localhost:4001/graphql` での GraphQL エンドポイント
 
 ### 4. MCP サーバーの実行
 
@@ -133,7 +133,7 @@ Claude DesktopでMCPサーバーを使用するには、Claude DesktopのMCP設�
 **「GraphQL サーバーが実行されていません」**
 
 * メインディレクトリで `npm run dev` が実行されていることを確認してください
-* `[localhost](http://localhost:4001/graphql)` にアクセスできることを確認してください
+* `http://localhost:4001/graphql` にアクセスできることを確認してください
 * TinaCMS が完全に起動していることを確認してください
 
 **「接続が拒否されました」**

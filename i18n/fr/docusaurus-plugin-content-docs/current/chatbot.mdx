@@ -1,5 +1,5 @@
 ---
-lastmod: '2026-08-19T14:50:03.198Z'
+lastmod: '2026-12-19T10:38:44.830Z'
 modifiedBy: aowendev <aowen@translationcommons.org>
 title: Chatbot
 tags:
@@ -65,8 +65,8 @@ Les sites docStatic étant statiques et ne disposant pas de leur propre backend,
 
 L’exemple ci-dessous est uniquement une implémentation de référence. Il n’est pas déployé par docStatic et doit être hébergé séparément (par exemple en tant que Cloudflare Worker ou Netlify Function) et configuré avec votre propre clé API en tant que secret.
 
-\<Tabs>
-  \<TabItem value="cloudflare" label="Cloudflare Worker">
+<Tabs>
+  <TabItem value="cloudflare" label="Cloudflare Worker">
 
 ```javascript
 export default {
@@ -96,8 +96,8 @@ export default {
 };
 ```
 
-  \</TabItem>
-  \<TabItem value="netlify" label="Netlify Function">
+  </TabItem>
+  <TabItem value="netlify" label="Netlify Function">
 
 ```javascript
 export default async (request) => {
@@ -124,8 +124,8 @@ export default async (request) => {
 };
 ```
 
-  \</TabItem>
-\</Tabs>
+  </TabItem>
+</Tabs>
 
 <Admonition type="caution" title="N'intégrez jamais une clé partagée côté client">
   Ne saisissez pas de véritable clé API dans le champ « URL du point de terminaison » des paramètres du chatbot, ni à aucun autre endroit qui serait intégré au site final. Le point de terminaison que vous configurez doit correspondre à votre propre backend, la clé devant être conservée sous forme de secret côté serveur.
