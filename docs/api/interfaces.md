@@ -13,6 +13,8 @@ A relay-compliant pagination connection
 
 - [DocumentConnection](/docs/api/objects#documentconnection)
 - [PostConnection](/docs/api/objects#postconnection)
+- [BibliographyConnection](/docs/api/objects#bibliographyconnection)
+- [ChatbotConnection](/docs/api/objects#chatbotconnection)
 - [ConditionsConnection](/docs/api/objects#conditionsconnection)
 - [DashboardsConnection](/docs/api/objects#dashboardsconnection)
 - [GlossaryTermsConnection](/docs/api/objects#glossarytermsconnection)
@@ -25,6 +27,7 @@ A relay-compliant pagination connection
 - [ThemeConnection](/docs/api/objects#themeconnection)
 - [DocConnection](/docs/api/objects#docconnection)
 - [I18nConnection](/docs/api/objects#i18nconnection)
+- [UrlsConnection](/docs/api/objects#urlsconnection)
 - [VariableSetsConnection](/docs/api/objects#variablesetsconnection)
 - [WikiConnection](/docs/api/objects#wikiconnection)
 - [GeneratedConnection](/docs/api/objects#generatedconnection)
@@ -63,6 +66,8 @@ pageInfo<br />
 <p style={{ marginBottom: "0.4em" }}><strong>Implemented by</strong></p>
 
 - [Post](/docs/api/objects#post)
+- [Bibliography](/docs/api/objects#bibliography)
+- [Chatbot](/docs/api/objects#chatbot)
 - [Conditions](/docs/api/objects#conditions)
 - [Dashboards](/docs/api/objects#dashboards)
 - [GlossaryTerms](/docs/api/objects#glossaryterms)
@@ -75,6 +80,7 @@ pageInfo<br />
 - [Theme](/docs/api/objects#theme)
 - [Doc](/docs/api/objects#doc)
 - [I18n](/docs/api/objects#i18n)
+- [Urls](/docs/api/objects#urls)
 - [VariableSets](/docs/api/objects#variablesets)
 - [Wiki](/docs/api/objects#wiki)
 - [Generated](/docs/api/objects#generated)
@@ -122,6 +128,8 @@ _values<br />
 <p style={{ marginBottom: "0.4em" }}><strong>Implemented by</strong></p>
 
 - [Post](/docs/api/objects#post)
+- [Bibliography](/docs/api/objects#bibliography)
+- [Chatbot](/docs/api/objects#chatbot)
 - [Conditions](/docs/api/objects#conditions)
 - [Dashboards](/docs/api/objects#dashboards)
 - [GlossaryTerms](/docs/api/objects#glossaryterms)
@@ -134,6 +142,7 @@ _values<br />
 - [Theme](/docs/api/objects#theme)
 - [Doc](/docs/api/objects#doc)
 - [I18n](/docs/api/objects#i18n)
+- [Urls](/docs/api/objects#urls)
 - [VariableSets](/docs/api/objects#variablesets)
 - [Wiki](/docs/api/objects#wiki)
 - [Generated](/docs/api/objects#generated)

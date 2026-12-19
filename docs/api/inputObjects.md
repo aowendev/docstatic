@@ -3,9 +3,2065 @@ id: inputObjects
 title: Input objects
 slug: inputObjects
 sidebar_position: 7
-modifiedBy: aowendev <aowen@translationcommons.org>
-lastmod: '2026-08-11T16:18:43.631Z'
 ---
+
+## BibliographyBibliographyFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+reference<br />
+<a href="/docs/api/inputObjects#bibliographybibliographyreferencefilter"><code>BibliographyBibliographyReferenceFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## BibliographyBibliographyMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+reference<br />
+<a href="/docs/api/inputObjects#bibliographybibliographyreferencemutation"><code>BibliographyBibliographyReferenceMutation</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## BibliographyBibliographyReferenceAuthorsContributorFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+family<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+given<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+literal<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+suffix<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nonDroppingParticle<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+droppingParticle<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## BibliographyBibliographyReferenceAuthorsContributorMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+family<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+given<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+literal<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+suffix<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nonDroppingParticle<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+droppingParticle<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## BibliographyBibliographyReferenceAuthorsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+contributor<br />
+<a href="/docs/api/inputObjects#bibliographybibliographyreferenceauthorscontributorfilter"><code>BibliographyBibliographyReferenceAuthorsContributorFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## BibliographyBibliographyReferenceAuthorsMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+contributor<br />
+<a href="/docs/api/inputObjects#bibliographybibliographyreferenceauthorscontributormutation"><code>BibliographyBibliographyReferenceAuthorsContributorMutation</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## BibliographyBibliographyReferenceCollectionEditorsContributorFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+family<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+given<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+literal<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+suffix<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nonDroppingParticle<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+droppingParticle<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## BibliographyBibliographyReferenceCollectionEditorsContributorMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+family<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+given<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+literal<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+suffix<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nonDroppingParticle<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+droppingParticle<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## BibliographyBibliographyReferenceCollectionEditorsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+contributor<br />
+<a href="/docs/api/inputObjects#bibliographybibliographyreferencecollectioneditorscontributorfilter"><code>BibliographyBibliographyReferenceCollectionEditorsContributorFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## BibliographyBibliographyReferenceCollectionEditorsMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+contributor<br />
+<a href="/docs/api/inputObjects#bibliographybibliographyreferencecollectioneditorscontributormutation"><code>BibliographyBibliographyReferenceCollectionEditorsContributorMutation</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## BibliographyBibliographyReferenceContainerAuthorsContributorFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+family<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+given<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+literal<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+suffix<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nonDroppingParticle<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+droppingParticle<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## BibliographyBibliographyReferenceContainerAuthorsContributorMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+family<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+given<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+literal<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+suffix<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nonDroppingParticle<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+droppingParticle<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## BibliographyBibliographyReferenceContainerAuthorsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+contributor<br />
+<a href="/docs/api/inputObjects#bibliographybibliographyreferencecontainerauthorscontributorfilter"><code>BibliographyBibliographyReferenceContainerAuthorsContributorFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## BibliographyBibliographyReferenceContainerAuthorsMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+contributor<br />
+<a href="/docs/api/inputObjects#bibliographybibliographyreferencecontainerauthorscontributormutation"><code>BibliographyBibliographyReferenceContainerAuthorsContributorMutation</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## BibliographyBibliographyReferenceEditorsContributorFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+family<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+given<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+literal<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+suffix<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nonDroppingParticle<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+droppingParticle<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## BibliographyBibliographyReferenceEditorsContributorMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+family<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+given<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+literal<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+suffix<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nonDroppingParticle<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+droppingParticle<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## BibliographyBibliographyReferenceEditorsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+contributor<br />
+<a href="/docs/api/inputObjects#bibliographybibliographyreferenceeditorscontributorfilter"><code>BibliographyBibliographyReferenceEditorsContributorFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## BibliographyBibliographyReferenceEditorsMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+contributor<br />
+<a href="/docs/api/inputObjects#bibliographybibliographyreferenceeditorscontributormutation"><code>BibliographyBibliographyReferenceEditorsContributorMutation</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## BibliographyBibliographyReferenceFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+key<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+type<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+title<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+titleShort<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+originalTitle<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+language<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+authors<br />
+<a href="/docs/api/inputObjects#bibliographybibliographyreferenceauthorsfilter"><code>BibliographyBibliographyReferenceAuthorsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+editors<br />
+<a href="/docs/api/inputObjects#bibliographybibliographyreferenceeditorsfilter"><code>BibliographyBibliographyReferenceEditorsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+translators<br />
+<a href="/docs/api/inputObjects#bibliographybibliographyreferencetranslatorsfilter"><code>BibliographyBibliographyReferenceTranslatorsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+containerAuthors<br />
+<a href="/docs/api/inputObjects#bibliographybibliographyreferencecontainerauthorsfilter"><code>BibliographyBibliographyReferenceContainerAuthorsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+collectionEditors<br />
+<a href="/docs/api/inputObjects#bibliographybibliographyreferencecollectioneditorsfilter"><code>BibliographyBibliographyReferenceCollectionEditorsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+issued<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+originalDate<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+availableDate<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+submitted<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+accessed<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+containerTitle<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+containerTitleShort<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+collectionTitle<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+collectionNumber<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+volume<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+volumeTitle<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+volumeTitleShort<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+numberOfVolumes<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+issue<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+chapterNumber<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+section<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+part<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+page<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+numberOfPages<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+publisher<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+publisherPlace<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+originalPublisher<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+originalPublisherPlace<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+edition<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+genre<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+number<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+medium<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+version<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+status<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+eventTitle<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+eventPlace<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+eventDate<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+authority<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+jurisdiction<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+doi<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+isbn<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+issn<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+pmid<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+pmcid<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+url<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+archive<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+archiveCollection<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+archiveLocation<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+archivePlace<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+callNumber<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+abstract<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+note<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+cslJson<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## BibliographyBibliographyReferenceMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+key<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+type<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+title<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+titleShort<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+originalTitle<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+language<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+authors<br />
+<a href="/docs/api/inputObjects#bibliographybibliographyreferenceauthorsmutation"><code>[BibliographyBibliographyReferenceAuthorsMutation]</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+editors<br />
+<a href="/docs/api/inputObjects#bibliographybibliographyreferenceeditorsmutation"><code>[BibliographyBibliographyReferenceEditorsMutation]</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+translators<br />
+<a href="/docs/api/inputObjects#bibliographybibliographyreferencetranslatorsmutation"><code>[BibliographyBibliographyReferenceTranslatorsMutation]</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+containerAuthors<br />
+<a href="/docs/api/inputObjects#bibliographybibliographyreferencecontainerauthorsmutation"><code>[BibliographyBibliographyReferenceContainerAuthorsMutation]</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+collectionEditors<br />
+<a href="/docs/api/inputObjects#bibliographybibliographyreferencecollectioneditorsmutation"><code>[BibliographyBibliographyReferenceCollectionEditorsMutation]</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+issued<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+originalDate<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+availableDate<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+submitted<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+accessed<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+containerTitle<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+containerTitleShort<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+collectionTitle<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+collectionNumber<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+volume<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+volumeTitle<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+volumeTitleShort<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+numberOfVolumes<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+issue<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+chapterNumber<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+section<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+part<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+page<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+numberOfPages<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+publisher<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+publisherPlace<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+originalPublisher<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+originalPublisherPlace<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+edition<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+genre<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+number<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+medium<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+version<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+status<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+eventTitle<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+eventPlace<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+eventDate<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+authority<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+jurisdiction<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+doi<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+isbn<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+issn<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+pmid<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+pmcid<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+url<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+archive<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+archiveCollection<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+archiveLocation<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+archivePlace<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+callNumber<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+abstract<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+note<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+cslJson<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## BibliographyBibliographyReferenceTranslatorsContributorFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+family<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+given<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+literal<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+suffix<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nonDroppingParticle<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+droppingParticle<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## BibliographyBibliographyReferenceTranslatorsContributorMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+family<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+given<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+literal<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+suffix<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nonDroppingParticle<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+droppingParticle<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## BibliographyBibliographyReferenceTranslatorsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+contributor<br />
+<a href="/docs/api/inputObjects#bibliographybibliographyreferencetranslatorscontributorfilter"><code>BibliographyBibliographyReferenceTranslatorsContributorFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## BibliographyBibliographyReferenceTranslatorsMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+contributor<br />
+<a href="/docs/api/inputObjects#bibliographybibliographyreferencetranslatorscontributormutation"><code>BibliographyBibliographyReferenceTranslatorsContributorMutation</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## BibliographyFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+help<br />
+<a href="/docs/api/inputObjects#booleanfilter"><code>BooleanFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+bibliography<br />
+<a href="/docs/api/inputObjects#bibliographybibliographyfilter"><code>BibliographyBibliographyFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## BibliographyMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+help<br />
+<a href="/docs/api/scalars#boolean"><code>Boolean</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+bibliography<br />
+<a href="/docs/api/inputObjects#bibliographybibliographymutation"><code>[BibliographyBibliographyMutation]</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## BooleanFilter
 
@@ -29,6 +2085,438 @@ eq<br />
 <td>
 exists<br />
 <a href="/docs/api/scalars#boolean"><code>Boolean</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## ChatbotFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+label<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+enabled<br />
+<a href="/docs/api/inputObjects#booleanfilter"><code>BooleanFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+provider<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+webllm<br />
+<a href="/docs/api/inputObjects#chatbotwebllmfilter"><code>ChatbotWebllmFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+remote<br />
+<a href="/docs/api/inputObjects#chatbotremotefilter"><code>ChatbotRemoteFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+ui<br />
+<a href="/docs/api/inputObjects#chatbotuifilter"><code>ChatbotUiFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+translations<br />
+<a href="/docs/api/inputObjects#chatbottranslationsfilter"><code>ChatbotTranslationsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## ChatbotMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+label<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+enabled<br />
+<a href="/docs/api/scalars#boolean"><code>Boolean</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+provider<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+webllm<br />
+<a href="/docs/api/inputObjects#chatbotwebllmmutation"><code>ChatbotWebllmMutation</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+remote<br />
+<a href="/docs/api/inputObjects#chatbotremotemutation"><code>ChatbotRemoteMutation</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+ui<br />
+<a href="/docs/api/inputObjects#chatbotuimutation"><code>ChatbotUiMutation</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+translations<br />
+<a href="/docs/api/inputObjects#chatbottranslationsmutation"><code>[ChatbotTranslationsMutation]</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## ChatbotRemoteFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+endpoint<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## ChatbotRemoteMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+endpoint<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## ChatbotTranslationsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+translation<br />
+<a href="/docs/api/inputObjects#chatbottranslationstranslationfilter"><code>ChatbotTranslationsTranslationFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## ChatbotTranslationsMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+translation<br />
+<a href="/docs/api/inputObjects#chatbottranslationstranslationmutation"><code>ChatbotTranslationsTranslationMutation</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## ChatbotTranslationsTranslationFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+lang<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+launcherLabel<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+welcomeMessage<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+webllmSystemPrompt<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+remoteSystemPrompt<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## ChatbotTranslationsTranslationMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+lang<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+launcherLabel<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+welcomeMessage<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+webllmSystemPrompt<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+remoteSystemPrompt<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## ChatbotUiFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+position<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## ChatbotUiMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+position<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## ChatbotWebllmFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+model<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## ChatbotWebllmMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+model<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
 </td>
 <td>
 
@@ -316,15 +2804,6 @@ translationDashboard<br />
 
 </td>
 </tr>
-<tr>
-<td>
-brokenLinksDashboard<br />
-<a href="/docs/api/inputObjects#booleanfilter"><code>BooleanFilter</code></a>
-</td>
-<td>
-
-</td>
-</tr>
 </tbody>
 </table>
 
@@ -391,15 +2870,6 @@ translationDashboard<br />
 
 </td>
 </tr>
-<tr>
-<td>
-brokenLinksDashboard<br />
-<a href="/docs/api/scalars#boolean"><code>Boolean</code></a>
-</td>
-<td>
-
-</td>
-</tr>
 </tbody>
 </table>
 
@@ -455,6 +2925,975 @@ children<br />
 <td>
 id<br />
 <a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## DocBodyCalsTableFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+table<br />
+<a href="/docs/api/inputObjects#docbodycalstabletablefilter"><code>DocBodyCalsTableTableFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## DocBodyCalsTableTableFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+frame<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+title<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+pgwide<br />
+<a href="/docs/api/inputObjects#booleanfilter"><code>BooleanFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+tgroup<br />
+<a href="/docs/api/inputObjects#docbodycalstabletabletgroupfilter"><code>DocBodyCalsTableTableTgroupFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## DocBodyCalsTableTableTgroupColspecsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+colnum<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colwidth<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## DocBodyCalsTableTableTgroupFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+cols<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colspecs<br />
+<a href="/docs/api/inputObjects#docbodycalstabletabletgroupcolspecsfilter"><code>DocBodyCalsTableTableTgroupColspecsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+spanspecs<br />
+<a href="/docs/api/inputObjects#docbodycalstabletabletgroupspanspecsfilter"><code>DocBodyCalsTableTableTgroupSpanspecsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+thead<br />
+<a href="/docs/api/inputObjects#docbodycalstabletabletgrouptheadfilter"><code>DocBodyCalsTableTableTgroupTheadFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+tbody<br />
+<a href="/docs/api/inputObjects#docbodycalstabletabletgrouptbodyfilter"><code>DocBodyCalsTableTableTgroupTbodyFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+tfoot<br />
+<a href="/docs/api/inputObjects#docbodycalstabletabletgrouptfootfilter"><code>DocBodyCalsTableTableTgroupTfootFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## DocBodyCalsTableTableTgroupSpanspecsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+spanname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+namest<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nameend<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## DocBodyCalsTableTableTgroupTbodyFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+rows<br />
+<a href="/docs/api/inputObjects#docbodycalstabletabletgrouptbodyrowsfilter"><code>DocBodyCalsTableTableTgroupTbodyRowsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## DocBodyCalsTableTableTgroupTbodyRowsEntriesFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+colname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+namest<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nameend<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+spanname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+morerows<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+content<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## DocBodyCalsTableTableTgroupTbodyRowsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+entries<br />
+<a href="/docs/api/inputObjects#docbodycalstabletabletgrouptbodyrowsentriesfilter"><code>DocBodyCalsTableTableTgroupTbodyRowsEntriesFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## DocBodyCalsTableTableTgroupTfootFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+rows<br />
+<a href="/docs/api/inputObjects#docbodycalstabletabletgrouptfootrowsfilter"><code>DocBodyCalsTableTableTgroupTfootRowsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## DocBodyCalsTableTableTgroupTfootRowsEntriesFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+colname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+namest<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nameend<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+spanname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+morerows<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+content<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## DocBodyCalsTableTableTgroupTfootRowsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+entries<br />
+<a href="/docs/api/inputObjects#docbodycalstabletabletgrouptfootrowsentriesfilter"><code>DocBodyCalsTableTableTgroupTfootRowsEntriesFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## DocBodyCalsTableTableTgroupTheadFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+rows<br />
+<a href="/docs/api/inputObjects#docbodycalstabletabletgrouptheadrowsfilter"><code>DocBodyCalsTableTableTgroupTheadRowsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## DocBodyCalsTableTableTgroupTheadRowsEntriesFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+colname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+namest<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nameend<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+spanname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+morerows<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+content<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## DocBodyCalsTableTableTgroupTheadRowsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+entries<br />
+<a href="/docs/api/inputObjects#docbodycalstabletabletgrouptheadrowsentriesfilter"><code>DocBodyCalsTableTableTgroupTheadRowsEntriesFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## DocBodyCiteFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+items<br />
+<a href="/docs/api/inputObjects#docbodyciteitemsfilter"><code>DocBodyCiteItemsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## DocBodyCiteItemsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+item<br />
+<a href="/docs/api/inputObjects#docbodyciteitemsitemfilter"><code>DocBodyCiteItemsItemFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## DocBodyCiteItemsItemFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+key<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+locator<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+label<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+prefix<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+suffix<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+suppressAuthor<br />
+<a href="/docs/api/inputObjects#booleanfilter"><code>BooleanFilter</code></a>
 </td>
 <td>
 
@@ -744,6 +4183,24 @@ Admonition<br />
 </tr>
 <tr>
 <td>
+CalsTable<br />
+<a href="/docs/api/inputObjects#docbodycalstablefilter"><code>DocBodyCalsTableFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+Cite<br />
+<a href="/docs/api/inputObjects#docbodycitefilter"><code>DocBodyCiteFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
 CodeSnippet<br />
 <a href="/docs/api/inputObjects#docbodycodesnippetfilter"><code>DocBodyCodeSnippetFilter</code></a>
 </td>
@@ -863,6 +4320,15 @@ Tabs<br />
 <td>
 Truncate<br />
 <a href="/docs/api/inputObjects#docbodytruncatefilter"><code>DocBodyTruncateFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+Url<br />
+<a href="/docs/api/inputObjects#docbodyurlfilter"><code>DocBodyUrlFilter</code></a>
 </td>
 <td>
 
@@ -1141,6 +4607,87 @@ deactivate<br />
 </tbody>
 </table>
 
+## DocBodyUrlFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+urlKey<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+linkText<br />
+<a href="/docs/api/inputObjects#docbodyurllinktextfilter"><code>DocBodyUrlLinkTextFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## DocBodyUrlLinkTextFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+translation<br />
+<a href="/docs/api/inputObjects#docbodyurllinktexttranslationfilter"><code>DocBodyUrlLinkTextTranslationFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## DocBodyUrlLinkTextTranslationFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+lang<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+text<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
 ## DocBodyVariableSetFilter
 
 
@@ -1375,7 +4922,7 @@ title<br />
 <tr>
 <td>
 body<br />
-<a href="/docs/api/scalars#json"><code>JSON</code></a>
+<a href="/docs/api/scalars#richtext"><code>RichText</code></a>
 </td>
 <td>
 
@@ -1494,6 +5041,24 @@ post<br />
 </tr>
 <tr>
 <td>
+bibliography<br />
+<a href="/docs/api/inputObjects#bibliographyfilter"><code>BibliographyFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+chatbot<br />
+<a href="/docs/api/inputObjects#chatbotfilter"><code>ChatbotFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
 conditions<br />
 <a href="/docs/api/inputObjects#conditionsfilter"><code>ConditionsFilter</code></a>
 </td>
@@ -1602,6 +5167,15 @@ i18n<br />
 </tr>
 <tr>
 <td>
+urls<br />
+<a href="/docs/api/inputObjects#urlsfilter"><code>UrlsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
 variableSets<br />
 <a href="/docs/api/inputObjects#variablesetsfilter"><code>VariableSetsFilter</code></a>
 </td>
@@ -1652,6 +5226,24 @@ media<br />
 <td>
 post<br />
 <a href="/docs/api/inputObjects#postmutation"><code>PostMutation</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+bibliography<br />
+<a href="/docs/api/inputObjects#bibliographymutation"><code>BibliographyMutation</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+chatbot<br />
+<a href="/docs/api/inputObjects#chatbotmutation"><code>ChatbotMutation</code></a>
 </td>
 <td>
 
@@ -1760,6 +5352,15 @@ doc<br />
 <td>
 i18n<br />
 <a href="/docs/api/inputObjects#i18nmutation"><code>I18nMutation</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+urls<br />
+<a href="/docs/api/inputObjects#urlsmutation"><code>UrlsMutation</code></a>
 </td>
 <td>
 
@@ -1824,6 +5425,24 @@ post<br />
 </tr>
 <tr>
 <td>
+bibliography<br />
+<a href="/docs/api/inputObjects#bibliographymutation"><code>BibliographyMutation</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+chatbot<br />
+<a href="/docs/api/inputObjects#chatbotmutation"><code>ChatbotMutation</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
 conditions<br />
 <a href="/docs/api/inputObjects#conditionsmutation"><code>ConditionsMutation</code></a>
 </td>
@@ -1925,6 +5544,15 @@ doc<br />
 <td>
 i18n<br />
 <a href="/docs/api/inputObjects#i18nmutation"><code>I18nMutation</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+urls<br />
+<a href="/docs/api/inputObjects#urlsmutation"><code>UrlsMutation</code></a>
 </td>
 <td>
 
@@ -2320,6 +5948,36 @@ items<br />
 
 </td>
 </tr>
+<tr>
+<td>
+translations<br />
+<a href="/docs/api/inputObjects#homepageblocksfeaturestranslationsfilter"><code>HomepageBlocksFeaturesTranslationsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## HomepageBlocksFeaturesItemsDocumentFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+doc<br />
+<a href="/docs/api/inputObjects#docfilter"><code>DocFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
 </tbody>
 </table>
 
@@ -2334,26 +5992,26 @@ items<br />
 <tbody>
 <tr>
 <td>
-title<br />
-<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
-</td>
-<td>
-
-</td>
-</tr>
-<tr>
-<td>
-description<br />
-<a href="/docs/api/inputObjects#richtextfilter"><code>RichTextFilter</code></a>
-</td>
-<td>
-
-</td>
-</tr>
-<tr>
-<td>
 image<br />
 <a href="/docs/api/inputObjects#imagefilter"><code>ImageFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+document<br />
+<a href="/docs/api/inputObjects#homepageblocksfeaturesitemsdocumentfilter"><code>HomepageBlocksFeaturesItemsDocumentFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+translations<br />
+<a href="/docs/api/inputObjects#homepageblocksfeaturesitemstranslationsfilter"><code>HomepageBlocksFeaturesItemsTranslationsFilter</code></a>
 </td>
 <td>
 
@@ -2373,6 +6031,135 @@ image<br />
 <tbody>
 <tr>
 <td>
+image<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+document<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+translations<br />
+<a href="/docs/api/inputObjects#homepageblocksfeaturesitemstranslationsmutation"><code>[HomepageBlocksFeaturesItemsTranslationsMutation]</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## HomepageBlocksFeaturesItemsTranslationsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+translation<br />
+<a href="/docs/api/inputObjects#homepageblocksfeaturesitemstranslationstranslationfilter"><code>HomepageBlocksFeaturesItemsTranslationsTranslationFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## HomepageBlocksFeaturesItemsTranslationsMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+translation<br />
+<a href="/docs/api/inputObjects#homepageblocksfeaturesitemstranslationstranslationmutation"><code>HomepageBlocksFeaturesItemsTranslationsTranslationMutation</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## HomepageBlocksFeaturesItemsTranslationsTranslationFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+lang<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+title<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+description<br />
+<a href="/docs/api/inputObjects#richtextfilter"><code>RichTextFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## HomepageBlocksFeaturesItemsTranslationsTranslationMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+lang<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
 title<br />
 <a href="/docs/api/scalars#string"><code>String</code></a>
 </td>
@@ -2383,16 +6170,7 @@ title<br />
 <tr>
 <td>
 description<br />
-<a href="/docs/api/scalars#json"><code>JSON</code></a>
-</td>
-<td>
-
-</td>
-</tr>
-<tr>
-<td>
-image<br />
-<a href="/docs/api/scalars#string"><code>String</code></a>
+<a href="/docs/api/scalars#richtext"><code>RichText</code></a>
 </td>
 <td>
 
@@ -2414,6 +6192,135 @@ image<br />
 <td>
 items<br />
 <a href="/docs/api/inputObjects#homepageblocksfeaturesitemsmutation"><code>[HomepageBlocksFeaturesItemsMutation]</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+translations<br />
+<a href="/docs/api/inputObjects#homepageblocksfeaturestranslationsmutation"><code>[HomepageBlocksFeaturesTranslationsMutation]</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## HomepageBlocksFeaturesTranslationsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+translation<br />
+<a href="/docs/api/inputObjects#homepageblocksfeaturestranslationstranslationfilter"><code>HomepageBlocksFeaturesTranslationsTranslationFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## HomepageBlocksFeaturesTranslationsMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+translation<br />
+<a href="/docs/api/inputObjects#homepageblocksfeaturestranslationstranslationmutation"><code>HomepageBlocksFeaturesTranslationsTranslationMutation</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## HomepageBlocksFeaturesTranslationsTranslationFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+lang<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+title<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+subtitle<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## HomepageBlocksFeaturesTranslationsTranslationMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+lang<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+title<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+subtitle<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
 </td>
 <td>
 
@@ -2493,53 +6400,8 @@ doc<br />
 <tbody>
 <tr>
 <td>
-title<br />
-<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
-</td>
-<td>
-
-</td>
-</tr>
-<tr>
-<td>
-subtitle<br />
-<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
-</td>
-<td>
-
-</td>
-</tr>
-<tr>
-<td>
-description<br />
-<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
-</td>
-<td>
-
-</td>
-</tr>
-<tr>
-<td>
 document<br />
 <a href="/docs/api/inputObjects#homepageblocksherodocumentfilter"><code>HomepageBlocksHeroDocumentFilter</code></a>
-</td>
-<td>
-
-</td>
-</tr>
-<tr>
-<td>
-documentLabel<br />
-<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
-</td>
-<td>
-
-</td>
-</tr>
-<tr>
-<td>
-secondaryButtonText<br />
-<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
 </td>
 <td>
 
@@ -2565,8 +6427,8 @@ showHeroCard<br />
 </tr>
 <tr>
 <td>
-heroCardTitle<br />
-<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+heroCardFeatures<br />
+<a href="/docs/api/inputObjects#homepageblocksheroherocardfeaturesfilter"><code>HomepageBlocksHeroHeroCardFeaturesFilter</code></a>
 </td>
 <td>
 
@@ -2574,8 +6436,8 @@ heroCardTitle<br />
 </tr>
 <tr>
 <td>
-heroCardFeatures<br />
-<a href="/docs/api/inputObjects#homepageblocksheroherocardfeaturesfilter"><code>HomepageBlocksHeroHeroCardFeaturesFilter</code></a>
+translations<br />
+<a href="/docs/api/inputObjects#homepageblocksherotranslationsfilter"><code>HomepageBlocksHeroTranslationsFilter</code></a>
 </td>
 <td>
 
@@ -2595,8 +6457,8 @@ heroCardFeatures<br />
 <tbody>
 <tr>
 <td>
-feature<br />
-<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+translations<br />
+<a href="/docs/api/inputObjects#homepageblocksheroherocardfeaturestranslationsfilter"><code>HomepageBlocksHeroHeroCardFeaturesTranslationsFilter</code></a>
 </td>
 <td>
 
@@ -2614,6 +6476,108 @@ feature<br />
 <table>
 <thead><tr><th>Name</th><th>Description</th></tr></thead>
 <tbody>
+<tr>
+<td>
+translations<br />
+<a href="/docs/api/inputObjects#homepageblocksheroherocardfeaturestranslationsmutation"><code>[HomepageBlocksHeroHeroCardFeaturesTranslationsMutation]</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## HomepageBlocksHeroHeroCardFeaturesTranslationsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+translation<br />
+<a href="/docs/api/inputObjects#homepageblocksheroherocardfeaturestranslationstranslationfilter"><code>HomepageBlocksHeroHeroCardFeaturesTranslationsTranslationFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## HomepageBlocksHeroHeroCardFeaturesTranslationsMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+translation<br />
+<a href="/docs/api/inputObjects#homepageblocksheroherocardfeaturestranslationstranslationmutation"><code>HomepageBlocksHeroHeroCardFeaturesTranslationsTranslationMutation</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## HomepageBlocksHeroHeroCardFeaturesTranslationsTranslationFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+lang<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+feature<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## HomepageBlocksHeroHeroCardFeaturesTranslationsTranslationMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+lang<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
 <tr>
 <td>
 feature<br />
@@ -2637,52 +6601,7 @@ feature<br />
 <tbody>
 <tr>
 <td>
-title<br />
-<a href="/docs/api/scalars#string"><code>String</code></a>
-</td>
-<td>
-
-</td>
-</tr>
-<tr>
-<td>
-subtitle<br />
-<a href="/docs/api/scalars#string"><code>String</code></a>
-</td>
-<td>
-
-</td>
-</tr>
-<tr>
-<td>
-description<br />
-<a href="/docs/api/scalars#string"><code>String</code></a>
-</td>
-<td>
-
-</td>
-</tr>
-<tr>
-<td>
 document<br />
-<a href="/docs/api/scalars#string"><code>String</code></a>
-</td>
-<td>
-
-</td>
-</tr>
-<tr>
-<td>
-documentLabel<br />
-<a href="/docs/api/scalars#string"><code>String</code></a>
-</td>
-<td>
-
-</td>
-</tr>
-<tr>
-<td>
-secondaryButtonText<br />
 <a href="/docs/api/scalars#string"><code>String</code></a>
 </td>
 <td>
@@ -2709,6 +6628,216 @@ showHeroCard<br />
 </tr>
 <tr>
 <td>
+heroCardFeatures<br />
+<a href="/docs/api/inputObjects#homepageblocksheroherocardfeaturesmutation"><code>[HomepageBlocksHeroHeroCardFeaturesMutation]</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+translations<br />
+<a href="/docs/api/inputObjects#homepageblocksherotranslationsmutation"><code>[HomepageBlocksHeroTranslationsMutation]</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## HomepageBlocksHeroTranslationsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+translation<br />
+<a href="/docs/api/inputObjects#homepageblocksherotranslationstranslationfilter"><code>HomepageBlocksHeroTranslationsTranslationFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## HomepageBlocksHeroTranslationsMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+translation<br />
+<a href="/docs/api/inputObjects#homepageblocksherotranslationstranslationmutation"><code>HomepageBlocksHeroTranslationsTranslationMutation</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## HomepageBlocksHeroTranslationsTranslationFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+lang<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+title<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+subtitle<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+description<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+documentLabel<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+secondaryButtonText<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+heroCardTitle<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+heroCardFeaturesLabel<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## HomepageBlocksHeroTranslationsTranslationMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+lang<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+title<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+subtitle<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+description<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+documentLabel<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+secondaryButtonText<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
 heroCardTitle<br />
 <a href="/docs/api/scalars#string"><code>String</code></a>
 </td>
@@ -2718,8 +6847,8 @@ heroCardTitle<br />
 </tr>
 <tr>
 <td>
-heroCardFeatures<br />
-<a href="/docs/api/inputObjects#homepageblocksheroherocardfeaturesmutation"><code>[HomepageBlocksHeroHeroCardFeaturesMutation]</code></a>
+heroCardFeaturesLabel<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
 </td>
 <td>
 
@@ -2778,15 +6907,6 @@ youTubeEmbed<br />
 <tbody>
 <tr>
 <td>
-title<br />
-<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
-</td>
-<td>
-
-</td>
-</tr>
-<tr>
-<td>
 url<br />
 <a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
 </td>
@@ -2796,8 +6916,8 @@ url<br />
 </tr>
 <tr>
 <td>
-caption<br />
-<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+translations<br />
+<a href="/docs/api/inputObjects#homepageblocksyoutubeembedtranslationsfilter"><code>HomepageBlocksYouTubeEmbedTranslationsFilter</code></a>
 </td>
 <td>
 
@@ -2817,7 +6937,7 @@ caption<br />
 <tbody>
 <tr>
 <td>
-title<br />
+url<br />
 <a href="/docs/api/scalars#string"><code>String</code></a>
 </td>
 <td>
@@ -2826,7 +6946,118 @@ title<br />
 </tr>
 <tr>
 <td>
-url<br />
+translations<br />
+<a href="/docs/api/inputObjects#homepageblocksyoutubeembedtranslationsmutation"><code>[HomepageBlocksYouTubeEmbedTranslationsMutation]</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## HomepageBlocksYouTubeEmbedTranslationsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+translation<br />
+<a href="/docs/api/inputObjects#homepageblocksyoutubeembedtranslationstranslationfilter"><code>HomepageBlocksYouTubeEmbedTranslationsTranslationFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## HomepageBlocksYouTubeEmbedTranslationsMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+translation<br />
+<a href="/docs/api/inputObjects#homepageblocksyoutubeembedtranslationstranslationmutation"><code>HomepageBlocksYouTubeEmbedTranslationsTranslationMutation</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## HomepageBlocksYouTubeEmbedTranslationsTranslationFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+lang<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+title<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+caption<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## HomepageBlocksYouTubeEmbedTranslationsTranslationMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+lang<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+title<br />
 <a href="/docs/api/scalars#string"><code>String</code></a>
 </td>
 <td>
@@ -2883,17 +7114,8 @@ label<br />
 </tr>
 <tr>
 <td>
-title<br />
-<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
-</td>
-<td>
-
-</td>
-</tr>
-<tr>
-<td>
-description<br />
-<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+translations<br />
+<a href="/docs/api/inputObjects#homepagetranslationsfilter"><code>HomepageTranslationsFilter</code></a>
 </td>
 <td>
 
@@ -2949,6 +7171,126 @@ label<br />
 </tr>
 <tr>
 <td>
+translations<br />
+<a href="/docs/api/inputObjects#homepagetranslationsmutation"><code>[HomepageTranslationsMutation]</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+blocks<br />
+<a href="/docs/api/inputObjects#homepageblocksmutation"><code>[HomepageBlocksMutation]</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## HomepageTranslationsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+translation<br />
+<a href="/docs/api/inputObjects#homepagetranslationstranslationfilter"><code>HomepageTranslationsTranslationFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## HomepageTranslationsMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+translation<br />
+<a href="/docs/api/inputObjects#homepagetranslationstranslationmutation"><code>HomepageTranslationsTranslationMutation</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## HomepageTranslationsTranslationFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+lang<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+title<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+description<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## HomepageTranslationsTranslationMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+lang<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
 title<br />
 <a href="/docs/api/scalars#string"><code>String</code></a>
 </td>
@@ -2960,15 +7302,6 @@ title<br />
 <td>
 description<br />
 <a href="/docs/api/scalars#string"><code>String</code></a>
-</td>
-<td>
-
-</td>
-</tr>
-<tr>
-<td>
-blocks<br />
-<a href="/docs/api/inputObjects#homepageblocksmutation"><code>[HomepageBlocksMutation]</code></a>
 </td>
 <td>
 
@@ -3029,6 +7362,975 @@ children<br />
 <td>
 id<br />
 <a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## I18nBodyCalsTableFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+table<br />
+<a href="/docs/api/inputObjects#i18nbodycalstabletablefilter"><code>I18nBodyCalsTableTableFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## I18nBodyCalsTableTableFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+frame<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+title<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+pgwide<br />
+<a href="/docs/api/inputObjects#booleanfilter"><code>BooleanFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+tgroup<br />
+<a href="/docs/api/inputObjects#i18nbodycalstabletabletgroupfilter"><code>I18nBodyCalsTableTableTgroupFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## I18nBodyCalsTableTableTgroupColspecsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+colnum<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colwidth<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## I18nBodyCalsTableTableTgroupFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+cols<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colspecs<br />
+<a href="/docs/api/inputObjects#i18nbodycalstabletabletgroupcolspecsfilter"><code>I18nBodyCalsTableTableTgroupColspecsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+spanspecs<br />
+<a href="/docs/api/inputObjects#i18nbodycalstabletabletgroupspanspecsfilter"><code>I18nBodyCalsTableTableTgroupSpanspecsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+thead<br />
+<a href="/docs/api/inputObjects#i18nbodycalstabletabletgrouptheadfilter"><code>I18nBodyCalsTableTableTgroupTheadFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+tbody<br />
+<a href="/docs/api/inputObjects#i18nbodycalstabletabletgrouptbodyfilter"><code>I18nBodyCalsTableTableTgroupTbodyFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+tfoot<br />
+<a href="/docs/api/inputObjects#i18nbodycalstabletabletgrouptfootfilter"><code>I18nBodyCalsTableTableTgroupTfootFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## I18nBodyCalsTableTableTgroupSpanspecsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+spanname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+namest<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nameend<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## I18nBodyCalsTableTableTgroupTbodyFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+rows<br />
+<a href="/docs/api/inputObjects#i18nbodycalstabletabletgrouptbodyrowsfilter"><code>I18nBodyCalsTableTableTgroupTbodyRowsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## I18nBodyCalsTableTableTgroupTbodyRowsEntriesFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+colname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+namest<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nameend<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+spanname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+morerows<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+content<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## I18nBodyCalsTableTableTgroupTbodyRowsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+entries<br />
+<a href="/docs/api/inputObjects#i18nbodycalstabletabletgrouptbodyrowsentriesfilter"><code>I18nBodyCalsTableTableTgroupTbodyRowsEntriesFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## I18nBodyCalsTableTableTgroupTfootFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+rows<br />
+<a href="/docs/api/inputObjects#i18nbodycalstabletabletgrouptfootrowsfilter"><code>I18nBodyCalsTableTableTgroupTfootRowsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## I18nBodyCalsTableTableTgroupTfootRowsEntriesFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+colname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+namest<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nameend<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+spanname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+morerows<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+content<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## I18nBodyCalsTableTableTgroupTfootRowsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+entries<br />
+<a href="/docs/api/inputObjects#i18nbodycalstabletabletgrouptfootrowsentriesfilter"><code>I18nBodyCalsTableTableTgroupTfootRowsEntriesFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## I18nBodyCalsTableTableTgroupTheadFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+rows<br />
+<a href="/docs/api/inputObjects#i18nbodycalstabletabletgrouptheadrowsfilter"><code>I18nBodyCalsTableTableTgroupTheadRowsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## I18nBodyCalsTableTableTgroupTheadRowsEntriesFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+colname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+namest<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nameend<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+spanname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+morerows<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+content<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## I18nBodyCalsTableTableTgroupTheadRowsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+entries<br />
+<a href="/docs/api/inputObjects#i18nbodycalstabletabletgrouptheadrowsentriesfilter"><code>I18nBodyCalsTableTableTgroupTheadRowsEntriesFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## I18nBodyCiteFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+items<br />
+<a href="/docs/api/inputObjects#i18nbodyciteitemsfilter"><code>I18nBodyCiteItemsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## I18nBodyCiteItemsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+item<br />
+<a href="/docs/api/inputObjects#i18nbodyciteitemsitemfilter"><code>I18nBodyCiteItemsItemFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## I18nBodyCiteItemsItemFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+key<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+locator<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+label<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+prefix<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+suffix<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+suppressAuthor<br />
+<a href="/docs/api/inputObjects#booleanfilter"><code>BooleanFilter</code></a>
 </td>
 <td>
 
@@ -3318,6 +8620,24 @@ Admonition<br />
 </tr>
 <tr>
 <td>
+CalsTable<br />
+<a href="/docs/api/inputObjects#i18nbodycalstablefilter"><code>I18nBodyCalsTableFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+Cite<br />
+<a href="/docs/api/inputObjects#i18nbodycitefilter"><code>I18nBodyCiteFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
 CodeSnippet<br />
 <a href="/docs/api/inputObjects#i18nbodycodesnippetfilter"><code>I18nBodyCodeSnippetFilter</code></a>
 </td>
@@ -3437,6 +8757,15 @@ Tabs<br />
 <td>
 Truncate<br />
 <a href="/docs/api/inputObjects#i18nbodytruncatefilter"><code>I18nBodyTruncateFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+Url<br />
+<a href="/docs/api/inputObjects#i18nbodyurlfilter"><code>I18nBodyUrlFilter</code></a>
 </td>
 <td>
 
@@ -3715,6 +9044,87 @@ deactivate<br />
 </tbody>
 </table>
 
+## I18nBodyUrlFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+urlKey<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+linkText<br />
+<a href="/docs/api/inputObjects#i18nbodyurllinktextfilter"><code>I18nBodyUrlLinkTextFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## I18nBodyUrlLinkTextFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+translation<br />
+<a href="/docs/api/inputObjects#i18nbodyurllinktexttranslationfilter"><code>I18nBodyUrlLinkTextTranslationFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## I18nBodyUrlLinkTextTranslationFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+lang<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+text<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
 ## I18nBodyVariableSetFilter
 
 
@@ -3949,7 +9359,7 @@ title<br />
 <tr>
 <td>
 body<br />
-<a href="/docs/api/scalars#json"><code>JSON</code></a>
+<a href="/docs/api/scalars#richtext"><code>RichText</code></a>
 </td>
 <td>
 
@@ -4387,6 +9797,975 @@ id<br />
 </tbody>
 </table>
 
+## PagesBodyCalsTableFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+table<br />
+<a href="/docs/api/inputObjects#pagesbodycalstabletablefilter"><code>PagesBodyCalsTableTableFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PagesBodyCalsTableTableFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+frame<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+title<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+pgwide<br />
+<a href="/docs/api/inputObjects#booleanfilter"><code>BooleanFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+tgroup<br />
+<a href="/docs/api/inputObjects#pagesbodycalstabletabletgroupfilter"><code>PagesBodyCalsTableTableTgroupFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PagesBodyCalsTableTableTgroupColspecsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+colnum<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colwidth<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PagesBodyCalsTableTableTgroupFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+cols<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colspecs<br />
+<a href="/docs/api/inputObjects#pagesbodycalstabletabletgroupcolspecsfilter"><code>PagesBodyCalsTableTableTgroupColspecsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+spanspecs<br />
+<a href="/docs/api/inputObjects#pagesbodycalstabletabletgroupspanspecsfilter"><code>PagesBodyCalsTableTableTgroupSpanspecsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+thead<br />
+<a href="/docs/api/inputObjects#pagesbodycalstabletabletgrouptheadfilter"><code>PagesBodyCalsTableTableTgroupTheadFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+tbody<br />
+<a href="/docs/api/inputObjects#pagesbodycalstabletabletgrouptbodyfilter"><code>PagesBodyCalsTableTableTgroupTbodyFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+tfoot<br />
+<a href="/docs/api/inputObjects#pagesbodycalstabletabletgrouptfootfilter"><code>PagesBodyCalsTableTableTgroupTfootFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PagesBodyCalsTableTableTgroupSpanspecsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+spanname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+namest<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nameend<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PagesBodyCalsTableTableTgroupTbodyFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+rows<br />
+<a href="/docs/api/inputObjects#pagesbodycalstabletabletgrouptbodyrowsfilter"><code>PagesBodyCalsTableTableTgroupTbodyRowsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PagesBodyCalsTableTableTgroupTbodyRowsEntriesFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+colname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+namest<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nameend<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+spanname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+morerows<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+content<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PagesBodyCalsTableTableTgroupTbodyRowsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+entries<br />
+<a href="/docs/api/inputObjects#pagesbodycalstabletabletgrouptbodyrowsentriesfilter"><code>PagesBodyCalsTableTableTgroupTbodyRowsEntriesFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PagesBodyCalsTableTableTgroupTfootFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+rows<br />
+<a href="/docs/api/inputObjects#pagesbodycalstabletabletgrouptfootrowsfilter"><code>PagesBodyCalsTableTableTgroupTfootRowsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PagesBodyCalsTableTableTgroupTfootRowsEntriesFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+colname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+namest<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nameend<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+spanname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+morerows<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+content<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PagesBodyCalsTableTableTgroupTfootRowsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+entries<br />
+<a href="/docs/api/inputObjects#pagesbodycalstabletabletgrouptfootrowsentriesfilter"><code>PagesBodyCalsTableTableTgroupTfootRowsEntriesFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PagesBodyCalsTableTableTgroupTheadFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+rows<br />
+<a href="/docs/api/inputObjects#pagesbodycalstabletabletgrouptheadrowsfilter"><code>PagesBodyCalsTableTableTgroupTheadRowsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PagesBodyCalsTableTableTgroupTheadRowsEntriesFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+colname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+namest<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nameend<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+spanname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+morerows<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+content<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PagesBodyCalsTableTableTgroupTheadRowsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+entries<br />
+<a href="/docs/api/inputObjects#pagesbodycalstabletabletgrouptheadrowsentriesfilter"><code>PagesBodyCalsTableTableTgroupTheadRowsEntriesFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PagesBodyCiteFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+items<br />
+<a href="/docs/api/inputObjects#pagesbodyciteitemsfilter"><code>PagesBodyCiteItemsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PagesBodyCiteItemsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+item<br />
+<a href="/docs/api/inputObjects#pagesbodyciteitemsitemfilter"><code>PagesBodyCiteItemsItemFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PagesBodyCiteItemsItemFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+key<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+locator<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+label<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+prefix<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+suffix<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+suppressAuthor<br />
+<a href="/docs/api/inputObjects#booleanfilter"><code>BooleanFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
 ## PagesBodyCodeSnippetFilter
 
 
@@ -4668,6 +11047,24 @@ Admonition<br />
 </tr>
 <tr>
 <td>
+CalsTable<br />
+<a href="/docs/api/inputObjects#pagesbodycalstablefilter"><code>PagesBodyCalsTableFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+Cite<br />
+<a href="/docs/api/inputObjects#pagesbodycitefilter"><code>PagesBodyCiteFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
 CodeSnippet<br />
 <a href="/docs/api/inputObjects#pagesbodycodesnippetfilter"><code>PagesBodyCodeSnippetFilter</code></a>
 </td>
@@ -4787,6 +11184,15 @@ Tabs<br />
 <td>
 Truncate<br />
 <a href="/docs/api/inputObjects#pagesbodytruncatefilter"><code>PagesBodyTruncateFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+Url<br />
+<a href="/docs/api/inputObjects#pagesbodyurlfilter"><code>PagesBodyUrlFilter</code></a>
 </td>
 <td>
 
@@ -5065,6 +11471,87 @@ deactivate<br />
 </tbody>
 </table>
 
+## PagesBodyUrlFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+urlKey<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+linkText<br />
+<a href="/docs/api/inputObjects#pagesbodyurllinktextfilter"><code>PagesBodyUrlLinkTextFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PagesBodyUrlLinkTextFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+translation<br />
+<a href="/docs/api/inputObjects#pagesbodyurllinktexttranslationfilter"><code>PagesBodyUrlLinkTextTranslationFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PagesBodyUrlLinkTextTranslationFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+lang<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+text<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
 ## PagesBodyVariableSetFilter
 
 
@@ -5191,7 +11678,7 @@ description<br />
 <tr>
 <td>
 body<br />
-<a href="/docs/api/scalars#json"><code>JSON</code></a>
+<a href="/docs/api/scalars#richtext"><code>RichText</code></a>
 </td>
 <td>
 
@@ -5348,6 +11835,975 @@ children<br />
 <td>
 id<br />
 <a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PostBodyCalsTableFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+table<br />
+<a href="/docs/api/inputObjects#postbodycalstabletablefilter"><code>PostBodyCalsTableTableFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PostBodyCalsTableTableFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+frame<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+title<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+pgwide<br />
+<a href="/docs/api/inputObjects#booleanfilter"><code>BooleanFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+tgroup<br />
+<a href="/docs/api/inputObjects#postbodycalstabletabletgroupfilter"><code>PostBodyCalsTableTableTgroupFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PostBodyCalsTableTableTgroupColspecsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+colnum<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colwidth<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PostBodyCalsTableTableTgroupFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+cols<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colspecs<br />
+<a href="/docs/api/inputObjects#postbodycalstabletabletgroupcolspecsfilter"><code>PostBodyCalsTableTableTgroupColspecsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+spanspecs<br />
+<a href="/docs/api/inputObjects#postbodycalstabletabletgroupspanspecsfilter"><code>PostBodyCalsTableTableTgroupSpanspecsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+thead<br />
+<a href="/docs/api/inputObjects#postbodycalstabletabletgrouptheadfilter"><code>PostBodyCalsTableTableTgroupTheadFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+tbody<br />
+<a href="/docs/api/inputObjects#postbodycalstabletabletgrouptbodyfilter"><code>PostBodyCalsTableTableTgroupTbodyFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+tfoot<br />
+<a href="/docs/api/inputObjects#postbodycalstabletabletgrouptfootfilter"><code>PostBodyCalsTableTableTgroupTfootFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PostBodyCalsTableTableTgroupSpanspecsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+spanname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+namest<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nameend<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PostBodyCalsTableTableTgroupTbodyFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+rows<br />
+<a href="/docs/api/inputObjects#postbodycalstabletabletgrouptbodyrowsfilter"><code>PostBodyCalsTableTableTgroupTbodyRowsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PostBodyCalsTableTableTgroupTbodyRowsEntriesFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+colname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+namest<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nameend<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+spanname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+morerows<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+content<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PostBodyCalsTableTableTgroupTbodyRowsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+entries<br />
+<a href="/docs/api/inputObjects#postbodycalstabletabletgrouptbodyrowsentriesfilter"><code>PostBodyCalsTableTableTgroupTbodyRowsEntriesFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PostBodyCalsTableTableTgroupTfootFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+rows<br />
+<a href="/docs/api/inputObjects#postbodycalstabletabletgrouptfootrowsfilter"><code>PostBodyCalsTableTableTgroupTfootRowsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PostBodyCalsTableTableTgroupTfootRowsEntriesFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+colname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+namest<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nameend<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+spanname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+morerows<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+content<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PostBodyCalsTableTableTgroupTfootRowsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+entries<br />
+<a href="/docs/api/inputObjects#postbodycalstabletabletgrouptfootrowsentriesfilter"><code>PostBodyCalsTableTableTgroupTfootRowsEntriesFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PostBodyCalsTableTableTgroupTheadFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+rows<br />
+<a href="/docs/api/inputObjects#postbodycalstabletabletgrouptheadrowsfilter"><code>PostBodyCalsTableTableTgroupTheadRowsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PostBodyCalsTableTableTgroupTheadRowsEntriesFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+colname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+namest<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nameend<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+spanname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+morerows<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+content<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PostBodyCalsTableTableTgroupTheadRowsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+entries<br />
+<a href="/docs/api/inputObjects#postbodycalstabletabletgrouptheadrowsentriesfilter"><code>PostBodyCalsTableTableTgroupTheadRowsEntriesFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PostBodyCiteFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+items<br />
+<a href="/docs/api/inputObjects#postbodyciteitemsfilter"><code>PostBodyCiteItemsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PostBodyCiteItemsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+item<br />
+<a href="/docs/api/inputObjects#postbodyciteitemsitemfilter"><code>PostBodyCiteItemsItemFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PostBodyCiteItemsItemFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+key<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+locator<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+label<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+prefix<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+suffix<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+suppressAuthor<br />
+<a href="/docs/api/inputObjects#booleanfilter"><code>BooleanFilter</code></a>
 </td>
 <td>
 
@@ -5637,6 +13093,24 @@ Admonition<br />
 </tr>
 <tr>
 <td>
+CalsTable<br />
+<a href="/docs/api/inputObjects#postbodycalstablefilter"><code>PostBodyCalsTableFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+Cite<br />
+<a href="/docs/api/inputObjects#postbodycitefilter"><code>PostBodyCiteFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
 CodeSnippet<br />
 <a href="/docs/api/inputObjects#postbodycodesnippetfilter"><code>PostBodyCodeSnippetFilter</code></a>
 </td>
@@ -5756,6 +13230,15 @@ Tabs<br />
 <td>
 Truncate<br />
 <a href="/docs/api/inputObjects#postbodytruncatefilter"><code>PostBodyTruncateFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+Url<br />
+<a href="/docs/api/inputObjects#postbodyurlfilter"><code>PostBodyUrlFilter</code></a>
 </td>
 <td>
 
@@ -6034,6 +13517,87 @@ deactivate<br />
 </tbody>
 </table>
 
+## PostBodyUrlFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+urlKey<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+linkText<br />
+<a href="/docs/api/inputObjects#postbodyurllinktextfilter"><code>PostBodyUrlLinkTextFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PostBodyUrlLinkTextFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+translation<br />
+<a href="/docs/api/inputObjects#postbodyurllinktexttranslationfilter"><code>PostBodyUrlLinkTextTranslationFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## PostBodyUrlLinkTextTranslationFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+lang<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+text<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
 ## PostBodyVariableSetFilter
 
 
@@ -6214,7 +13778,7 @@ tags<br />
 <tr>
 <td>
 body<br />
-<a href="/docs/api/scalars#json"><code>JSON</code></a>
+<a href="/docs/api/scalars#richtext"><code>RichText</code></a>
 </td>
 <td>
 
@@ -6254,6 +13818,222 @@ eq<br />
 <td>
 exists<br />
 <a href="/docs/api/scalars#boolean"><code>Boolean</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## SettingsCalsTablesFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## SettingsCalsTablesMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## SettingsCitationsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+bibliographyPage<br />
+<a href="/docs/api/inputObjects#booleanfilter"><code>BooleanFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+includeUncited<br />
+<a href="/docs/api/inputObjects#booleanfilter"><code>BooleanFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+style<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+englishLocale<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+pageTitles<br />
+<a href="/docs/api/inputObjects#settingscitationspagetitlesfilter"><code>SettingsCitationsPageTitlesFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## SettingsCitationsMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+bibliographyPage<br />
+<a href="/docs/api/scalars#boolean"><code>Boolean</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+includeUncited<br />
+<a href="/docs/api/scalars#boolean"><code>Boolean</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+style<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+englishLocale<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+pageTitles<br />
+<a href="/docs/api/inputObjects#settingscitationspagetitlesmutation"><code>[SettingsCitationsPageTitlesMutation]</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## SettingsCitationsPageTitlesFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+language<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+title<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## SettingsCitationsPageTitlesMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+language<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+title<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
 </td>
 <td>
 
@@ -6506,6 +14286,24 @@ sidebarHideable<br />
 <td>
 showReadingTime<br />
 <a href="/docs/api/inputObjects#booleanfilter"><code>BooleanFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+calsTables<br />
+<a href="/docs/api/inputObjects#settingscalstablesfilter"><code>SettingsCalsTablesFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+citations<br />
+<a href="/docs/api/inputObjects#settingscitationsfilter"><code>SettingsCitationsFilter</code></a>
 </td>
 <td>
 
@@ -7337,6 +15135,24 @@ sidebarHideable<br />
 <td>
 showReadingTime<br />
 <a href="/docs/api/scalars#boolean"><code>Boolean</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+calsTables<br />
+<a href="/docs/api/inputObjects#settingscalstablesmutation"><code>SettingsCalsTablesMutation</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+citations<br />
+<a href="/docs/api/inputObjects#settingscitationsmutation"><code>SettingsCitationsMutation</code></a>
 </td>
 <td>
 
@@ -11434,6 +19250,975 @@ id<br />
 </tbody>
 </table>
 
+## SnippetsBodyCalsTableFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+table<br />
+<a href="/docs/api/inputObjects#snippetsbodycalstabletablefilter"><code>SnippetsBodyCalsTableTableFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## SnippetsBodyCalsTableTableFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+frame<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+title<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+pgwide<br />
+<a href="/docs/api/inputObjects#booleanfilter"><code>BooleanFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+tgroup<br />
+<a href="/docs/api/inputObjects#snippetsbodycalstabletabletgroupfilter"><code>SnippetsBodyCalsTableTableTgroupFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## SnippetsBodyCalsTableTableTgroupColspecsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+colnum<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colwidth<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## SnippetsBodyCalsTableTableTgroupFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+cols<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colspecs<br />
+<a href="/docs/api/inputObjects#snippetsbodycalstabletabletgroupcolspecsfilter"><code>SnippetsBodyCalsTableTableTgroupColspecsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+spanspecs<br />
+<a href="/docs/api/inputObjects#snippetsbodycalstabletabletgroupspanspecsfilter"><code>SnippetsBodyCalsTableTableTgroupSpanspecsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+thead<br />
+<a href="/docs/api/inputObjects#snippetsbodycalstabletabletgrouptheadfilter"><code>SnippetsBodyCalsTableTableTgroupTheadFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+tbody<br />
+<a href="/docs/api/inputObjects#snippetsbodycalstabletabletgrouptbodyfilter"><code>SnippetsBodyCalsTableTableTgroupTbodyFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+tfoot<br />
+<a href="/docs/api/inputObjects#snippetsbodycalstabletabletgrouptfootfilter"><code>SnippetsBodyCalsTableTableTgroupTfootFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## SnippetsBodyCalsTableTableTgroupSpanspecsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+spanname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+namest<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nameend<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## SnippetsBodyCalsTableTableTgroupTbodyFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+rows<br />
+<a href="/docs/api/inputObjects#snippetsbodycalstabletabletgrouptbodyrowsfilter"><code>SnippetsBodyCalsTableTableTgroupTbodyRowsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## SnippetsBodyCalsTableTableTgroupTbodyRowsEntriesFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+colname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+namest<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nameend<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+spanname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+morerows<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+content<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## SnippetsBodyCalsTableTableTgroupTbodyRowsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+entries<br />
+<a href="/docs/api/inputObjects#snippetsbodycalstabletabletgrouptbodyrowsentriesfilter"><code>SnippetsBodyCalsTableTableTgroupTbodyRowsEntriesFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## SnippetsBodyCalsTableTableTgroupTfootFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+rows<br />
+<a href="/docs/api/inputObjects#snippetsbodycalstabletabletgrouptfootrowsfilter"><code>SnippetsBodyCalsTableTableTgroupTfootRowsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## SnippetsBodyCalsTableTableTgroupTfootRowsEntriesFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+colname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+namest<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nameend<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+spanname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+morerows<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+content<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## SnippetsBodyCalsTableTableTgroupTfootRowsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+entries<br />
+<a href="/docs/api/inputObjects#snippetsbodycalstabletabletgrouptfootrowsentriesfilter"><code>SnippetsBodyCalsTableTableTgroupTfootRowsEntriesFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## SnippetsBodyCalsTableTableTgroupTheadFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+rows<br />
+<a href="/docs/api/inputObjects#snippetsbodycalstabletabletgrouptheadrowsfilter"><code>SnippetsBodyCalsTableTableTgroupTheadRowsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## SnippetsBodyCalsTableTableTgroupTheadRowsEntriesFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+colname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+namest<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nameend<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+spanname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+morerows<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+content<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## SnippetsBodyCalsTableTableTgroupTheadRowsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+entries<br />
+<a href="/docs/api/inputObjects#snippetsbodycalstabletabletgrouptheadrowsentriesfilter"><code>SnippetsBodyCalsTableTableTgroupTheadRowsEntriesFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## SnippetsBodyCiteFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+items<br />
+<a href="/docs/api/inputObjects#snippetsbodyciteitemsfilter"><code>SnippetsBodyCiteItemsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## SnippetsBodyCiteItemsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+item<br />
+<a href="/docs/api/inputObjects#snippetsbodyciteitemsitemfilter"><code>SnippetsBodyCiteItemsItemFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## SnippetsBodyCiteItemsItemFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+key<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+locator<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+label<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+prefix<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+suffix<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+suppressAuthor<br />
+<a href="/docs/api/inputObjects#booleanfilter"><code>BooleanFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
 ## SnippetsBodyCodeSnippetFilter
 
 
@@ -11715,6 +20500,24 @@ Admonition<br />
 </tr>
 <tr>
 <td>
+CalsTable<br />
+<a href="/docs/api/inputObjects#snippetsbodycalstablefilter"><code>SnippetsBodyCalsTableFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+Cite<br />
+<a href="/docs/api/inputObjects#snippetsbodycitefilter"><code>SnippetsBodyCiteFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
 CodeSnippet<br />
 <a href="/docs/api/inputObjects#snippetsbodycodesnippetfilter"><code>SnippetsBodyCodeSnippetFilter</code></a>
 </td>
@@ -11834,6 +20637,15 @@ Tabs<br />
 <td>
 Truncate<br />
 <a href="/docs/api/inputObjects#snippetsbodytruncatefilter"><code>SnippetsBodyTruncateFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+Url<br />
+<a href="/docs/api/inputObjects#snippetsbodyurlfilter"><code>SnippetsBodyUrlFilter</code></a>
 </td>
 <td>
 
@@ -12112,6 +20924,87 @@ deactivate<br />
 </tbody>
 </table>
 
+## SnippetsBodyUrlFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+urlKey<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+linkText<br />
+<a href="/docs/api/inputObjects#snippetsbodyurllinktextfilter"><code>SnippetsBodyUrlLinkTextFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## SnippetsBodyUrlLinkTextFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+translation<br />
+<a href="/docs/api/inputObjects#snippetsbodyurllinktexttranslationfilter"><code>SnippetsBodyUrlLinkTextTranslationFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## SnippetsBodyUrlLinkTextTranslationFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+lang<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+text<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
 ## SnippetsBodyVariableSetFilter
 
 
@@ -12256,7 +21149,7 @@ description<br />
 <tr>
 <td>
 body<br />
-<a href="/docs/api/scalars#json"><code>JSON</code></a>
+<a href="/docs/api/scalars#richtext"><code>RichText</code></a>
 </td>
 <td>
 
@@ -13231,6 +22124,408 @@ codeFontSize<br />
 </tbody>
 </table>
 
+## UrlsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+help<br />
+<a href="/docs/api/inputObjects#booleanfilter"><code>BooleanFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+linkHealthDashboard<br />
+<a href="/docs/api/inputObjects#booleanfilter"><code>BooleanFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+urls<br />
+<a href="/docs/api/inputObjects#urlsurlsfilter"><code>UrlsUrlsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## UrlsMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+help<br />
+<a href="/docs/api/scalars#boolean"><code>Boolean</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+linkHealthDashboard<br />
+<a href="/docs/api/scalars#boolean"><code>Boolean</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+urls<br />
+<a href="/docs/api/inputObjects#urlsurlsmutation"><code>[UrlsUrlsMutation]</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## UrlsUrlsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+urlEntry<br />
+<a href="/docs/api/inputObjects#urlsurlsurlentryfilter"><code>UrlsUrlsUrlEntryFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## UrlsUrlsMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+urlEntry<br />
+<a href="/docs/api/inputObjects#urlsurlsurlentrymutation"><code>UrlsUrlsUrlEntryMutation</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## UrlsUrlsUrlEntryDefaultTextFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+textTranslation<br />
+<a href="/docs/api/inputObjects#urlsurlsurlentrydefaulttexttexttranslationfilter"><code>UrlsUrlsUrlEntryDefaultTextTextTranslationFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## UrlsUrlsUrlEntryDefaultTextMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+textTranslation<br />
+<a href="/docs/api/inputObjects#urlsurlsurlentrydefaulttexttexttranslationmutation"><code>UrlsUrlsUrlEntryDefaultTextTextTranslationMutation</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## UrlsUrlsUrlEntryDefaultTextTextTranslationFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+lang<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+text<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## UrlsUrlsUrlEntryDefaultTextTextTranslationMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+lang<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+text<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## UrlsUrlsUrlEntryFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+key<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+url<br />
+<a href="/docs/api/inputObjects#urlsurlsurlentryurlfilter"><code>UrlsUrlsUrlEntryUrlFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+defaultText<br />
+<a href="/docs/api/inputObjects#urlsurlsurlentrydefaulttextfilter"><code>UrlsUrlsUrlEntryDefaultTextFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## UrlsUrlsUrlEntryMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+key<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+url<br />
+<a href="/docs/api/inputObjects#urlsurlsurlentryurlmutation"><code>[UrlsUrlsUrlEntryUrlMutation]</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+defaultText<br />
+<a href="/docs/api/inputObjects#urlsurlsurlentrydefaulttextmutation"><code>[UrlsUrlsUrlEntryDefaultTextMutation]</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## UrlsUrlsUrlEntryUrlFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+urlTranslation<br />
+<a href="/docs/api/inputObjects#urlsurlsurlentryurlurltranslationfilter"><code>UrlsUrlsUrlEntryUrlUrlTranslationFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## UrlsUrlsUrlEntryUrlMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+urlTranslation<br />
+<a href="/docs/api/inputObjects#urlsurlsurlentryurlurltranslationmutation"><code>UrlsUrlsUrlEntryUrlUrlTranslationMutation</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## UrlsUrlsUrlEntryUrlUrlTranslationFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+lang<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+url<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## UrlsUrlsUrlEntryUrlUrlTranslationMutation
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+lang<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+url<br />
+<a href="/docs/api/scalars#string"><code>String</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
 ## VariableSetsFilter
 
 
@@ -13531,6 +22826,975 @@ id<br />
 </tbody>
 </table>
 
+## WikiBodyCalsTableFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+table<br />
+<a href="/docs/api/inputObjects#wikibodycalstabletablefilter"><code>WikiBodyCalsTableTableFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## WikiBodyCalsTableTableFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+frame<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+title<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+pgwide<br />
+<a href="/docs/api/inputObjects#booleanfilter"><code>BooleanFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+tgroup<br />
+<a href="/docs/api/inputObjects#wikibodycalstabletabletgroupfilter"><code>WikiBodyCalsTableTableTgroupFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## WikiBodyCalsTableTableTgroupColspecsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+colnum<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colwidth<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## WikiBodyCalsTableTableTgroupFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+cols<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colspecs<br />
+<a href="/docs/api/inputObjects#wikibodycalstabletabletgroupcolspecsfilter"><code>WikiBodyCalsTableTableTgroupColspecsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+spanspecs<br />
+<a href="/docs/api/inputObjects#wikibodycalstabletabletgroupspanspecsfilter"><code>WikiBodyCalsTableTableTgroupSpanspecsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+thead<br />
+<a href="/docs/api/inputObjects#wikibodycalstabletabletgrouptheadfilter"><code>WikiBodyCalsTableTableTgroupTheadFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+tbody<br />
+<a href="/docs/api/inputObjects#wikibodycalstabletabletgrouptbodyfilter"><code>WikiBodyCalsTableTableTgroupTbodyFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+tfoot<br />
+<a href="/docs/api/inputObjects#wikibodycalstabletabletgrouptfootfilter"><code>WikiBodyCalsTableTableTgroupTfootFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## WikiBodyCalsTableTableTgroupSpanspecsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+spanname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+namest<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nameend<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## WikiBodyCalsTableTableTgroupTbodyFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+rows<br />
+<a href="/docs/api/inputObjects#wikibodycalstabletabletgrouptbodyrowsfilter"><code>WikiBodyCalsTableTableTgroupTbodyRowsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## WikiBodyCalsTableTableTgroupTbodyRowsEntriesFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+colname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+namest<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nameend<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+spanname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+morerows<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+content<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## WikiBodyCalsTableTableTgroupTbodyRowsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+entries<br />
+<a href="/docs/api/inputObjects#wikibodycalstabletabletgrouptbodyrowsentriesfilter"><code>WikiBodyCalsTableTableTgroupTbodyRowsEntriesFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## WikiBodyCalsTableTableTgroupTfootFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+rows<br />
+<a href="/docs/api/inputObjects#wikibodycalstabletabletgrouptfootrowsfilter"><code>WikiBodyCalsTableTableTgroupTfootRowsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## WikiBodyCalsTableTableTgroupTfootRowsEntriesFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+colname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+namest<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nameend<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+spanname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+morerows<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+content<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## WikiBodyCalsTableTableTgroupTfootRowsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+entries<br />
+<a href="/docs/api/inputObjects#wikibodycalstabletabletgrouptfootrowsentriesfilter"><code>WikiBodyCalsTableTableTgroupTfootRowsEntriesFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## WikiBodyCalsTableTableTgroupTheadFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+rows<br />
+<a href="/docs/api/inputObjects#wikibodycalstabletabletgrouptheadrowsfilter"><code>WikiBodyCalsTableTableTgroupTheadRowsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## WikiBodyCalsTableTableTgroupTheadRowsEntriesFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+colname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+namest<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+nameend<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+spanname<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+morerows<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+align<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+char<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+charoff<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+colsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+content<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## WikiBodyCalsTableTableTgroupTheadRowsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+valign<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+rowsep<br />
+<a href="/docs/api/inputObjects#numberfilter"><code>NumberFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+entries<br />
+<a href="/docs/api/inputObjects#wikibodycalstabletabletgrouptheadrowsentriesfilter"><code>WikiBodyCalsTableTableTgroupTheadRowsEntriesFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## WikiBodyCiteFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+items<br />
+<a href="/docs/api/inputObjects#wikibodyciteitemsfilter"><code>WikiBodyCiteItemsFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## WikiBodyCiteItemsFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+item<br />
+<a href="/docs/api/inputObjects#wikibodyciteitemsitemfilter"><code>WikiBodyCiteItemsItemFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## WikiBodyCiteItemsItemFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+key<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+locator<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+label<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+prefix<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+suffix<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+suppressAuthor<br />
+<a href="/docs/api/inputObjects#booleanfilter"><code>BooleanFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
 ## WikiBodyCodeSnippetFilter
 
 
@@ -13812,6 +24076,24 @@ Admonition<br />
 </tr>
 <tr>
 <td>
+CalsTable<br />
+<a href="/docs/api/inputObjects#wikibodycalstablefilter"><code>WikiBodyCalsTableFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+Cite<br />
+<a href="/docs/api/inputObjects#wikibodycitefilter"><code>WikiBodyCiteFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
 CodeSnippet<br />
 <a href="/docs/api/inputObjects#wikibodycodesnippetfilter"><code>WikiBodyCodeSnippetFilter</code></a>
 </td>
@@ -13931,6 +24213,15 @@ Tabs<br />
 <td>
 Truncate<br />
 <a href="/docs/api/inputObjects#wikibodytruncatefilter"><code>WikiBodyTruncateFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+Url<br />
+<a href="/docs/api/inputObjects#wikibodyurlfilter"><code>WikiBodyUrlFilter</code></a>
 </td>
 <td>
 
@@ -14209,6 +24500,87 @@ deactivate<br />
 </tbody>
 </table>
 
+## WikiBodyUrlFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+urlKey<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+linkText<br />
+<a href="/docs/api/inputObjects#wikibodyurllinktextfilter"><code>WikiBodyUrlLinkTextFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## WikiBodyUrlLinkTextFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+translation<br />
+<a href="/docs/api/inputObjects#wikibodyurllinktexttranslationfilter"><code>WikiBodyUrlLinkTextTranslationFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## WikiBodyUrlLinkTextTranslationFilter
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+lang<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+text<br />
+<a href="/docs/api/inputObjects#stringfilter"><code>StringFilter</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
 ## WikiBodyVariableSetFilter
 
 
@@ -14335,7 +24707,7 @@ title<br />
 <tr>
 <td>
 body<br />
-<a href="/docs/api/scalars#json"><code>JSON</code></a>
+<a href="/docs/api/scalars#richtext"><code>RichText</code></a>
 </td>
 <td>
 

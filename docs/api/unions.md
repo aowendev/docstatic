@@ -3,9 +3,63 @@ id: unions
 title: Unions
 slug: unions
 sidebar_position: 6
-modifiedBy: aowendev <aowen@translationcommons.org>
-lastmod: '2026-08-11T16:18:43.934Z'
 ---
+
+## BibliographyBibliography
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Possible types</strong></p>
+
+- [BibliographyBibliographyReference](/docs/api/objects#bibliographybibliographyreference)
+
+## BibliographyBibliographyReferenceAuthors
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Possible types</strong></p>
+
+- [BibliographyBibliographyReferenceAuthorsContributor](/docs/api/objects#bibliographybibliographyreferenceauthorscontributor)
+
+## BibliographyBibliographyReferenceCollectionEditors
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Possible types</strong></p>
+
+- [BibliographyBibliographyReferenceCollectionEditorsContributor](/docs/api/objects#bibliographybibliographyreferencecollectioneditorscontributor)
+
+## BibliographyBibliographyReferenceContainerAuthors
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Possible types</strong></p>
+
+- [BibliographyBibliographyReferenceContainerAuthorsContributor](/docs/api/objects#bibliographybibliographyreferencecontainerauthorscontributor)
+
+## BibliographyBibliographyReferenceEditors
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Possible types</strong></p>
+
+- [BibliographyBibliographyReferenceEditorsContributor](/docs/api/objects#bibliographybibliographyreferenceeditorscontributor)
+
+## BibliographyBibliographyReferenceTranslators
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Possible types</strong></p>
+
+- [BibliographyBibliographyReferenceTranslatorsContributor](/docs/api/objects#bibliographybibliographyreferencetranslatorscontributor)
+
+## ChatbotTranslations
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Possible types</strong></p>
+
+- [ChatbotTranslationsTranslation](/docs/api/objects#chatbottranslationstranslation)
 
 ## DocumentNode
 
@@ -14,6 +68,8 @@ lastmod: '2026-08-11T16:18:43.934Z'
 <p style={{ marginBottom: "0.4em" }}><strong>Possible types</strong></p>
 
 - [Post](/docs/api/objects#post)
+- [Bibliography](/docs/api/objects#bibliography)
+- [Chatbot](/docs/api/objects#chatbot)
 - [Conditions](/docs/api/objects#conditions)
 - [Dashboards](/docs/api/objects#dashboards)
 - [GlossaryTerms](/docs/api/objects#glossaryterms)
@@ -26,6 +82,7 @@ lastmod: '2026-08-11T16:18:43.934Z'
 - [Theme](/docs/api/objects#theme)
 - [Doc](/docs/api/objects#doc)
 - [I18n](/docs/api/objects#i18n)
+- [Urls](/docs/api/objects#urls)
 - [VariableSets](/docs/api/objects#variablesets)
 - [Wiki](/docs/api/objects#wiki)
 - [Generated](/docs/api/objects#generated)
@@ -58,6 +115,30 @@ lastmod: '2026-08-11T16:18:43.934Z'
 - [HomepageBlocksFeatures](/docs/api/objects#homepageblocksfeatures)
 - [HomepageBlocksYouTubeEmbed](/docs/api/objects#homepageblocksyoutubeembed)
 
+## HomepageBlocksFeaturesItemsDocument
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Possible types</strong></p>
+
+- [Doc](/docs/api/objects#doc)
+
+## HomepageBlocksFeaturesItemsTranslations
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Possible types</strong></p>
+
+- [HomepageBlocksFeaturesItemsTranslationsTranslation](/docs/api/objects#homepageblocksfeaturesitemstranslationstranslation)
+
+## HomepageBlocksFeaturesTranslations
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Possible types</strong></p>
+
+- [HomepageBlocksFeaturesTranslationsTranslation](/docs/api/objects#homepageblocksfeaturestranslationstranslation)
+
 ## HomepageBlocksHeroDocument
 
 
@@ -65,6 +146,38 @@ lastmod: '2026-08-11T16:18:43.934Z'
 <p style={{ marginBottom: "0.4em" }}><strong>Possible types</strong></p>
 
 - [Doc](/docs/api/objects#doc)
+
+## HomepageBlocksHeroHeroCardFeaturesTranslations
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Possible types</strong></p>
+
+- [HomepageBlocksHeroHeroCardFeaturesTranslationsTranslation](/docs/api/objects#homepageblocksheroherocardfeaturestranslationstranslation)
+
+## HomepageBlocksHeroTranslations
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Possible types</strong></p>
+
+- [HomepageBlocksHeroTranslationsTranslation](/docs/api/objects#homepageblocksherotranslationstranslation)
+
+## HomepageBlocksYouTubeEmbedTranslations
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Possible types</strong></p>
+
+- [HomepageBlocksYouTubeEmbedTranslationsTranslation](/docs/api/objects#homepageblocksyoutubeembedtranslationstranslation)
+
+## HomepageTranslations
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Possible types</strong></p>
+
+- [HomepageTranslationsTranslation](/docs/api/objects#homepagetranslationstranslation)
 
 ## SettingsFooterLinksItems
 
@@ -313,4 +426,28 @@ lastmod: '2026-08-11T16:18:43.934Z'
 <p style={{ marginBottom: "0.4em" }}><strong>Possible types</strong></p>
 
 - [Doc](/docs/api/objects#doc)
+
+## UrlsUrls
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Possible types</strong></p>
+
+- [UrlsUrlsUrlEntry](/docs/api/objects#urlsurlsurlentry)
+
+## UrlsUrlsUrlEntryDefaultText
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Possible types</strong></p>
+
+- [UrlsUrlsUrlEntryDefaultTextTextTranslation](/docs/api/objects#urlsurlsurlentrydefaulttexttexttranslation)
+
+## UrlsUrlsUrlEntryUrl
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Possible types</strong></p>
+
+- [UrlsUrlsUrlEntryUrlUrlTranslation](/docs/api/objects#urlsurlsurlentryurlurltranslation)
 

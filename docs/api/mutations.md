@@ -46,6 +46,70 @@ template<br />
 </tbody>
 </table>
 
+## createBibliography
+
+**Type:** [Bibliography!](/docs/api/objects#bibliography)
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+relativePath<br />
+<a href="/docs/api/scalars#string"><code>String!</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+params<br />
+<a href="/docs/api/inputObjects#bibliographymutation"><code>BibliographyMutation!</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## createChatbot
+
+**Type:** [Chatbot!](/docs/api/objects#chatbot)
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+relativePath<br />
+<a href="/docs/api/scalars#string"><code>String!</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+params<br />
+<a href="/docs/api/inputObjects#chatbotmutation"><code>ChatbotMutation!</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
 ## createConditions
 
 **Type:** [Conditions!](/docs/api/objects#conditions)
@@ -599,6 +663,38 @@ params<br />
 </tbody>
 </table>
 
+## createUrls
+
+**Type:** [Urls!](/docs/api/objects#urls)
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+relativePath<br />
+<a href="/docs/api/scalars#string"><code>String!</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+params<br />
+<a href="/docs/api/inputObjects#urlsmutation"><code>UrlsMutation!</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
 ## createVariableSets
 
 **Type:** [VariableSets!](/docs/api/objects#variablesets)
@@ -687,6 +783,70 @@ collection<br />
 <td>
 relativePath<br />
 <a href="/docs/api/scalars#string"><code>String!</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## updateBibliography
+
+**Type:** [Bibliography!](/docs/api/objects#bibliography)
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+relativePath<br />
+<a href="/docs/api/scalars#string"><code>String!</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+params<br />
+<a href="/docs/api/inputObjects#bibliographymutation"><code>BibliographyMutation!</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## updateChatbot
+
+**Type:** [Chatbot!](/docs/api/objects#chatbot)
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+relativePath<br />
+<a href="/docs/api/scalars#string"><code>String!</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+params<br />
+<a href="/docs/api/inputObjects#chatbotmutation"><code>ChatbotMutation!</code></a>
 </td>
 <td>
 
@@ -1208,6 +1368,38 @@ relativePath<br />
 <td>
 params<br />
 <a href="/docs/api/inputObjects#thememutation"><code>ThemeMutation!</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## updateUrls
+
+**Type:** [Urls!](/docs/api/objects#urls)
+
+
+
+<p style={{ marginBottom: "0.4em" }}><strong>Arguments</strong></p>
+
+<table>
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td>
+relativePath<br />
+<a href="/docs/api/scalars#string"><code>String!</code></a>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+params<br />
+<a href="/docs/api/inputObjects#urlsmutation"><code>UrlsMutation!</code></a>
 </td>
 <td>
 
