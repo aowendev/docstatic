@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T10:23:03.191Z",
+  "generatedAt": "2026-12-23T14:51:32.885Z",
   "lastCheckedAt": "2026-12-19T10:23:03.189Z",
-  "checked": true,
+  "checked": false,
   "stats": {
     "total": 247,
     "ok": 208,
@@ -721,7 +721,7 @@
       "url": "https://github.com/citation-style-language/locales",
       "type": "markdown",
       "filePath": "/docs/guides/markdown-features/citations.mdx",
-      "line": 130,
+      "line": 134,
       "source": "doc",
       "inUrlsJson": false,
       "status": "ok",
